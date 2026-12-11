@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "id": "@id",
+    "type": "@type",
+    "oi": "https://orchestralindex.example/id/",
+    "terms": "https://orchestralindex.example/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "name": {
+      "@id": "skos:prefLabel",
+      "@container": "@language"
+    },
+    "aliases": {
+      "@id": "skos:altLabel",
+      "@container": "@language"
+    },
+    "shortName": {
+      "@id": "terms:shortName",
+      "@container": "@language"
+    },
+    "abbreviations": {
+      "@id": "terms:abbreviation",
+      "@container": "@language"
+    },
+    "exactMatch": {
+      "@id": "skos:exactMatch",
+      "@type": "@id"
+    },
+    "broadMatch": {
+      "@id": "skos:broadMatch",
+      "@type": "@id"
+    },
+    "source": {
+      "@id": "http://purl.org/dc/terms/source",
+      "@type": "@id"
+    },
+    "musicXmlSoundId": "terms:musicXmlSoundId",
+    "transposition": "terms:transposition",
+    "diatonic": "terms:diatonic",
+    "chromatic": "terms:chromatic",
+    "octaveChange": "terms:octaveChange",
+    "subfamilies": {
+      "@id": "terms:subfamilies",
+      "@container": "@set"
+    },
+    "instrument": {
+      "@id": "terms:instrument",
+      "@container": "@set"
+    },
+    "instrumentType": {
+      "@id": "terms:instrumentType",
+      "@container": "@set"
+    },
+    "musicXmlSoundPrefix": "terms:musicXmlSoundPrefix"
+  }
+}

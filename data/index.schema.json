@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orchestral Index corpus 0.1.0",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/family" },
+  "$defs": {
+    "label": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "languageMap": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z]{2,8}(-[a-z0-9]{1,8})*$" }
+    },
+    "names": {
+      "$ref": "#/$defs/languageMap",
+      "additionalProperties": { "$ref": "#/$defs/label" }
+    },
+    "aliases": {
+      "$ref": "#/$defs/languageMap",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": { "$ref": "#/$defs/label" }
+      }
+    },
+    "conceptId": {
+      "type": "string",
+      "pattern": "^oi:[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "links": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^https?://[^\\s]+$"
+      }
+    },
+    "family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "name",
+        "musicXmlSoundPrefix",
+        "subfamilies",
+        "instrument"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/conceptId",
+          "not": { "const": "oi:catalog" }
+        },
+        "type": {
+          "const": [
+            "skos:Concept",
+            "terms:InstrumentFamily"
+          ]
+        },
+        "name": {
+          "$ref": "#/$defs/names",
+          "required": [
+            "en"
+          ]
+        },
+        "aliases": { "$ref": "#/$defs/aliases" },
+        "shortName": { "$ref": "#/$defs/names" },
+        "abbreviations": { "$ref": "#/$defs/aliases" },
+        "exactMatch": { "$ref": "#/$defs/links" },
+        "broadMatch": { "$ref": "#/$defs/links" },
+        "source": { "$ref": "#/$defs/links" },
+        "musicXmlSoundPrefix": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)*$"
+        },
+        "subfamilies": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/family" }
+        },
+        "instrument": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/instrument" }
+        }
+      }
+    },
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "name",
+        "musicXmlSoundId",
+        "instrumentType"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/conceptId",
+          "not": { "const": "oi:catalog" }
+        },
+        "type": {
+          "const": [
+            "skos:Concept",
+            "terms:Instrument"
+          ]
+        },
+        "name": {
+          "$ref": "#/$defs/names",
+          "required": [
+            "en"
+          ]
+        },
+        "aliases": { "$ref": "#/$defs/aliases" },
+        "shortName": { "$ref": "#/$defs/names" },
+        "abbreviations": { "$ref": "#/$defs/aliases" },
+        "exactMatch": { "$ref": "#/$defs/links" },
+        "broadMatch": { "$ref": "#/$defs/links" },
+        "source": { "$ref": "#/$defs/links" },
+        "musicXmlSoundId": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+        },
+        "instrumentType": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/instrumentType" }
+        },
+        "transposition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "diatonic",
+            "chromatic"
+          ],
+          "properties": {
+            "diatonic": { "type": "integer" },
+            "chromatic": { "type": "integer" },
+            "octaveChange": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "instrumentType": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "name",
+        "musicXmlSoundId"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/conceptId",
+          "not": { "const": "oi:catalog" }
+        },
+        "type": {
+          "const": [
+            "skos:Concept",
+            "terms:InstrumentType"
+          ]
+        },
+        "name": {
+          "$ref": "#/$defs/names",
+          "required": [
+            "en"
+          ]
+        },
+        "aliases": { "$ref": "#/$defs/aliases" },
+        "shortName": { "$ref": "#/$defs/names" },
+        "abbreviations": { "$ref": "#/$defs/aliases" },
+        "exactMatch": { "$ref": "#/$defs/links" },
+        "broadMatch": { "$ref": "#/$defs/links" },
+        "source": { "$ref": "#/$defs/links" },
+        "musicXmlSoundId": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+        },
+        "transposition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "diatonic",
+            "chromatic"
+          ],
+          "properties": {
+            "diatonic": { "type": "integer" },
+            "chromatic": { "type": "integer" },
+            "octaveChange": { "type": "integer" }
+          }
+        }
+      }
+    }
+  }
+}
