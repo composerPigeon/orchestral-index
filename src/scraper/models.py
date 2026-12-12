@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterator
 from dataclasses import dataclass, field
 
 
@@ -43,3 +44,18 @@ class InstrumentFamily(_CatalogEntry):
     music_xml_sound_prefix: str
     subfamilies: list[InstrumentFamily] = field(default_factory=list)
     instruments: list[Instrument] = field(default_factory=list)
+
+
+def catalog_entries(
+    families: list[InstrumentFamily],
+) -> Iterator[InstrumentFamily | Instrument]:
+    for family in families:
+        yield family
+        yield from _walk_instruments(family.instruments)
+        yield from catalog_entries(family.subfamilies)
+
+
+def _walk_instruments(instruments: list[Instrument]) -> Iterator[Instrument]:
+    for instrument in instruments:
+        yield instrument
+        yield from _walk_instruments(instrument.subinstruments)

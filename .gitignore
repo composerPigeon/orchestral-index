@@ -11,3 +11,6 @@ wheels/
 
 # Local IDE settings
 .idea/
+
+# Local scraper progress
+/data/.wikidata-discovery.json

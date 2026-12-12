@@ -34,9 +34,35 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Ashiko"
+        "en": "ashiko",
+        "pt": "Ashiko",
+        "bg": "Ашико",
+        "ru": "Ашико",
+        "es": "Ashiko",
+        "sv": "ashiko",
+        "nl": "Ashiko",
+        "zh": "阿希科鼓",
+        "uk": "Ашико",
+        "it": "Ashiko",
+        "fi": "ashiko",
+        "uz": "Ashiko",
+        "zh-hans": "阿希科鼓",
+        "zh-cn": "阿希科鼓",
+        "ja": "アシコ",
+        "tw": "ashiko",
+        "gpe": "ashiko",
+        "gaa": "ashiko",
+        "ha": "ashiko"
       },
-      "qid": null,
+      "qid": "Q2655327",
+      "aliases": {
+        "zh": [
+          "阿希可鼓"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q2655327"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -50,9 +76,32 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Atabaque"
+        "en": "atabaque",
+        "es": "Atabaque",
+        "bg": "Атабаке",
+        "ca": "atabaque",
+        "cs": "Atabaque",
+        "da": "Atabaque",
+        "de": "Atabaque",
+        "fi": "Atabaque",
+        "fr": "Atabaque",
+        "it": "Atabaque",
+        "ja": "アタバキ",
+        "pl": "Atabaque",
+        "pt": "Atabaque",
+        "ru": "Атабаке",
+        "nl": "Atabaque",
+        "eo": "atabako",
+        "pt-br": "atabaque",
+        "zh": "阿達巴給鼓",
+        "th": "อาตาบากี",
+        "fa": "آتاباکه",
+        "sl": "atabaque"
       },
-      "qid": null,
+      "qid": "Q614158",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q614158"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -98,9 +147,20 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Axatse"
+        "en": "axatse",
+        "de": "Axatse",
+        "pt": "axatse",
+        "it": "Axatse",
+        "fr": "Axatse",
+        "tw": "axatse",
+        "gpe": "axatse",
+        "gaa": "axatse",
+        "ha": "axatse"
       },
-      "qid": null,
+      "qid": "Q791876",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q791876"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -195,9 +255,58 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Bendir"
+        "en": "bendir",
+        "fr": "bendir",
+        "pt": "Bendir",
+        "is": "bendir",
+        "de": "Bendir",
+        "tr": "Bendir",
+        "it": "bendir",
+        "ar": "بندير",
+        "es": "bendir",
+        "bg": "Бендир",
+        "pl": "Bendir",
+        "nl": "adjun",
+        "zh": "阿拉伯框鼓",
+        "ca": "bendir",
+        "he": "בנדיר",
+        "fa": "بندیر",
+        "ja": "ベンディール",
+        "fi": "bendir",
+        "sv": "bendir",
+        "arq": "البندير",
+        "el": "μπεντίρ",
+        "uz": "Bendir",
+        "arz": "بندير",
+        "uk": "Бендір",
+        "tw": "bendir"
       },
-      "qid": null,
+      "qid": "Q816793",
+      "aliases": {
+        "fr": [
+          "alloun"
+        ],
+        "en": [
+          "bendair",
+          "allun"
+        ],
+        "nl": [
+          "bendir"
+        ],
+        "zh": [
+          "本迪尔鼓"
+        ],
+        "de": [
+          "Allun"
+        ],
+        "tw": [
+          "bendair",
+          "allun"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q816793"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -211,9 +320,137 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Bodhran"
+        "en": "bodhrán",
+        "eu": "Bodhran",
+        "pl": "Bodhrán",
+        "gd": "bòdhran",
+        "ko": "보란",
+        "he": "בוראן",
+        "fr": "bodhrán",
+        "es": "bodhrán",
+        "hu": "bodhran",
+        "it": "Bodhrán",
+        "gl": "Bodhrán",
+        "de": "Bodhrán",
+        "ja": "バウロン",
+        "ga": "bodhrán",
+        "nl": "bodhrán",
+        "sv": "bodhrán",
+        "pt": "bodhrán",
+        "eo": "Bodhrán",
+        "ru": "Боуран",
+        "ast": "Bodhrán",
+        "ca": "bodhrán",
+        "nds-nl": "bodhrán",
+        "fi": "bodhrán",
+        "uk": "Боран",
+        "fo": "Bóðrán",
+        "cy": "Bodhrán",
+        "cs": "bodhrán",
+        "bg": "Бодран",
+        "nds": "Bodhrán",
+        "da": "Bodhrán",
+        "nb": "bodhrán",
+        "sk": "Bodhrán",
+        "nn": "bodhrán",
+        "zh": "愛爾蘭手鼓",
+        "tr": "Bodhrán",
+        "az": "Boran",
+        "zh-hans": "宝思兰鼓",
+        "ms": "Bodhrán",
+        "be": "бойран",
+        "uz": "Bouran",
+        "gv": "Bodhrán",
+        "sr": "Бодхран",
+        "fa": "بودران",
+        "id": "Bodhrán"
       },
-      "qid": null,
+      "qid": "Q244976",
+      "aliases": {
+        "pl": [
+          "Bodhran"
+        ],
+        "gd": [
+          "Bodhran"
+        ],
+        "he": [
+          "תוף אירי"
+        ],
+        "fr": [
+          "bodhran",
+          "bodhràn",
+          "bohdran"
+        ],
+        "es": [
+          "bodhran"
+        ],
+        "it": [
+          "Bodhran",
+          "Bodhràn"
+        ],
+        "de": [
+          "Bodhran"
+        ],
+        "ja": [
+          "バウローン"
+        ],
+        "nl": [
+          "bodhran",
+          "bohran"
+        ],
+        "sv": [
+          "Bodhran"
+        ],
+        "ru": [
+          "Бойран",
+          "Bodhrán",
+          "Бауран"
+        ],
+        "ast": [
+          "Bodhran"
+        ],
+        "nds-nl": [
+          "bodhran"
+        ],
+        "fi": [
+          "bodhran",
+          "bodhrán-rumpu"
+        ],
+        "uk": [
+          "Бойран"
+        ],
+        "fo": [
+          "Bodhrán"
+        ],
+        "cy": [
+          "Bodhran",
+          "Boran"
+        ],
+        "cs": [
+          "Bodhran"
+        ],
+        "da": [
+          "Bodhran"
+        ],
+        "nb": [
+          "Bodhran",
+          "Bodran"
+        ],
+        "zh": [
+          "山羊皮鼓",
+          "寶思蘭鼓",
+          "宝思兰鼓"
+        ],
+        "en": [
+          "bodhran"
+        ],
+        "nn": [
+          "bodhran"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q244976"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -243,9 +480,146 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Bongo"
+        "en": "bongo",
+        "zh-hans": "邦哥鼓",
+        "zh-hant": "邦哥鼓",
+        "zh-hk": "邦哥鼓",
+        "zh-cn": "邦哥鼓",
+        "zh-sg": "邦哥鼓",
+        "zh-tw": "邦哥鼓",
+        "pl": "Bongosy",
+        "ko": "봉고",
+        "fr": "bongo",
+        "he": "תופי בונגו",
+        "es": "bongó",
+        "it": "bongo",
+        "gl": "Bongó",
+        "de": "Bongos",
+        "ja": "ボンゴ",
+        "nl": "bongo",
+        "sv": "bongotrummor",
+        "pt": "bongô",
+        "eo": "Bongo",
+        "sk": "Bongo",
+        "ru": "бонго",
+        "tr": "Bongo",
+        "th": "บองโก",
+        "ca": "bongo",
+        "mk": "Бонго",
+        "fi": "Bongorummut",
+        "uk": "бонго",
+        "sl": "Bongi",
+        "cs": "bongo",
+        "bg": "Бонгос",
+        "mr": "बोंगो",
+        "bm": "Bongo",
+        "lt": "bongai",
+        "da": "Bongotromme",
+        "zh": "邦哥鼓",
+        "nb": "bongotrommer",
+        "nn": "bongo",
+        "ga": "druma bongó",
+        "hr": "Bongo bubanj",
+        "sr": "Бонго бубањ",
+        "ms": "bongo",
+        "pt-br": "Bongô",
+        "fa": "طبل بانگو",
+        "ast": "Bongó",
+        "ar": "طبلة بونجو",
+        "be-tarask": "банго",
+        "eu": "Bongo",
+        "uz": "Bongo",
+        "hu": "bongó",
+        "yue": "邦哥鼓",
+        "az": "Bonqo (musiqi aləti)",
+        "ro": "Bongo",
+        "te": "బోంగో డ్రమ్"
       },
-      "qid": null,
+      "qid": "Q243998",
+      "aliases": {
+        "zh": [
+          "崩歌鼓"
+        ],
+        "fr": [
+          "Bongos",
+          "Bongocero",
+          "Bongocerro"
+        ],
+        "es": [
+          "Bongoes",
+          "Bongo",
+          "Bongóes",
+          "Bongos",
+          "Bongós",
+          "Bongocero",
+          "Bongocerro"
+        ],
+        "it": [
+          "bonghi"
+        ],
+        "de": [
+          "Bongocero",
+          "Bongosero",
+          "Bongó",
+          "Bongocerro"
+        ],
+        "nl": [
+          "bongo's"
+        ],
+        "sv": [
+          "Bongotrumma"
+        ],
+        "pt": [
+          "Bongo",
+          "Bongós",
+          "Bongôs",
+          "Bongó"
+        ],
+        "eo": [
+          "Bongoj"
+        ],
+        "ru": [
+          "бонги",
+          "бонго (музыкальный инструмент)"
+        ],
+        "th": [
+          "Bongó",
+          "Bongo"
+        ],
+        "ca": [
+          "Bongos"
+        ],
+        "fi": [
+          "Bongot"
+        ],
+        "bg": [
+          "Бонгоси"
+        ],
+        "da": [
+          "Bongotrommer",
+          "Bongos",
+          "Bongo"
+        ],
+        "en": [
+          "bongos",
+          "bongo drum"
+        ],
+        "ar": [
+          "نقارات"
+        ],
+        "uk": [
+          "бонги",
+          "бонґо",
+          "бонго (музичний інструмент)"
+        ],
+        "ga": [
+          "drumaí bongó",
+          "bongó"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q243998"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -259,9 +633,37 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Bougarabou"
+        "en": "bougarabou",
+        "de": "Bougarabou",
+        "es": "Bougarabou",
+        "fr": "Bougarabou",
+        "nl": "Bougarabou",
+        "fi": "bugarabu",
+        "sv": "bugarabu",
+        "zh": "布加拉布鼓",
+        "tw": "bougarabou"
       },
-      "qid": null,
+      "qid": "Q895007",
+      "aliases": {
+        "de": [
+          "Boucarabou",
+          "Bugarabu"
+        ],
+        "fi": [
+          "bougarabou"
+        ],
+        "en": [
+          "bugarabu",
+          "boucarabou"
+        ],
+        "tw": [
+          "bugarabu",
+          "boucarabou"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q895007"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -291,9 +693,126 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cajon"
+        "en": "cajón",
+        "zh-hans": "箱鼓",
+        "zh-hant": "箱鼓",
+        "zh-hk": "箱鼓",
+        "pt": "cajón",
+        "eo": "frapskatolo",
+        "pl": "Cajón",
+        "eu": "Kaxoi perutar",
+        "he": "קחון",
+        "fr": "cajón",
+        "ru": "кахон",
+        "es": "cajón",
+        "ca": "caixó flamenc",
+        "hu": "cajón",
+        "fi": "cajón",
+        "it": "cajón",
+        "de": "Cajón",
+        "ja": "カホン",
+        "cs": "cajón",
+        "bg": "Кахон",
+        "nl": "cajón",
+        "sv": "cajón",
+        "da": "Cajón",
+        "zh": "箱鼓",
+        "th": "กาคอน",
+        "ko": "카혼",
+        "id": "Cajón",
+        "fa": "کاخون",
+        "uk": "Кахон",
+        "sr": "Kahon",
+        "oc": "Cajón",
+        "ml": "കഹോൺ പെറുവാനോ",
+        "be-tarask": "кахон",
+        "zh-tw": "木箱鼓",
+        "mk": "Кахон",
+        "nb": "cajón",
+        "be": "кахон",
+        "arz": "كاجون (طبله)",
+        "ar": "كاجون (طبله)",
+        "hy": "դարակ",
+        "tr": "Kahon",
+        "lt": "Kachonas",
+        "az": "Kaxon",
+        "ro": "Cajón"
       },
-      "qid": null,
+      "qid": "Q748455",
+      "aliases": {
+        "zh": [
+          "卡宏"
+        ],
+        "pt": [
+          "Cajon"
+        ],
+        "eo": [
+          "Kestotamburo"
+        ],
+        "pl": [
+          "Kachon",
+          "Cajon"
+        ],
+        "eu": [
+          "Kaxoi",
+          "Kajoi flamenko",
+          "Kajoi perutar"
+        ],
+        "he": [
+          "קאחון"
+        ],
+        "fr": [
+          "Cajon"
+        ],
+        "es": [
+          "Cajón peruano",
+          "Cajon",
+          "Cajon peruano",
+          "Cajón afro"
+        ],
+        "ca": [
+          "Caixa flamenca"
+        ],
+        "it": [
+          "Cajon"
+        ],
+        "de": [
+          "Kistentrommel",
+          "Cachon",
+          "Cajon"
+        ],
+        "ja": [
+          "カホーン",
+          "カフォーン"
+        ],
+        "cs": [
+          "Kachon",
+          "Cajon"
+        ],
+        "sv": [
+          "Kajon",
+          "Cajon",
+          "GigPig",
+          "Gig Pig"
+        ],
+        "da": [
+          "Cajon"
+        ],
+        "en": [
+          "cajon"
+        ],
+        "fi": [
+          "laatikkorumpu",
+          "perulainen laatikkorumpu",
+          "cajon"
+        ],
+        "hu": [
+          "doboz"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q748455"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -339,9 +858,124 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Conga"
+        "en": "conga",
+        "zh-hans": "康加鼓",
+        "zh-hant": "康加鼓",
+        "zh-hk": "康加鼓",
+        "zh-cn": "康加鼓",
+        "zh-sg": "康加鼓",
+        "zh-tw": "康加鼓",
+        "eu": "Kongak",
+        "pl": "Kongi",
+        "he": "תופי קונגה",
+        "fr": "Conga",
+        "ko": "콩가",
+        "es": "conga",
+        "ms": "Conga",
+        "it": "conga",
+        "gl": "Conga",
+        "de": "Conga",
+        "ja": "コンガ",
+        "nl": "conga",
+        "sv": "congas",
+        "pt": "conga",
+        "eo": "Kongao",
+        "ru": "Конга",
+        "th": "คองกา",
+        "ca": "conga",
+        "mk": "Конга",
+        "fi": "congarumpu",
+        "uk": "Конґа",
+        "cy": "Conga",
+        "cs": "kongo",
+        "mr": "कोंगा",
+        "bg": "Конга",
+        "lt": "Konga",
+        "da": "Conga",
+        "zh": "康加鼓",
+        "nb": "conga",
+        "ar": "كونغا",
+        "hu": "konga",
+        "lv": "konga",
+        "fa": "کنگا",
+        "ha": "Conga",
+        "bn": "কোংগা",
+        "id": "Konga",
+        "hr": "Conga",
+        "az": "Konqa",
+        "ro": "Conga (instrument muzical)"
       },
-      "qid": null,
+      "qid": "Q270200",
+      "aliases": {
+        "pl": [
+          "Conga",
+          "Konga"
+        ],
+        "fr": [
+          "Congacero",
+          "Congas",
+          "Tumbadora"
+        ],
+        "es": [
+          "Congas",
+          "Tumbadora",
+          "Tumbadoras",
+          "Conguero"
+        ],
+        "it": [
+          "congas",
+          "tumbadora"
+        ],
+        "de": [
+          "Congas",
+          "Tumbadora"
+        ],
+        "sv": [
+          "conga"
+        ],
+        "ru": [
+          "Конго"
+        ],
+        "th": [
+          "ทุมบาโดรา",
+          "Conga",
+          "Tumbadora"
+        ],
+        "ca": [
+          "Tumbadora"
+        ],
+        "fi": [
+          "conga",
+          "konga",
+          "tumbadora",
+          "congarummut"
+        ],
+        "uk": [
+          "Конга"
+        ],
+        "bg": [
+          "Конги",
+          "Тумби"
+        ],
+        "nb": [
+          "Congaer",
+          "Congas"
+        ],
+        "en": [
+          "tumbadora",
+          "conga drum"
+        ],
+        "bn": [
+          "কঙ্গা ড্রাম",
+          "টুম্বাডোরা"
+        ],
+        "cs": [
+          "konga"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q270200"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -355,9 +989,41 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cuica"
+        "en": "cuíca",
+        "de": "Cuíca",
+        "bg": "Куика",
+        "es": "cuica",
+        "fr": "Cuica",
+        "it": "cuica",
+        "ja": "クイーカ",
+        "ko": "쿠이카",
+        "nds-nl": "Cuíca",
+        "nl": "cuíca",
+        "pt": "Cuíca",
+        "ru": "Куика",
+        "sv": "cuíca",
+        "nb": "Cuíca",
+        "eo": "kuiko",
+        "ca": "cuíca",
+        "oc": "Cuica",
+        "zh": "魁卡鼓",
+        "fi": "cuica",
+        "uz": "Kuika",
+        "th": "กูวีกา",
+        "fa": "کوئیکا"
       },
-      "qid": null,
+      "qid": "Q176926",
+      "aliases": {
+        "eo": [
+          "cuíca"
+        ],
+        "en": [
+          "cuica"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q176926"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -371,9 +1037,27 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Dabakan"
+        "en": "dabakan",
+        "fr": "Dabakan",
+        "bg": "Дабакан",
+        "de": "Dabakan",
+        "it": "dabakan",
+        "es": "Dabakan",
+        "nl": "Dabakan",
+        "fa": "داباکان"
       },
-      "qid": null,
+      "qid": "Q1156506",
+      "aliases": {
+        "en": [
+          "dadabuan",
+          "debakan",
+          "dadaboon",
+          "dbakan"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1156506"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -403,9 +1087,72 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Dafli"
+        "en": "daf",
+        "fa": "دف",
+        "ar": "دف",
+        "az": "dəf",
+        "de": "Daf",
+        "de-ch": "Daf",
+        "en-ca": "Daf",
+        "en-gb": "Daf",
+        "fr": "daf",
+        "ja": "ダフ",
+        "lt": "Dafas",
+        "ml": "ദഫ് മുട്ട്",
+        "ru": "даф",
+        "tr": "Def",
+        "uk": "Дойра",
+        "nl": "daf",
+        "es": "Daf",
+        "ur": "دف",
+        "ckb": "دەف",
+        "ky": "Дойра",
+        "he": "דף",
+        "pa": "ਡਫ਼",
+        "azb": "قاوال",
+        "pt": "daf",
+        "it": "daf",
+        "ca": "Daf (instrument musical)",
+        "sq": "Defi",
+        "ku": "Def",
+        "zh": "达甫",
+        "tt": "дәф",
+        "hy": "դաֆ",
+        "id": "Daf",
+        "ko": "다프",
+        "tg": "даф",
+        "fi": "duff",
+        "uz": "Daf",
+        "kn": "ದಫ್",
+        "arz": "دف",
+        "crh": "Dare",
+        "mzn": "دف",
+        "hi": "ढपली",
+        "ba": "Дәф",
+        "pt-br": "daf",
+        "en-us": "daf"
       },
-      "qid": null,
+      "qid": "Q11084057",
+      "aliases": {
+        "az": [
+          "Tef"
+        ],
+        "ja": [
+          "ダイレ",
+          "ダーイラ",
+          "ドイラ"
+        ],
+        "fi": [
+          "daf"
+        ],
+        "en": [
+          "def",
+          "Dafli"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q11084057"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -451,9 +1198,180 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Darabuka"
+        "en": "darbuka",
+        "pl": "Darbuka",
+        "he": "דרבוקה",
+        "fr": "darbouka",
+        "es": "derbake",
+        "lad": "darbuka",
+        "hu": "darbuka",
+        "it": "darabouka",
+        "de": "Darbuka",
+        "ja": "ダラブッカ",
+        "sq": "Darabuku",
+        "crh-latn": "Dümbelek",
+        "sv": "darbuka",
+        "ar": "دربوكة",
+        "nl": "darbuka",
+        "pt": "darbuka",
+        "sk": "Darbuka",
+        "ru": "Дарбука",
+        "tr": "Darbuka",
+        "ca": "Darbuka",
+        "mk": "Тарабука",
+        "fi": "darbuka",
+        "uk": "Дарбука",
+        "cs": "Darbuka",
+        "bg": "Тарамбука",
+        "az": "Dümbək",
+        "lt": "Darbuka",
+        "da": "Darbuka",
+        "ro": "Darbakeh/Tarabuka",
+        "zh": "達拉布卡鼓",
+        "gl": "Darbuka",
+        "el": "Νταρμπούκα",
+        "crh": "Dümbelek",
+        "lfn": "Tambur calixin",
+        "sr": "Дарбука",
+        "azb": "دومبک",
+        "kab": "taderbukt",
+        "ko": "다라부카",
+        "be": "дарабук",
+        "arq": "دربوكة",
+        "arz": "دربكه",
+        "fa": "تمپو",
+        "sl": "darbuka",
+        "eu": "Darbuka",
+        "mul": "darbuka"
       },
-      "qid": null,
+      "qid": "Q319154",
+      "aliases": {
+        "pl": [
+          "Darabuka",
+          "Dumbek"
+        ],
+        "fr": [
+          "derbouka",
+          "darbuka",
+          "qypi",
+          "toumbeleki",
+          "doumbeg",
+          "dumbek",
+          "darbuqqa"
+        ],
+        "es": [
+          "Darabuka",
+          "Darbuka",
+          "Dumbec",
+          "Darbouka",
+          "Doumbek",
+          "Derbaque",
+          "Darbuca",
+          "Dumbek",
+          "Derbabke"
+        ],
+        "it": [
+          "Zarb",
+          "Darabuka",
+          "Darbuka",
+          "Darbouka",
+          "Darabukka",
+          "Doumbek",
+          "Tarabucca"
+        ],
+        "de": [
+          "Darabuka",
+          "Derbouka",
+          "Darbouka",
+          "Darabukka"
+        ],
+        "ja": [
+          "ダルブッカ",
+          "太鼓"
+        ],
+        "crh-latn": [
+          "Dumbelek"
+        ],
+        "ar": [
+          "دربوكه",
+          "دنبك",
+          "الدربكة",
+          "دربكة",
+          "الدنبك",
+          "دلوكة"
+        ],
+        "nl": [
+          "tarabuka",
+          "darabuka"
+        ],
+        "pt": [
+          "Derbak",
+          "Doumbek"
+        ],
+        "ru": [
+          "Дарабука",
+          "Думбег",
+          "Думбек"
+        ],
+        "tr": [
+          "Dümbelek"
+        ],
+        "ro": [
+          "Toumberleki/Toumpeleki",
+          "Darbuka"
+        ],
+        "fi": [
+          "darabuka",
+          "darbuke",
+          "darbouka"
+        ],
+        "uk": [
+          "Думбек"
+        ],
+        "cs": [
+          "Tarabuka"
+        ],
+        "lt": [
+          "Tarabuka"
+        ],
+        "da": [
+          "Doumbek",
+          "Darbourka"
+        ],
+        "en": [
+          "darbouka",
+          "darabukka",
+          "darabuke",
+          "darboukka",
+          "darbuga",
+          "darbukka",
+          "derabucca",
+          "derbouka",
+          "derbuga",
+          "derbuka",
+          "derbukka",
+          "dumbek",
+          "derbake"
+        ],
+        "el": [
+          "Ταραμπούκα"
+        ],
+        "ko": [
+          "다르부카",
+          "둠베크"
+        ],
+        "fa": [
+          "داربوکا"
+        ],
+        "sl": [
+          "dumbek",
+          "tarabaki",
+          "tarabuka"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q319154"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -515,9 +1433,148 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Djembe"
+        "en": "djembe",
+        "es": "Yembe",
+        "bg": "Джембе",
+        "ca": "djembé",
+        "cs": "djembe",
+        "de": "Djembé",
+        "et": "džembe",
+        "fi": "djembe",
+        "fr": "djembé",
+        "he": "דג'מבה",
+        "hu": "Dzsembé",
+        "it": "djembe",
+        "ja": "ジャンベ",
+        "nds-nl": "djembee",
+        "nl": "djembé",
+        "pl": "Djembe",
+        "pt": "djembê",
+        "ru": "джембе",
+        "sk": "Djembe",
+        "sv": "djembe",
+        "sw": "ngoma",
+        "uk": "Джембе",
+        "ko": "젬베",
+        "nb": "djembe",
+        "zh-cn": "Jembe",
+        "id": "jimbre",
+        "zh": "金贝鼓",
+        "gl": "Djembé",
+        "ta": "டிஜெம்பே",
+        "ln": "Djembé",
+        "ckb": "جێمب",
+        "da": "djembe",
+        "fa": "جمبه",
+        "ms": "Djembe",
+        "fj": "Djembe",
+        "lv": "džamba",
+        "nn": "djembe",
+        "th": "เจมเบ",
+        "mr": "जेमबे",
+        "zh-hans": "金贝鼓",
+        "tr": "djembe",
+        "sr": "Дјембе",
+        "eu": "Djembe",
+        "sl": "džembe",
+        "az": "Dcembe",
+        "tw": "Djembe",
+        "br": "Djembe",
+        "gaa": "djembe",
+        "gpe": "djembe",
+        "ha": "djembe",
+        "ro": "djembé"
       },
-      "qid": null,
+      "qid": "Q537750",
+      "aliases": {
+        "en": [
+          "JEM",
+          "djembé",
+          "jembe",
+          "jenbe",
+          "djimbe",
+          "jimbe",
+          "dyinbe"
+        ],
+        "es": [
+          "dyembe",
+          "djembe",
+          "yimbe",
+          "sanbanyi",
+          "tam tam"
+        ],
+        "fr": [
+          "djembé est"
+        ],
+        "it": [
+          "djembè",
+          "djembé",
+          "djambè",
+          "djambé",
+          "jenbe",
+          "jembe",
+          "djimbe"
+        ],
+        "zh": [
+          "西非手鼓",
+          "金貝鼓",
+          "非洲鼓"
+        ],
+        "pl": [
+          "jembe"
+        ],
+        "lv": [
+          "džembe"
+        ],
+        "fi": [
+          "jembe"
+        ],
+        "tr": [
+          "cembe"
+        ],
+        "sl": [
+          "djembe"
+        ],
+        "tw": [
+          "JEM djembe",
+          "djembé",
+          "jembe",
+          "jenbe",
+          "djimbe",
+          "jimbe",
+          "dyinbe"
+        ],
+        "gaa": [
+          "JEM",
+          "djembé",
+          "jembe",
+          "jenbe",
+          "djimbe",
+          "jimbe",
+          "dyinbe"
+        ],
+        "gpe": [
+          "JEM",
+          "djembé",
+          "jembe",
+          "jenbe",
+          "djimbe",
+          "jimbe",
+          "dyinbe"
+        ],
+        "ha": [
+          "JEM",
+          "djembé",
+          "jembe",
+          "jenbe",
+          "djimbe",
+          "jimbe",
+          "dyinbe"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q537750"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -531,9 +1588,108 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Doira"
+        "en": "dayereh",
+        "fr": "doyre",
+        "tg-latn": "Doira",
+        "uz": "Doira",
+        "sr-el": "Daire",
+        "sr-ec": "Даире",
+        "es": "dayereh",
+        "mk": "Дајре",
+        "sq": "Dajrja",
+        "fa": "دایره",
+        "bg": "дайре",
+        "ka": "დაირა",
+        "hr": "Dajre",
+        "tg": "Доира",
+        "de": "Daira",
+        "sr": "даире",
+        "nl": "Dayereh",
+        "jv": "Tambur",
+        "hy": "Դայրա",
+        "id": "Tamborin",
+        "ja": "ダーイラ",
+        "uk": "дойра",
+        "ru": "дайра",
+        "az": "qaval",
+        "it": "daira",
+        "he": "דיירה",
+        "cs": "dojra",
+        "kk": "Дойра",
+        "fi": "dāira",
+        "tt": "Даирә (музыка коралы)",
+        "ba": "Даирә (музыка ҡоралы)"
       },
-      "qid": null,
+      "qid": "Q3038392",
+      "aliases": {
+        "fr": [
+          "Dayre",
+          "Dajre",
+          "Dâire",
+          "Dap (instrument)",
+          "Qaval",
+          "Doira",
+          "Daïra (instrument)",
+          "daira (instrument de musique)"
+        ],
+        "uz": [
+          "Доира",
+          "Daff",
+          "Chirmanda",
+          "Childirma",
+          "Dapp",
+          "Doyra"
+        ],
+        "sr": [
+          "Тамбурин"
+        ],
+        "fa": [
+          "داریه"
+        ],
+        "bg": [
+          "Даире"
+        ],
+        "ka": [
+          "დაფი"
+        ],
+        "ja": [
+          "ドイラ",
+          "ダイレ"
+        ],
+        "en": [
+          "doyra",
+          "dojra",
+          "dajre",
+          "doira",
+          "dajreja",
+          "daira (musical instrument)",
+          "dāira"
+        ],
+        "ru": [
+          "Дойра"
+        ],
+        "cs": [
+          "doira",
+          "doyra",
+          "dajre",
+          "daira",
+          "dayre",
+          "kaval",
+          "daff",
+          "dapp",
+          "chirmanda"
+        ],
+        "fi": [
+          "dāireh",
+          "doira",
+          "dayereh",
+          "doyre",
+          "daire"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3038392"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -547,9 +1703,66 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Dondo"
+        "en": "talking drum",
+        "de": "Talking Drum",
+        "bg": "Токинг-дръм",
+        "cs": "Tama",
+        "es": "tambor parlante",
+        "fi": "tama",
+        "fr": "Tama",
+        "it": "Tamburo parlante",
+        "ja": "トーキングドラム",
+        "nl": "tama",
+        "pt": "tambor falante",
+        "ru": "Говорящий барабан",
+        "eo": "parola tamburo",
+        "ca": "tambor parlant",
+        "zh": "传讯鼓",
+        "ln": "Támà",
+        "ko": "말하는 북",
+        "he": "תוף מדבר",
+        "uz": "Gapiruvchi baraban",
+        "dag": "luŋa",
+        "ig": "Igba",
+        "dga": "Tumpaane",
+        "ha": "Tambarin magana",
+        "az": "Danışan baraban",
+        "tw": "Dono (talking)",
+        "yo": "Ilu Gangan",
+        "gur": "Luŋa",
+        "mul": "talking drum",
+        "wlx": "Tumpaane",
+        "abr": "talking drum",
+        "sl": "govoreči boben",
+        "eu": "Danbor mintzodun"
       },
-      "qid": null,
+      "qid": "Q1321104",
+      "aliases": {
+        "eo": [
+          "paroltamburo"
+        ],
+        "ja": [
+          "話し太鼓"
+        ],
+        "nl": [
+          "dondo"
+        ],
+        "dag": [
+          "lunsi"
+        ],
+        "fi": [
+          "puhuva rumpu"
+        ],
+        "sv": [
+          "tama"
+        ],
+        "ig": [
+          "Ikoro"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1321104"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -595,9 +1808,180 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Dumbek"
+        "en": "darbuka",
+        "pl": "Darbuka",
+        "he": "דרבוקה",
+        "fr": "darbouka",
+        "es": "derbake",
+        "lad": "darbuka",
+        "hu": "darbuka",
+        "it": "darabouka",
+        "de": "Darbuka",
+        "ja": "ダラブッカ",
+        "sq": "Darabuku",
+        "crh-latn": "Dümbelek",
+        "sv": "darbuka",
+        "ar": "دربوكة",
+        "nl": "darbuka",
+        "pt": "darbuka",
+        "sk": "Darbuka",
+        "ru": "Дарбука",
+        "tr": "Darbuka",
+        "ca": "Darbuka",
+        "mk": "Тарабука",
+        "fi": "darbuka",
+        "uk": "Дарбука",
+        "cs": "Darbuka",
+        "bg": "Тарамбука",
+        "az": "Dümbək",
+        "lt": "Darbuka",
+        "da": "Darbuka",
+        "ro": "Darbakeh/Tarabuka",
+        "zh": "達拉布卡鼓",
+        "gl": "Darbuka",
+        "el": "Νταρμπούκα",
+        "crh": "Dümbelek",
+        "lfn": "Tambur calixin",
+        "sr": "Дарбука",
+        "azb": "دومبک",
+        "kab": "taderbukt",
+        "ko": "다라부카",
+        "be": "дарабук",
+        "arq": "دربوكة",
+        "arz": "دربكه",
+        "fa": "تمپو",
+        "sl": "darbuka",
+        "eu": "Darbuka",
+        "mul": "darbuka"
       },
-      "qid": null,
+      "qid": "Q319154",
+      "aliases": {
+        "pl": [
+          "Darabuka",
+          "Dumbek"
+        ],
+        "fr": [
+          "derbouka",
+          "darbuka",
+          "qypi",
+          "toumbeleki",
+          "doumbeg",
+          "dumbek",
+          "darbuqqa"
+        ],
+        "es": [
+          "Darabuka",
+          "Darbuka",
+          "Dumbec",
+          "Darbouka",
+          "Doumbek",
+          "Derbaque",
+          "Darbuca",
+          "Dumbek",
+          "Derbabke"
+        ],
+        "it": [
+          "Zarb",
+          "Darabuka",
+          "Darbuka",
+          "Darbouka",
+          "Darabukka",
+          "Doumbek",
+          "Tarabucca"
+        ],
+        "de": [
+          "Darabuka",
+          "Derbouka",
+          "Darbouka",
+          "Darabukka"
+        ],
+        "ja": [
+          "ダルブッカ",
+          "太鼓"
+        ],
+        "crh-latn": [
+          "Dumbelek"
+        ],
+        "ar": [
+          "دربوكه",
+          "دنبك",
+          "الدربكة",
+          "دربكة",
+          "الدنبك",
+          "دلوكة"
+        ],
+        "nl": [
+          "tarabuka",
+          "darabuka"
+        ],
+        "pt": [
+          "Derbak",
+          "Doumbek"
+        ],
+        "ru": [
+          "Дарабука",
+          "Думбег",
+          "Думбек"
+        ],
+        "tr": [
+          "Dümbelek"
+        ],
+        "ro": [
+          "Toumberleki/Toumpeleki",
+          "Darbuka"
+        ],
+        "fi": [
+          "darabuka",
+          "darbuke",
+          "darbouka"
+        ],
+        "uk": [
+          "Думбек"
+        ],
+        "cs": [
+          "Tarabuka"
+        ],
+        "lt": [
+          "Tarabuka"
+        ],
+        "da": [
+          "Doumbek",
+          "Darbourka"
+        ],
+        "en": [
+          "darbouka",
+          "darabukka",
+          "darabuke",
+          "darboukka",
+          "darbuga",
+          "darbukka",
+          "derabucca",
+          "derbouka",
+          "derbuga",
+          "derbuka",
+          "derbukka",
+          "dumbek",
+          "derbake"
+        ],
+        "el": [
+          "Ταραμπούκα"
+        ],
+        "ko": [
+          "다르부카",
+          "둠베크"
+        ],
+        "fa": [
+          "داربوکا"
+        ],
+        "sl": [
+          "dumbek",
+          "tarabaki",
+          "tarabuka"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q319154"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -611,9 +1995,32 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Fontomfrom"
+        "en": "Fontomfrom",
+        "sw": "Fontomfrom",
+        "gpe": "Fontomfrom",
+        "fat": "Fɔntɔmfrɔm",
+        "tw": "Fɔntɔmfrɔm",
+        "ha": "Fontomfrom",
+        "zh": "丰托姆弗罗姆鼓",
+        "ja": "フォントムフロム",
+        "dag": "Kambɔŋdala",
+        "gaa": "Fontomfrom",
+        "mul": "Fontomfrom",
+        "abr": "Fɔntɔmfrɔm",
+        "dga": "Fontomfrom",
+        "ee": "Fontomfrom",
+        "en-gb": "Fontomfrom",
+        "fr": "Fontomfrom",
+        "gur": "Fontomfrom",
+        "kus": "Fontomfrom",
+        "mos": "Fontomfrom",
+        "simple": "Fontomfrom",
+        "wlx": "Fontomfrom"
       },
-      "qid": null,
+      "qid": "Q20854933",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q20854933"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -627,9 +2034,59 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Frame drum"
+        "en": "frame drum",
+        "de": "Rahmentrommel",
+        "ca": "tambor de marc",
+        "es": "tambor de marco",
+        "fr": "tambour sur cadre",
+        "gl": "Tambor de marco",
+        "it": "tamburo a cornice",
+        "nl": "lijsttrommel",
+        "pl": "Bęben obręczowy",
+        "sv": "ramtrumma",
+        "ja": "フレームドラム",
+        "nb": "rammetromme",
+        "nn": "rammetromme",
+        "lv": "rāmja bungas",
+        "fi": "kehärumpu",
+        "cy": "drwm mewn ffram",
+        "ga": "druma fráma",
+        "sl": "okvirni boben",
+        "pt": "Tambor de Oceano",
+        "uk": "рамковий барабан",
+        "lt": "Būgnelis (instrumentas)",
+        "fa": "طبل های طوقه‏ای",
+        "he": "תוף מסגרת",
+        "tr": "çerçeveli davul"
       },
-      "qid": null,
+      "qid": "Q1283177",
+      "aliases": {
+        "en": [
+          "frame drums"
+        ],
+        "it": [
+          "tamburi a cornice"
+        ],
+        "nl": [
+          "lijsttrom"
+        ],
+        "lv": [
+          "rokas bungas"
+        ],
+        "pt": [
+          "Ocean drum"
+        ],
+        "uk": [
+          "каркасний барабан"
+        ],
+        "tr": [
+          "kasnaklı davul",
+          "çerçeve davul"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1283177"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -676,9 +2133,83 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Ghatam"
+        "en": "ghatam",
+        "eo": "Gatamo",
+        "fr": "ghatam",
+        "es": "ghatam",
+        "kn": "ಘಟಂ",
+        "ta": "கடம்",
+        "fi": "ghatam",
+        "hu": "Ghatam",
+        "it": "Ghatam",
+        "de": "Ghatam",
+        "nn": "Gryte",
+        "ml": "ഘടം",
+        "cs": "Ghatam",
+        "br": "Pod",
+        "te": "కుండ",
+        "lt": "Ghatamas",
+        "ja": "ガタム",
+        "nl": "ghatam",
+        "ca": "ghata",
+        "zh": "陶罐鼓",
+        "tl": "Ghatam",
+        "sv": "ghatam",
+        "bn": "ঘটম",
+        "hi": "घटम",
+        "fa": "گاتام",
+        "az": "Qhatam"
       },
-      "qid": null,
+      "qid": "Q859091",
+      "aliases": {
+        "eo": [
+          "Ghatamo",
+          "Gatham",
+          "Ghatam"
+        ],
+        "fr": [
+          "dilo",
+          "garâ",
+          "gagrî",
+          "ghara",
+          "mâkti",
+          "kutam",
+          "gatham",
+          "nût"
+        ],
+        "kn": [
+          "ಘಟ"
+        ],
+        "ta": [
+          "குடம்"
+        ],
+        "ml": [
+          "Ghatam"
+        ],
+        "te": [
+          "కుంభం",
+          "కడవ",
+          "కుండలు",
+          "కూజా"
+        ],
+        "lt": [
+          "Gatamas"
+        ],
+        "fi": [
+          "ghaṭam"
+        ],
+        "en": [
+          "ghaṭaṁ",
+          "ghaṭah",
+          "ghaṭa",
+          "ghaṙā",
+          "ghaṭi",
+          "kaṭam"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q859091"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -917,9 +2448,30 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kakko"
+        "en": "kakko",
+        "bg": "Какко",
+        "de": "Kakko",
+        "es": "kakko",
+        "fr": "kakko",
+        "ja": "羯鼓",
+        "lv": "kekko",
+        "ru": "какко",
+        "uk": "како",
+        "vi": "kakko",
+        "zh": "羯鼓",
+        "fi": "kakko",
+        "sv": "kakko",
+        "fa": "کاککو"
       },
-      "qid": null,
+      "qid": "Q15614634",
+      "aliases": {
+        "fa": [
+          "کاکو"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q15614634"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -949,9 +2501,50 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kendhang"
+        "en": "kendang",
+        "de": "Kendang",
+        "bg": "кенданг",
+        "bjn": "babun",
+        "fr": "kendang",
+        "id": "kendang",
+        "jv": "kendhang",
+        "ms": "gendang",
+        "ru": "генданг",
+        "su": "kendang",
+        "nl": "kendang",
+        "en-gb": "kendang",
+        "ja": "クンダン",
+        "zh": "肯當鼓",
+        "ban": "Kendang",
+        "fi": "kendang",
+        "sv": "kendang",
+        "sl": "kendang",
+        "tr": "kendang",
+        "ar": "كيندنج",
+        "he": "קנדנג"
       },
-      "qid": null,
+      "qid": "Q1553249",
+      "aliases": {
+        "en": [
+          "Kendhang"
+        ],
+        "en-gb": [
+          "kendhang",
+          "kenḍang",
+          "gendang"
+        ],
+        "zh": [
+          "根當鼓"
+        ],
+        "ja": [
+          "kendang",
+          "Kendhang",
+          "gendang"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1553249"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -964,9 +2557,30 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Kendhang ageng"
+            "en": "Kendhang ageng",
+            "jv": "kendhang gendhing",
+            "en-gb": "kendhang gendhing",
+            "ja": "クンダン・アグン",
+            "id": "Kendang Gending"
           },
-          "qid": null,
+          "qid": "Q13094254",
+          "aliases": {
+            "jv": [
+              "kendhang ageng"
+            ],
+            "en-gb": [
+              "kendhang ageng",
+              "kendang gedhé",
+              "kendang gending",
+              "kendhang gede"
+            ],
+            "ja": [
+              "クンダン・グデ"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q13094254"
+          ],
           "source": [
             "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
           ],
@@ -998,9 +2612,54 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kenkeni"
+        "en": "dunun",
+        "pt": "dundun",
+        "pl": "Dundun",
+        "bg": "Джун-джун",
+        "fr": "Dum dum",
+        "es": "Dunun",
+        "yo": "Dundun",
+        "fi": "dundun",
+        "nl": "Doundoun",
+        "de": "Dunun",
+        "it": "Dunun",
+        "zh": "杜农鼓",
+        "fa": "دونان",
+        "tw": "dunun",
+        "ca": "dunun"
       },
-      "qid": null,
+      "qid": "Q3511343",
+      "aliases": {
+        "pt": [
+          "Djun-djun"
+        ],
+        "fr": [
+          "Dunumba",
+          "Dounounba",
+          "Kenkeni",
+          "Sangban",
+          "Doundoun",
+          "Dununba",
+          "Doundounba"
+        ],
+        "es": [
+          "Dundun",
+          "Djun djun",
+          "Doundoun"
+        ],
+        "nl": [
+          "Kenkeni",
+          "Sangban",
+          "Doundounba"
+        ],
+        "fi": [
+          "dununs",
+          "dun duns"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3511343"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1014,9 +2673,54 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Khol"
+        "en": "khol",
+        "as": "খোল",
+        "es": "Mridanga",
+        "de": "Khol",
+        "nl": "Khol",
+        "fr": "khol",
+        "tr": "Mırdanga",
+        "nn": "Khol",
+        "uk": "Мріданга",
+        "bn": "খোল",
+        "az": "Mırdanqa",
+        "ca": "mridanga",
+        "pt": "Mrdanga",
+        "ta": "கோல்",
+        "tl": "Khol",
+        "bcl": "Khol",
+        "fa": "خول",
+        "pa": "ਖੋਲ"
       },
-      "qid": null,
+      "qid": "Q1436500",
+      "aliases": {
+        "as": [
+          "Khol",
+          "Mridanga",
+          "Mrdanga"
+        ],
+        "es": [
+          "Mridanga de barro",
+          "Mridanga bengalí",
+          "Khol",
+          "Mrdanga",
+          "Mridanga bengali"
+        ],
+        "en": [
+          "mridanga",
+          "mrdanga"
+        ],
+        "ta": [
+          "மிருதங்கம்"
+        ],
+        "fa": [
+          "مردانگا",
+          "میردانگا"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1436500"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1030,9 +2734,186 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kick drum"
+        "en": "kick drum",
+        "zh-hans": "大鼓",
+        "zh-hant": "大鼓",
+        "zh-hk": "大鼓",
+        "zh-cn": "大鼓",
+        "zh-sg": "大鼓",
+        "zh-tw": "大鼓",
+        "pl": "Bęben wielki",
+        "bs": "Bas bubanj",
+        "ko": "큰북",
+        "fr": "grosse caisse",
+        "es": "bombo",
+        "it": "grancassa",
+        "et": "Suur trumm",
+        "id": "Drum bass",
+        "de": "Große Trommel",
+        "de-ch": "Grosse Trommel",
+        "ja": "バスドラム",
+        "el": "μπάσο τύμπανο",
+        "sv": "bastrumma",
+        "nl": "bass drum",
+        "pt": "bombo",
+        "eo": "Bastamburo",
+        "is": "Bassatromma",
+        "sk": "Basový bubon",
+        "ru": "большой барабан",
+        "th": "กลองใหญ่",
+        "nds-nl": "bassdrum",
+        "fi": "bassorumpu",
+        "uk": "бас-барабан",
+        "nn": "basstromme",
+        "cs": "basový buben",
+        "bg": "Голям барабан",
+        "da": "Stortromme",
+        "eu": "Dunbal",
+        "ca": "bombo",
+        "zh": "大鼓",
+        "nb": "stortromme",
+        "ar": "الطبل الكبير",
+        "vi": "Trống trầm",
+        "so": "Narso",
+        "sl": "veliki boben",
+        "ast": "Bombu",
+        "fa": "طبل بزرگ",
+        "pt-br": "bumbo",
+        "gl": "bombo",
+        "arz": "الطبل الكبير",
+        "fj": "Besi lali",
+        "sr": "Bas bubanj",
+        "tr": "Bas davulu",
+        "lv": "lielās bungas",
+        "mi": "pahū nguru",
+        "be-tarask": "вялікі бубен",
+        "he": "תוף בס",
+        "uz": "Katta baraban",
+        "af": "Bastrom",
+        "lt": "didysis būgnas",
+        "hu": "nagydob",
+        "yue": "低音鼓",
+        "az": "Böyük baraban",
+        "te": "బాస్ డ్రమ్"
       },
-      "qid": null,
+      "qid": "Q211028",
+      "aliases": {
+        "pl": [
+          "Taktownik",
+          "Bęben basowy",
+          "Podwójna stopa",
+          "Wielki bęben",
+          "Centralka"
+        ],
+        "ko": [
+          "베이스 드럼"
+        ],
+        "es": [
+          "Grancassa",
+          "Gran cassa",
+          "Bombo de batería",
+          "Bombo de bateria",
+          "bombo macho y hembra"
+        ],
+        "it": [
+          "gran cassa"
+        ],
+        "et": [
+          "Basstrumm"
+        ],
+        "de": [
+          "Kickdrum",
+          "Bass Drum",
+          "Gran Cassa",
+          "Bass-Drum-Rosette",
+          "Basstrommel",
+          "Bassdrum",
+          "Grosse Trommel",
+          "Bassdrumrosette",
+          "Odaiko"
+        ],
+        "ja": [
+          "大太鼓",
+          "バス・ドラム",
+          "バスドラ"
+        ],
+        "el": [
+          "γκραν κάσα"
+        ],
+        "sv": [
+          "Baskagge"
+        ],
+        "nl": [
+          "basdrum",
+          "bassdrum",
+          "base-drum",
+          "basedrum",
+          "base drum"
+        ],
+        "pt": [
+          "Bombo",
+          "Bass drum"
+        ],
+        "eo": [
+          "Tamburego"
+        ],
+        "ru": [
+          "турецкий барабан",
+          "бочка",
+          "кик",
+          "бас-бочка",
+          "бас-барабан"
+        ],
+        "th": [
+          "Bass drum"
+        ],
+        "nds-nl": [
+          "grote tromme"
+        ],
+        "fi": [
+          "isorumpu"
+        ],
+        "uk": [
+          "Бас-бочка",
+          "bass drum"
+        ],
+        "nn": [
+          "Stortromme"
+        ],
+        "cs": [
+          "Velký buben"
+        ],
+        "nb": [
+          "Stor tromme",
+          "Basstromme"
+        ],
+        "zh": [
+          "雙踏大鼓"
+        ],
+        "ar": [
+          "طبل باس"
+        ],
+        "lv": [
+          "basa bungas"
+        ],
+        "lt": [
+          "bosinis būgnas",
+          "boso būgnas"
+        ],
+        "hu": [
+          "basszusdob"
+        ],
+        "yue": [
+          "大鼓"
+        ],
+        "sk": [
+          "kopák",
+          "veľký bubon"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q211028"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1094,9 +2975,31 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kudum"
+        "en": "nakkare",
+        "tr": "nakkare",
+        "fr": "Kudüm",
+        "de": "Kudüm",
+        "fi": "kudüm",
+        "sv": "kudüm",
+        "fa": "ناکاره",
+        "mul": "nakkare"
       },
-      "qid": null,
+      "qid": "Q6441836",
+      "aliases": {
+        "tr": [
+          "Kudüm",
+          "Kudümzen"
+        ],
+        "fr": [
+          "Kudum"
+        ],
+        "fi": [
+          "kudum"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q6441836"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1110,9 +3013,16 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Lambeg"
+        "en": "Lambeg drum",
+        "fr": "Lambeg",
+        "de": "Lambeg Drum",
+        "ga": "druma Lambeg",
+        "nn": "Lambeg-tromme"
       },
-      "qid": null,
+      "qid": "Q745421",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q745421"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1271,9 +3181,32 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Nagado daiko"
+        "en": "nagadō daiko",
+        "ja": "長胴太鼓",
+        "fi": "nagadō daiko"
       },
-      "qid": null,
+      "qid": "Q11653585",
+      "aliases": {
+        "ja": [
+          "宮太鼓"
+        ],
+        "en": [
+          "nagadou-daiko",
+          "nagado-daiko",
+          "miya-daiko",
+          "odaiko"
+        ],
+        "fi": [
+          "ōdaiko",
+          "miya-daiko",
+          "nagado-daiko",
+          "nagadou-daiko",
+          "odaiko"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q11653585"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1319,9 +3252,20 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "O daiko"
+        "en": "ō-daiko",
+        "bg": "О-дайко",
+        "ja": "大太鼓"
       },
-      "qid": null,
+      "qid": "Q12288995",
+      "aliases": {
+        "bg": [
+          "О-Дайко",
+          "Одайко"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q12288995"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1463,9 +3407,30 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Repinique"
+        "en": "repinique",
+        "bg": "Рипаникю",
+        "de": "Repinique",
+        "es": "repinique",
+        "fr": "repinique",
+        "it": "repinique",
+        "ja": "ヘピニキ",
+        "pt": "Repinique",
+        "nl": "repinique",
+        "eo": "repiniko",
+        "fi": "repinique"
       },
-      "qid": null,
+      "qid": "Q255273",
+      "aliases": {
+        "fr": [
+          "repique"
+        ],
+        "fi": [
+          "repique"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q255273"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1495,9 +3460,39 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Rototom"
+        "en": "rototom",
+        "de": "rototom",
+        "eo": "rorotamo",
+        "ja": "ロート・トム",
+        "pl": "rototom",
+        "bg": "Рототоми",
+        "ru": "Рототом",
+        "he": "רוטוטום",
+        "fr": "rototom",
+        "uk": "Рототом",
+        "it": "rototom",
+        "nl": "rototom",
+        "zh": "旋轉鼓",
+        "es": "rototom",
+        "pt": "rototom",
+        "sl": "rototom",
+        "ko": "로토톰"
       },
-      "qid": null,
+      "qid": "Q1515888",
+      "aliases": {
+        "fr": [
+          "Rotto-Toms",
+          "Roto-tom",
+          "Roto-toms"
+        ],
+        "ja": [
+          "ロート・タム",
+          "ロータム"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1515888"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1527,9 +3522,30 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Sakara"
+        "en": "Sakara drum",
+        "pt": "Sakara",
+        "bg": "Сакара",
+        "es": "Sakara",
+        "ca": "sakara",
+        "ja": "サカラドラム",
+        "sw": "Ngoma ya Sakara",
+        "zh": "萨卡拉鼓",
+        "yo": "Ilu Sakara",
+        "ar": "طبل_ساكارا"
       },
-      "qid": null,
+      "qid": "Q3623050",
+      "aliases": {
+        "pt": [
+          "Saqara",
+          "Saqqarah"
+        ],
+        "en": [
+          "Sakara Drum"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3623050"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1559,9 +3575,54 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Sangban"
+        "en": "dunun",
+        "pt": "dundun",
+        "pl": "Dundun",
+        "bg": "Джун-джун",
+        "fr": "Dum dum",
+        "es": "Dunun",
+        "yo": "Dundun",
+        "fi": "dundun",
+        "nl": "Doundoun",
+        "de": "Dunun",
+        "it": "Dunun",
+        "zh": "杜农鼓",
+        "fa": "دونان",
+        "tw": "dunun",
+        "ca": "dunun"
       },
-      "qid": null,
+      "qid": "Q3511343",
+      "aliases": {
+        "pt": [
+          "Djun-djun"
+        ],
+        "fr": [
+          "Dunumba",
+          "Dounounba",
+          "Kenkeni",
+          "Sangban",
+          "Doundoun",
+          "Dununba",
+          "Doundounba"
+        ],
+        "es": [
+          "Dundun",
+          "Djun djun",
+          "Doundoun"
+        ],
+        "nl": [
+          "Kenkeni",
+          "Sangban",
+          "Doundounba"
+        ],
+        "fi": [
+          "dununs",
+          "dun duns"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3511343"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1575,9 +3636,23 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Shime daiko"
+        "en": "shime-daiko",
+        "bg": "Шиме-дайко",
+        "fi": "Shime-daiko",
+        "fr": "Shime-daiko",
+        "sq": "Shime-daiko",
+        "ja": "締太鼓",
+        "az": "Şime-tayko"
       },
-      "qid": null,
+      "qid": "Q4148082",
+      "aliases": {
+        "bg": [
+          "Шиме-Даико"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q4148082"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1591,9 +3666,80 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Slit drum"
+        "en": "slit drum",
+        "pt": "tambor de fenda",
+        "map-bms": "Kenthongan",
+        "jv": "Kenthongan",
+        "fr": "tambour à fente",
+        "ru": "Щелевой барабан",
+        "bjn": "Talotok",
+        "es": "tambores de hendidura",
+        "tr": "Kesik davul",
+        "id": "Kentongan",
+        "ja": "木鼓",
+        "bg": "Слит-дръм",
+        "nl": "spleettrommel",
+        "de": "Schlitztrommel",
+        "hr": "Slit bubanj",
+        "pl": "Tam-tam (bęben szczelinowy)",
+        "eo": "fendotamburo",
+        "hu": "résdob",
+        "it": "tamburo a fessura",
+        "su": "Kohkol",
+        "zh": "木鼓",
+        "sd": "ڦاٽل دھل",
+        "ms": "kentungan",
+        "dag": "Balaŋkɔn",
+        "ca": "Tam-Tam",
+        "uz": "Tirqishli baraban",
+        "fi": "rakorumpu",
+        "et": "pilutrumm",
+        "sl": "boben z režo",
+        "uk": "щілинний барабан",
+        "ko": "슬릿 드럼",
+        "szy": "tuktuk",
+        "gl": "tambor de fenda"
       },
-      "qid": null,
+      "qid": "Q628428",
+      "aliases": {
+        "pt": [
+          "Slit drum",
+          "Tambor de tora"
+        ],
+        "jv": [
+          "Kentongan"
+        ],
+        "es": [
+          "instrumento de raja",
+          "instrumentos de raja",
+          "instrumento rajado",
+          "instrumentos rajados"
+        ],
+        "ja": [
+          "スリットドラム",
+          "スリットゴング",
+          "割れ目太鼓"
+        ],
+        "bg": [
+          "Слит-драм"
+        ],
+        "eo": [
+          "tomtomo"
+        ],
+        "zh": [
+          "木頭鼓",
+          "裂縫鼓",
+          "克罗克"
+        ],
+        "en": [
+          "slit gong",
+          "slit gongs",
+          "gulgul"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q628428"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1624,9 +3770,223 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Snare drum"
+        "en": "snare drum",
+        "zh-hans": "小鼓",
+        "zh-hant": "小鼓",
+        "zh-hk": "小鼓",
+        "zh-cn": "小鼓",
+        "zh-sg": "小鼓",
+        "zh-tw": "小鼓",
+        "pl": "Werbel",
+        "fr": "caisse claire",
+        "bs": "Doboš",
+        "ko": "작은북",
+        "es": "caja",
+        "hu": "pergődob",
+        "it": "rullante",
+        "gl": "caixa",
+        "et": "Väike trumm",
+        "id": "Snare drum",
+        "de": "Kleine Trommel",
+        "ja": "スネアドラム",
+        "el": "Ταμπούρο",
+        "sh": "Doboš",
+        "sv": "virveltrumma",
+        "nl": "kleine trom",
+        "pt": "caixa",
+        "eo": "tambureto",
+        "sk": "Vírivý bubon",
+        "ru": "малый барабан",
+        "sr-el": "Doboš",
+        "sr-ec": "Добош",
+        "th": "กลองเล็ก",
+        "ca": "caixa",
+        "nds-nl": "kleaine tromme",
+        "fi": "pikkurumpu",
+        "uk": "Малий барабан",
+        "cs": "vířivý buben",
+        "hr": "Doboš",
+        "da": "Lilletromme",
+        "sr": "Doboš",
+        "zh": "小鼓",
+        "nb": "skarptromme",
+        "szl": "Wyrbel",
+        "ga": "sreangdhruma",
+        "tl": "Tambol na snare",
+        "nn": "Skarptromme",
+        "en-gb": "snare drum",
+        "fa": "طبل کوچک",
+        "mk": "Добош",
+        "ar": "طبل جانبي",
+        "he": "תוף סנר",
+        "is": "Sneriltromma",
+        "vi": "Trống lẫy",
+        "lv": "mazās bungas",
+        "cy": "drwm tannau",
+        "pt-br": "caixa-de-guerra",
+        "be-tarask": "малы бубен",
+        "eu": "kaxa",
+        "bg": "Малък барабан",
+        "lo": "ກອງເພນ",
+        "sl": "mali boben",
+        "tr": "Trampet",
+        "en-us": "snare drum",
+        "yue": "沙鼓",
+        "uz": "Kichik baraban",
+        "ms": "dram getar",
+        "az": "Kiçik baraban",
+        "te": "స్నేర్ డ్రమ్"
       },
-      "qid": null,
+      "qid": "Q208421",
+      "aliases": {
+        "zh": [
+          "小軍鼓"
+        ],
+        "pl": [
+          "Bęben mały"
+        ],
+        "fr": [
+          "snare",
+          "caisse-claire",
+          "caisses claires"
+        ],
+        "ko": [
+          "스네어 드럼"
+        ],
+        "es": [
+          "Tarolas",
+          "tarola",
+          "redoblete",
+          "caja clara",
+          "caja orquestal",
+          "redoblante"
+        ],
+        "it": [
+          "Tamburo rullante",
+          "Rullantino",
+          "snare"
+        ],
+        "de": [
+          "rührtrommel",
+          "snare-Trommel",
+          "snaredrum",
+          "rimshot",
+          "tarola"
+        ],
+        "ja": [
+          "サイドドラム",
+          "小太鼓",
+          "スネア・ドラム"
+        ],
+        "el": [
+          "Snare",
+          "Σνερ"
+        ],
+        "sv": [
+          "militärtrumma"
+        ],
+        "nl": [
+          "snarentrom",
+          "snare trommel",
+          "snare",
+          "snaredrum",
+          "snare trom",
+          "snare drum",
+          "paradetrom",
+          "snaretrommel",
+          "snaardrum",
+          "snaartrom"
+        ],
+        "pt": [
+          "tarola",
+          "caixa clara"
+        ],
+        "eo": [
+          "knartamburo",
+          "rultamburo"
+        ],
+        "sk": [
+          "Snare drum"
+        ],
+        "ru": [
+          "рабочий барабан"
+        ],
+        "sr": [
+          "Добош"
+        ],
+        "th": [
+          "Snare drum"
+        ],
+        "ca": [
+          "Redoblant",
+          "Tarola",
+          "Caixa clara",
+          "Redoblet"
+        ],
+        "nds-nl": [
+          "snoartromme",
+          "snare drum",
+          "kleine trom",
+          "kleane trom"
+        ],
+        "fi": [
+          "virveli",
+          "virvelirumpu",
+          "sotilasrumpu"
+        ],
+        "cs": [
+          "virbl"
+        ],
+        "en": [
+          "caixa",
+          "war snare",
+          "shallow snare drum",
+          "caja",
+          "snare",
+          "side drum"
+        ],
+        "nb": [
+          "Lilletromme",
+          "Lille tromme"
+        ],
+        "ar": [
+          "طبل سنير"
+        ],
+        "lv": [
+          "kara bungas",
+          "militārās bungas"
+        ],
+        "pt-br": [
+          "tarol",
+          "tambor militar",
+          "caixa"
+        ],
+        "id": [
+          "caixa",
+          "caja",
+          "snare drum yang dangkal"
+        ],
+        "uk": [
+          "snare drum"
+        ],
+        "ga": [
+          "taobhdhruma",
+          "druma taoibh",
+          "druma sreinge"
+        ],
+        "yue": [
+          "小鼓"
+        ],
+        "cy": [
+          "drwm gwifrau"
+        ],
+        "ms": [
+          "dram samping"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q208421"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1673,9 +4033,35 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Surdo"
+        "en": "surdo",
+        "fr": "surdo",
+        "bg": "сурдо",
+        "ca": "surdo",
+        "da": "surdo",
+        "de": "Surdo",
+        "es": "surdo",
+        "it": "surdo",
+        "ja": "スルド",
+        "nds-nl": "surdo",
+        "pt": "surdo",
+        "sv": "surdo",
+        "nl": "surdo",
+        "eo": "surdo",
+        "zh": "蘇爾多",
+        "th": "ซูร์ดู",
+        "fi": "surdo",
+        "pt-br": "surdo",
+        "no": "surdo"
       },
-      "qid": null,
+      "qid": "Q940274",
+      "aliases": {
+        "zh": [
+          "蘇多鼓"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q940274"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1754,9 +4140,69 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Taiko"
+        "en": "taiko",
+        "hu": "japándob",
+        "ar": "تايكو",
+        "bg": "Тайко",
+        "bn": "তাইকো",
+        "cs": "taiko",
+        "de": "Taiko",
+        "eo": "Taiko",
+        "es": "taiko",
+        "fa": "تایکو",
+        "fi": "taiko",
+        "fr": "taiko",
+        "he": "טאיקו",
+        "id": "Taiko",
+        "it": "Taiko",
+        "ja": "和太鼓",
+        "ko": "태고",
+        "ml": "ടയ്കോ",
+        "my": "ဒိုင်ကိုဒရမ်",
+        "nl": "wadaiko",
+        "pl": "taiko",
+        "pt": "taiko",
+        "ru": "Тайко",
+        "sv": "taiko",
+        "tr": "Taiko",
+        "zh": "太鼓",
+        "ro": "Taiko",
+        "da": "Taiko",
+        "mk": "тајко",
+        "ca": "taiko",
+        "vi": "Taiko",
+        "uk": "Тайко",
+        "hy": "Թայկո",
+        "uz": "Taiko",
+        "sl": "Taiko (boben)",
+        "sr": "Таико",
+        "az": "Tayko",
+        "zh-hans": "太鼓",
+        "zh-cn": "太鼓"
       },
-      "qid": null,
+      "qid": "Q221769",
+      "aliases": {
+        "en": [
+          "wadaiko",
+          "Japanese drum"
+        ],
+        "nl": [
+          "taiko"
+        ],
+        "eo": [
+          "japana tamburego"
+        ],
+        "fi": [
+          "wadaiko"
+        ],
+        "hu": [
+          "taiko",
+          "vadaiko"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q221769"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1802,9 +4248,28 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Tamborim"
+        "en": "tamborim",
+        "pt": "tamborim",
+        "de": "Tamborim",
+        "ja": "タンボリン",
+        "fr": "tamborim",
+        "it": "tamborim",
+        "nl": "tamborim",
+        "eo": "brazila tamburino",
+        "zh": "丹波令鼓",
+        "th": "ตังโบริง",
+        "fa": "تنبور",
+        "ms": "Tamborim"
       },
-      "qid": null,
+      "qid": "Q1751598",
+      "aliases": {
+        "pt": [
+          "tamborim africano"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1751598"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1834,9 +4299,180 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Tambourine"
+        "en": "tambourine",
+        "hi": "खँजड़ी",
+        "zh-hans": "铃鼓",
+        "zh-hant": "鈴鼓",
+        "zh-hk": "鈴鼓",
+        "zh-cn": "铃鼓",
+        "zh-sg": "铃鼓",
+        "zh-tw": "鈴鼓",
+        "eo": "tamburino",
+        "bo": "སིལ་རྔ།",
+        "eu": "pandero",
+        "ko": "탬버린",
+        "ro": "tamburină",
+        "be-tarask": "бубен",
+        "et": "tamburiin",
+        "id": "tamborin",
+        "nn": "tamburin",
+        "cs": "tamburína",
+        "el": "ντέφι",
+        "gu": "ખંજરી",
+        "mr": "खंजिरी",
+        "ne": "खैंजडी",
+        "hr": "tamburin",
+        "tl": "tamburina",
+        "nl": "tamboerijn",
+        "da": "tamburin",
+        "sv": "tamburin",
+        "es": "pandereta",
+        "ru": "бубен",
+        "fr": "tambourin",
+        "gl": "pandeireta",
+        "zh": "鈴鼓",
+        "pt": "pandeireta",
+        "ml": "ടാംബോറിൻ",
+        "ca": "pandereta",
+        "de": "Tamburin",
+        "it": "tamburello",
+        "uk": "бубон",
+        "fi": "tamburiini",
+        "ja": "タンバリン",
+        "pl": "bębenek",
+        "ta": "வந்திரதம்",
+        "nb": "tamburin",
+        "ga": "tambóirín",
+        "be": "бубен",
+        "sr": "даире",
+        "kv": "кучикгор",
+        "mn": "хэнгэрэг",
+        "sah": "дүҥүр",
+        "sh": "tamburin",
+        "hy": "դափ",
+        "sl": "tamburin",
+        "sk": "tamburína",
+        "lv": "tamburīns",
+        "chr": "ᏌᎨ ᎠᎱᎵ ᎦᏃᏴᎵᏍᏙᏗ",
+        "kbp": "đoŋaɣ",
+        "ast": "pandereta",
+        "af": "tamboeryn",
+        "cy": "tambwrîn",
+        "ky": "бубен",
+        "ms": "tamborin",
+        "th": "แทมบูรีน",
+        "hu": "tamburin",
+        "tg": "бубен",
+        "kk": "сылдырмақ",
+        "yue": "鈴鼓",
+        "bcl": "tamborin",
+        "jv": "tambur",
+        "tt": "бубен",
+        "mg": "ampongatapaka",
+        "bs": "tambura",
+        "ar": "دف صغير",
+        "ha": "tambourine",
+        "scn": "Tammurinu",
+        "cv": "Çурхах (мусăк инструменчĕ)",
+        "mzn": "دس‌دایره",
+        "he": "תוף מרים",
+        "az": "Buben",
+        "tr": "Tef",
+        "fa": "دایره‌زنگی",
+        "shn": "သႅင်ႇၶိူဝ်း"
       },
-      "qid": null,
+      "qid": "Q193666",
+      "aliases": {
+        "eu": [
+          "panderojole"
+        ],
+        "he": [
+          "טמבורין"
+        ],
+        "el": [
+          "nτέφια",
+          "ῥόμβος"
+        ],
+        "ne": [
+          "खैंजरी"
+        ],
+        "tl": [
+          "tamburino",
+          "panderitas",
+          "tamborino",
+          "pandiritas",
+          "tambourine",
+          "pandiretas",
+          "pandero",
+          "tamburin"
+        ],
+        "da": [
+          "tambourin"
+        ],
+        "fr": [
+          "tambour de basque"
+        ],
+        "pl": [
+          "tamburyn",
+          "baskijski bubon"
+        ],
+        "ru": [
+          "барабан басков",
+          "тамбурин",
+          "бубон"
+        ],
+        "cy": [
+          "tabwrdd",
+          "tambwrin"
+        ],
+        "it": [
+          "tamburello basco"
+        ],
+        "ja": [
+          "タンブリン"
+        ],
+        "uk": [
+          "тамбурина"
+        ],
+        "id": [
+          "tamburin"
+        ],
+        "tt": [
+          "дөнгер",
+          "дөмбер",
+          "думбырый",
+          "думбыра",
+          "төнгер",
+          "шалтыравык",
+          "шалдыравык",
+          "шылтыравык",
+          "шөлдер",
+          "шелдерле барабан",
+          "бубон"
+        ],
+        "chr": [
+          "ᎤᏌᎨ ᎠᎱᎵ ᎦᏃᏴᎵᏍᏙᏗ"
+        ],
+        "be": [
+          "бубон"
+        ],
+        "kk": [
+          "сылдырмақ (аспап)"
+        ],
+        "bs": [
+          "тамбура"
+        ],
+        "nl": [
+          "beltrom",
+          "pandeiro"
+        ],
+        "shn": [
+          "တမ်ႇပူဝ်ႇရိၼ်း"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q193666"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -1946,9 +4582,19 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Tenor drum"
+        "en": "Scottish tenor drum",
+        "fr": "ténor",
+        "ko": "스코티시 테너 드럼"
       },
-      "qid": null,
+      "qid": "Q7438126",
+      "aliases": {
+        "fr": [
+          "tenor drum"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q7438126"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -2010,9 +4656,75 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Timbale"
+        "en": "cowbell",
+        "de": "Kuhglocke",
+        "an": "Cencerro",
+        "bg": "Пастирски звънец",
+        "ca": "esquellot",
+        "cs": "cowbell",
+        "da": "Koklokke",
+        "es": "cencerro",
+        "eu": "Zintzarri",
+        "fi": "Lehmänkello",
+        "fr": "cencerro",
+        "he": "קאמפאנה",
+        "it": "campanaccio",
+        "ja": "カウベル",
+        "ko": "카우벨",
+        "nl": "koebel",
+        "pl": "krowi dzwonek",
+        "pt": "campana",
+        "ru": "ковбелл",
+        "scn": "Cianciana",
+        "sv": "koskälla",
+        "uk": "Тронка",
+        "th": "คาวเบล",
+        "nb": "kubjelle",
+        "tr": "İnek çanı (çalgı)",
+        "sk": "Cow-bell",
+        "zh-hant": "牛鈴",
+        "zh": "牛鈴",
+        "uz": "Kovbell",
+        "sl": "kravji zvonec",
+        "ha": "Kyauren cowbell",
+        "fa": "زنگ گاوی",
+        "eo": "bovtintilo"
       },
-      "qid": null,
+      "qid": "Q775570",
+      "aliases": {
+        "fr": [
+          "Sonnailles",
+          "Sonnailles (musique)"
+        ],
+        "pt": [
+          "choca",
+          "cincerro",
+          "chocalho",
+          "timbale"
+        ],
+        "pl": [
+          "cowbell"
+        ],
+        "zh": [
+          "牛铃"
+        ],
+        "de": [
+          "Cowbell",
+          "Campana"
+        ],
+        "ru": [
+          "колокольчик"
+        ],
+        "en": [
+          "Musical Cowbells"
+        ],
+        "fa": [
+          "ساز زنگ گاوی"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q775570"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -2026,9 +4738,194 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Timpani"
+        "en": "timpani",
+        "zh-hans": "定音鼓",
+        "zh-hant": "定音鼓",
+        "zh-hk": "定音鼓",
+        "zh-cn": "定音鼓",
+        "zh-sg": "定音鼓",
+        "zh-tw": "定音鼓",
+        "pl": "Kotły",
+        "eu": "Tinbal",
+        "he": "טימפני",
+        "fr": "timbales",
+        "ko": "팀파니",
+        "es": "timbal de concierto",
+        "hu": "üstdob",
+        "it": "timpano",
+        "et": "timpan",
+        "de": "Pauke",
+        "ml": "ടിംപാനി",
+        "ja": "ティンパニ",
+        "el": "Τυμπάνια",
+        "vi": "Trống định âm",
+        "ia": "Timbales",
+        "sv": "timpani",
+        "nl": "pauk",
+        "pt": "tímpano",
+        "eo": "Timbalo",
+        "is": "Pákur",
+        "sk": "Tympan",
+        "ru": "литавры",
+        "tr": "Timpani",
+        "th": "กลองทิมปานี",
+        "ro": "timpan",
+        "ca": "timbales",
+        "fi": "patarummut",
+        "uk": "Литаври",
+        "sl": "pavke",
+        "nn": "pauke",
+        "cs": "tympány",
+        "fa": "تیمپانی",
+        "bg": "тимпан",
+        "hr": "Timpani",
+        "lt": "Timpanas",
+        "da": "pauke",
+        "tl": "Timpani",
+        "zh": "定音鼓",
+        "sr": "Тимпан",
+        "bs": "Timpan",
+        "nb": "pauke",
+        "ga": "tiompán",
+        "lv": "timpāni",
+        "be": "Літаўры",
+        "sco": "timpani",
+        "mk": "тимпан",
+        "kk": "Литавралар",
+        "hy": "Լիտավր",
+        "ka": "დაფდაფი",
+        "id": "Timpani",
+        "kbp": "Timbaalɩ",
+        "af": "Keteltrom",
+        "sh": "Timpani",
+        "cy": "Timpani",
+        "sd": "نغارو",
+        "ar": "دفية",
+        "ms": "Timpani",
+        "wuu": "定音鼓",
+        "yue": "定音鼓",
+        "be-tarask": "літаўры",
+        "uz": "Litavra",
+        "ky": "Литавра",
+        "bn": "টিম্পানি",
+        "az": "Litavra",
+        "gl": "Timbal sinfónico",
+        "te": "తిమ్పానీ"
       },
-      "qid": null,
+      "qid": "Q189737",
+      "aliases": {
+        "pl": [
+          "timpani"
+        ],
+        "he": [
+          "תוף דוד",
+          "טימפאני",
+          "תונפן"
+        ],
+        "es": [
+          "Timbal",
+          "Timbal grande",
+          "Timpani"
+        ],
+        "et": [
+          "timpanid"
+        ],
+        "de": [
+          "Kesselpauke",
+          "Timpano",
+          "Paukist",
+          "Timpani"
+        ],
+        "ml": [
+          "Timpani"
+        ],
+        "ja": [
+          "ティンパニイ",
+          "ケトルドラム",
+          "ティンパニー",
+          "Timp"
+        ],
+        "vi": [
+          "Timpani"
+        ],
+        "sv": [
+          "Tympani"
+        ],
+        "nl": [
+          "pauken"
+        ],
+        "sk": [
+          "Tympany"
+        ],
+        "ru": [
+          "Литавра"
+        ],
+        "th": [
+          "Timpani",
+          "ทิมปานี"
+        ],
+        "ca": [
+          "Timbal de concert",
+          "Timbala",
+          "Les timbales"
+        ],
+        "uk": [
+          "Литаврист",
+          "Літаври",
+          "timpani"
+        ],
+        "sl": [
+          "timpani"
+        ],
+        "nn": [
+          "Timpani",
+          "Paukar"
+        ],
+        "cs": [
+          "Tympán"
+        ],
+        "bg": [
+          "Тимпани"
+        ],
+        "hr": [
+          "Timpan"
+        ],
+        "nb": [
+          "Timpani",
+          "Pauker"
+        ],
+        "el": [
+          "Τύμπανο"
+        ],
+        "en": [
+          "kettledrums",
+          "timps",
+          "timpano",
+          "tympani",
+          "kettledrum",
+          "tympany",
+          "timpany",
+          "kettle drum",
+          "timpanum"
+        ],
+        "ar": [
+          "نقّارية"
+        ],
+        "fr": [
+          "timbales symphoniques"
+        ],
+        "fi": [
+          "patarumpu",
+          "timpani"
+        ],
+        "it": [
+          "timpano sinfonico",
+          "timpano da orchestra"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q189737"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -2058,9 +4955,29 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Toere"
+        "en": "pate",
+        "ru": "пате",
+        "fr": "To'ere",
+        "en-gb": "pate",
+        "zh": "帕泰鼓",
+        "ja": "パテ",
+        "pt": "Pate (instrumento)",
+        "zh-hans": "帕泰鼓",
+        "zh-cn": "帕泰鼓",
+        "fa": "پاته"
       },
-      "qid": null,
+      "qid": "Q2081927",
+      "aliases": {
+        "fr": [
+          "'ihara",
+          "Toere",
+          "Tokere",
+          "I'hara"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q2081927"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -2107,9 +5024,59 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Tombak"
+        "en": "tonbak",
+        "fr": "zarb",
+        "de": "Tombak",
+        "ar": "كاسور",
+        "fa": "تمبک",
+        "ja": "トンバク",
+        "sv": "tombak",
+        "ca": "tombak",
+        "he": "טומבק",
+        "ru": "Томбак",
+        "es": "Tombak",
+        "arz": "كاسور",
+        "mzn": "لاک‌سری",
+        "zh": "札巴鼓",
+        "it": "tombak"
       },
-      "qid": null,
+      "qid": "Q3574843",
+      "aliases": {
+        "fr": [
+          "tombak",
+          "tonbak",
+          "donbak",
+          "dombak"
+        ],
+        "ca": [
+          "zarb"
+        ],
+        "fa": [
+          "تنبک"
+        ],
+        "en": [
+          "tombak",
+          "dombak",
+          "donbak",
+          "zarb"
+        ],
+        "mzn": [
+          "تومبک",
+          "تنبک",
+          "د سر کوتن",
+          "کوتن",
+          "لاک",
+          "لاکسری",
+          "تمبک"
+        ],
+        "he": [
+          "טונבק",
+          "זרב"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3574843"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -2155,9 +5122,20 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Uchiwa daiko"
+        "en": "uchiwa daiko",
+        "ja": "団扇太鼓",
+        "sl": "Učiva daiko",
+        "zh": "團扇太鼓"
       },
-      "qid": null,
+      "qid": "Q11420300",
+      "aliases": {
+        "ja": [
+          "うちわ太鼓"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q11420300"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],

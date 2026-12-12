@@ -1678,7 +1678,7 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Alto"
+            "en": "Koncovka alto"
           },
           "qid": null,
           "source": [
@@ -2072,7 +2072,7 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Tenor"
+            "en": "Overtone tenor"
           },
           "qid": null,
           "source": [

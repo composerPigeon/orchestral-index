@@ -18,9 +18,70 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Aeolian harp"
+        "en": "aeolian harp",
+        "ru": "эолова арфа",
+        "eo": "Ventoharpo",
+        "bg": "Еолова арфа",
+        "nl": "aeolusharp",
+        "pt": "harpa eólica",
+        "et": "Tuulekannel",
+        "sr": "Еолска харфа",
+        "de": "Äolsharfe",
+        "sv": "eolsharpa",
+        "hu": "eolhárfa",
+        "fr": "harpe éolienne",
+        "uk": "Еолова арфа",
+        "fi": "tuulikannel",
+        "zh": "风鸣琴",
+        "da": "Æolsharpe",
+        "ja": "エオリアン・ハープ",
+        "es": "arpa eólica",
+        "it": "arpa eolia",
+        "ga": "cláirseach aeolach",
+        "nn": "Vindharpe",
+        "pl": "Harfa eolska",
+        "ca": "arpa eòlica",
+        "hy": "եվոլական տավիղ",
+        "mk": "Еолска харфа",
+        "sat": "ᱦᱚᱭ ᱵᱟᱱᱟᱢ",
+        "cs": "eolská harfa",
+        "tr": "rüzgar arpı",
+        "sl": "eolska harfa",
+        "lt": "Eolo arfa",
+        "ar": "جنك هوائي"
       },
-      "qid": null,
+      "qid": "Q255358",
+      "aliases": {
+        "es": [
+          "arpa eolica"
+        ],
+        "de": [
+          "Aeolsharfe",
+          "Geisterharfe",
+          "Windharfe",
+          "Wetterharfe"
+        ],
+        "tr": [
+          "Aiolos arpı"
+        ],
+        "sl": [
+          "harfa duhov",
+          "Eolova harfa"
+        ],
+        "hu": [
+          "aeolhárfa",
+          "szélhárfa"
+        ],
+        "ru": [
+          "воздушная арфа"
+        ],
+        "it": [
+          "arpe eolie"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q255358"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -34,9 +95,45 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Air horn"
+        "en": "air horn",
+        "zh-hans": "空气喇叭",
+        "zh-hant": "空氣喇叭",
+        "zh-hk": "空氣喇叭",
+        "id": "Klakson angin",
+        "nl": "gastoeter",
+        "zh": "空氣喇叭",
+        "gu": "uttam",
+        "de": "Typhon",
+        "ru": "воздушный рожок",
+        "ar": "بوق هوائي",
+        "el": "κόρνα αέρα",
+        "uk": "Тифон (пристрій)",
+        "ka": "ტიფონი (მოწყობილობა)",
+        "fr": "avertisseur à air"
       },
-      "qid": null,
+      "qid": "Q1003090",
+      "aliases": {
+        "zh": [
+          "氣喇叭",
+          "空氣揚聲器",
+          "风按",
+          "風按",
+          "氣笛"
+        ],
+        "id": [
+          "Air horn"
+        ],
+        "en": [
+          "fog signal",
+          "tyfon"
+        ],
+        "fr": [
+          "trompes"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1003090"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],

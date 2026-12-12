@@ -1,0 +1,26 @@
+name: orchestralindex
+
+services:
+  airflow:
+    image: apache/airflow:3.4.0-python3.14
+    command:
+      - bash
+      - -ec
+      - |
+        airflow db migrate
+        airflow pools set wikidata "$${WIKIDATA_POOL_SLOTS}" 'Concurrent Wikidata discovery batches'
+        exec airflow standalone
+    environment:
+      AIRFLOW__CORE__DAGS_FOLDER: /workspace/orchestralindex/src/scraper/airflow/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__PARALLELISM: "4"
+      PYTHONPATH: /workspace/orchestralindex
+      WIKIDATA_POOL_SLOTS: ${WIKIDATA_POOL_SLOTS:-2}
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ../../..:/workspace/orchestralindex
+      - airflow-home:/opt/airflow
+
+volumes:
+  airflow-home:

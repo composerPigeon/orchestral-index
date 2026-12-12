@@ -18,9 +18,97 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Alphorn"
+        "en": "alphorn",
+        "lb": "Alphorn",
+        "pt": "Trompa alpina",
+        "eo": "Alpkorno",
+        "pl": "róg alpejski",
+        "gd": "Alpenhorn",
+        "ru": "альпийский рог",
+        "fr": "cor des Alpes",
+        "ko": "알파인 호른",
+        "he": "קרן האלפים",
+        "sr-el": "Alpski rog",
+        "sr-ec": "Алпски рог",
+        "es": "Trompa de los Alpes",
+        "ro": "Cornul Alpilor",
+        "oc": "Trompa deus Aups",
+        "fi": "alppitorvi",
+        "it": "corno alpino",
+        "et": "Alpisarv",
+        "de": "Alphorn",
+        "ja": "アルプホルン",
+        "nn": "Alpehorn",
+        "sv": "Alphorn",
+        "nl": "alpenhoorn",
+        "ca": "Trompa deus Aups",
+        "nb": "alpehorn",
+        "ar": "بوق ألبي",
+        "uk": "альпійський горн",
+        "sr": "Алпски рог",
+        "gsw": "Alphorn",
+        "da": "Alpehorn",
+        "zh": "阿尔卑斯长角号",
+        "ga": "corn Alpach",
+        "cs": "alpský roh",
+        "hu": "alpesi kürt",
+        "sl": "Alpski rog",
+        "uz": "Alp shoxi",
+        "af": "Alpehoring",
+        "fa": "آلفرن",
+        "hy": "ալպհորն",
+        "id": "Alphorn"
       },
-      "qid": null,
+      "qid": "Q685206",
+      "aliases": {
+        "eo": [
+          "Alpokorno"
+        ],
+        "pl": [
+          "alphorn"
+        ],
+        "fr": [
+          "Alphorn"
+        ],
+        "he": [
+          "קרן אלפים"
+        ],
+        "es": [
+          "Cuerno de los Alpes",
+          "Corno de los Alpes",
+          "Alphorn",
+          "Cuerno alpino",
+          "Trompa alpina",
+          "Alforn"
+        ],
+        "ro": [
+          "Alphorn"
+        ],
+        "it": [
+          "Corno delle Alpi",
+          "alphorn",
+          "corno svizzero"
+        ],
+        "de": [
+          "Alpenhorn"
+        ],
+        "ja": [
+          "アルペンホルン"
+        ],
+        "en": [
+          "alpenhorn",
+          "alpine horn"
+        ],
+        "hu": [
+          "havasi kürt"
+        ],
+        "ga": [
+          "alpchorn"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q685206"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -179,9 +267,39 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cimbasso"
+        "en": "cimbasso",
+        "de": "Cimbasso",
+        "cs": "Cimbasso",
+        "eo": "Cimbasso",
+        "fi": "Cimbasso",
+        "fr": "cimbasso",
+        "it": "cimbasso",
+        "nn": "Cimbasso",
+        "sv": "Cimbasso",
+        "nl": "cimbasso",
+        "nb": "Cimbasso",
+        "gd": "Cimbasso",
+        "en-gb": "cimbasso",
+        "pcd": "Cimbasso",
+        "da": "Kontrabasbasun",
+        "zh": "有鍵低音長號",
+        "uk": "чімбасо",
+        "ja": "チンバッソ",
+        "es": "Cimbasso",
+        "fa": "سیمباسو"
       },
-      "qid": null,
+      "qid": "Q749247",
+      "aliases": {
+        "nb": [
+          "cimbasso"
+        ],
+        "uk": [
+          "cimbasso"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q749247"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -211,9 +329,133 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cornet"
+        "en": "cornet",
+        "pl": "kornet",
+        "eu": "korneta",
+        "be": "карнет",
+        "ko": "코넷",
+        "he": "קורנית",
+        "fr": "cornet à pistons",
+        "es": "corneta",
+        "oc": "cornet",
+        "hu": "kornett",
+        "it": "cornetta",
+        "gl": "corneta",
+        "et": "kornet",
+        "de": "Kornett",
+        "ja": "コルネット",
+        "sh": "kornet",
+        "my": "ကောနက်",
+        "sv": "kornett",
+        "nl": "kornet",
+        "pt": "corneta",
+        "eo": "korneto",
+        "is": "kornett",
+        "ru": "корнет",
+        "fy": "kornet",
+        "th": "คอร์เนต",
+        "ca": "corneta",
+        "fi": "kornetti",
+        "uk": "корнет",
+        "nn": "kornett",
+        "cs": "kornet",
+        "fa": "کورنت",
+        "hr": "kornet",
+        "da": "kornet",
+        "lt": "kornetas",
+        "tr": "kornet",
+        "nb": "kornett",
+        "zh": "短號",
+        "ga": "coirnéad",
+        "hy": "կոռնետ",
+        "sr": "корнет",
+        "ar": "شياع",
+        "ro": "cornet",
+        "gsw": "Kornett",
+        "uz": "kornet",
+        "ast": "corneta",
+        "ky": "корнет",
+        "be-tarask": "карнэт",
+        "pcd": "cornet à pistons",
+        "pt-br": "corneta",
+        "zh-tw": "短號",
+        "zh-hant": "短號",
+        "zh-hans": "短号",
+        "frr": "kornet",
+        "sl": "kornet",
+        "sr-ec": "корнет",
+        "en-us": "cornet",
+        "yue": "短號",
+        "cy": "cornet",
+        "shn": "ၶူဝ်းၼႅတ်ႉ",
+        "nov": "kornete",
+        "te": "కార్నెట్"
       },
-      "qid": null,
+      "qid": "Q202027",
+      "aliases": {
+        "fr": [
+          "cornet a pistons",
+          "cornet à piston"
+        ],
+        "es": [
+          "corneta de pistones"
+        ],
+        "de": [
+          "Cornet a Pistons",
+          "Cornet à Pistons"
+        ],
+        "ja": [
+          "ソプラノコルネット"
+        ],
+        "nl": [
+          "cornet"
+        ],
+        "pt": [
+          "cornetas",
+          "cornet"
+        ],
+        "ru": [
+          "корнет-а-пистон"
+        ],
+        "th": [
+          "คอร์เน็ท"
+        ],
+        "uz": [
+          "kornet-a-piston"
+        ],
+        "pl": [
+          "piston"
+        ],
+        "ar": [
+          "شِيّاع"
+        ],
+        "uk": [
+          "cornet"
+        ],
+        "it": [
+          "cornetta a pistoni"
+        ],
+        "sr-ec": [
+          "корнет (инструмент)"
+        ],
+        "yue": [
+          "郵號",
+          "角號"
+        ],
+        "be": [
+          "карнет (музычны інструмент)"
+        ],
+        "cy": [
+          "corned"
+        ],
+        "shn": [
+          "ပီႇဢူတ်ႇလူင်",
+          "ပီႇငွၵ်းလူင်"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q202027"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -226,9 +468,21 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Cornet soprano"
+            "en": "soprano cornet",
+            "sv": "soprankornett",
+            "zh": "高音短號",
+            "it": "cornetta soprano Mib",
+            "fr": "cornet soprano"
           },
-          "qid": null,
+          "qid": "Q7563205",
+          "aliases": {
+            "fr": [
+              "cornet en si bémol"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q7563205"
+          ],
           "source": [
             "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
           ],
@@ -244,9 +498,64 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cornett"
+        "en": "cornett",
+        "eo": "Klariono",
+        "ca": "cornetto",
+        "de": "Zink",
+        "it": "cornetto",
+        "da": "Zink",
+        "fr": "cornet à bouquin",
+        "bg": "цинк",
+        "cs": "cink",
+        "fi": "sinkki",
+        "hu": "cink",
+        "ja": "ツィンク",
+        "es": "cornetto",
+        "he": "קורנטו",
+        "ru": "корнет",
+        "nl": "zink",
+        "pt": "corneto",
+        "nn": "Zinke",
+        "oc": "Cornetto",
+        "sv": "sinka",
+        "pl": "Cynki",
+        "ko": "코르넷",
+        "nb": "Zink",
+        "stq": "Sink",
+        "et": "Kornett",
+        "zh": "木管號",
+        "eu": "Cornetto",
+        "uk": "Корнет",
+        "pt-br": "corneto",
+        "fa": "کورنت",
+        "cy": "corneto",
+        "az": "Kornet (musiqi aləti)"
       },
-      "qid": null,
+      "qid": "Q204638",
+      "aliases": {
+        "en": [
+          "zink",
+          "cornetto"
+        ],
+        "es": [
+          "corneta curva"
+        ],
+        "sv": [
+          "zinka"
+        ],
+        "hu": [
+          "cornett"
+        ],
+        "ru": [
+          "цинк"
+        ],
+        "ja": [
+          "コルネット"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q204638"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -277,9 +586,39 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Cornettino"
+        "en": "cornettino",
+        "de": "Cornettin",
+        "fi": "sopraanosinkki",
+        "sv": "sopransinka",
+        "it": "cornettino",
+        "uk": "Корнеттіно",
+        "fr": "cornet à bouquin sopranino"
       },
-      "qid": null,
+      "qid": "Q5171699",
+      "aliases": {
+        "en": [
+          "treble cornetto",
+          "corñio",
+          "soprano cornett"
+        ],
+        "de": [
+          "Kornettin",
+          "Klein Discant Zink",
+          "Quart-Zink",
+          "Klein Diskant Zink",
+          "Diskant Zink",
+          "Krummer Diskant Zink",
+          "kleiner Zink",
+          "Quartzink"
+        ],
+        "fr": [
+          "cornet à bouquin soprano",
+          "cornettino"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q5171699"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -293,9 +632,204 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Didgeridoo"
+        "en": "didgeridoo",
+        "lb": "Didgeridoo",
+        "eu": "didgeridoo",
+        "pl": "didgeridoo",
+        "he": "דידג'רידו",
+        "fr": "didjeridoo",
+        "es": "didgeridoo",
+        "hu": "didzseridu",
+        "it": "didgeridoo",
+        "gl": "didgeridoo",
+        "et": "didžeriduu",
+        "id": "didgeridoo",
+        "de": "Didgeridoo",
+        "ja": "ディジュリドゥ",
+        "br": "didjeridou",
+        "sh": "didžeridu",
+        "ga": "didiridiú",
+        "nl": "didgeridoo",
+        "ar": "ديدجيريدو",
+        "sv": "didgeridoo",
+        "pt": "didjeridu",
+        "eo": "diĝeriduo",
+        "sk": "didgeridoo",
+        "su": "digeridu",
+        "ru": "диджериду",
+        "sr-el": "didžeridu",
+        "sr-ec": "диџериду",
+        "tr": "didgeridoo",
+        "ca": "didjeridú",
+        "fi": "didgeridoo",
+        "uk": "діджеріду",
+        "sl": "didžeridu",
+        "cs": "didgeridoo",
+        "fa": "دیجریدو",
+        "bg": "диджериду",
+        "hr": "didžeridu",
+        "lt": "didžeridū",
+        "csb": "didgeridoo",
+        "da": "didgeridoo",
+        "sr": "диџериду",
+        "nb": "didjeridu",
+        "ms": "didjeridoo",
+        "sco": "didgeridoo",
+        "zh": "迪吉里杜管",
+        "nn": "didjeridu",
+        "sa": "डिड्जेरिडू",
+        "hi": "दिद्गेरिदूओ",
+        "kn": "ದಿದ್ಗೆರಿದು",
+        "mk": "диџериду",
+        "pms": "digeridó",
+        "kk": "диджеридо",
+        "en-ca": "didgeridoo",
+        "en-gb": "didgeridoo",
+        "pt-br": "didjeridu",
+        "el": "ντιντζεριντού",
+        "lv": "didžeridū",
+        "ko": "디저리두",
+        "be": "дзіджэрыду",
+        "yue": "澳洲吹管",
+        "arz": "ديد جيريدو",
+        "se": "didjeridu",
+        "bs": "Didžeridu",
+        "az": "Didjeridu",
+        "is": "Didgeridoo",
+        "mul": "didgeridoo"
       },
-      "qid": null,
+      "qid": "Q189388",
+      "aliases": {
+        "pl": [
+          "Dzidziridu",
+          "Didjeridoo",
+          "Didjeridu"
+        ],
+        "he": [
+          "דיג'רידו",
+          "יאדקי",
+          "דיג'",
+          "דידג'",
+          "דיג'ירידו"
+        ],
+        "fr": [
+          "didjéridoo",
+          "didgeridoo",
+          "didjeridu",
+          "didjeridou"
+        ],
+        "es": [
+          "Dityeridoo",
+          "Diyeridú",
+          "Diyiridú",
+          "Ditjeridoo",
+          "Dityeridú",
+          "Diyiridu",
+          "Dicheridú",
+          "Dityeridu",
+          "Dicheridu",
+          "Ditgeridoo",
+          "Yidaki",
+          "Didjeridu",
+          "Digeridoo",
+          "Diyeridu"
+        ],
+        "it": [
+          "digeridu",
+          "didgeridù",
+          "digeridoo",
+          "didjeridoo"
+        ],
+        "et": [
+          "didgeridoo"
+        ],
+        "de": [
+          "Slideridoo",
+          "Yidaki",
+          "Didjeridu"
+        ],
+        "ja": [
+          "ディジュリドゥー",
+          "ディジェリドゥ",
+          "ディジュ",
+          "ディジリドゥ",
+          "ディジェリドゥー"
+        ],
+        "br": [
+          "Didjiridou"
+        ],
+        "nl": [
+          "yidaki"
+        ],
+        "sv": [
+          "yidaki",
+          "didjeridu"
+        ],
+        "pt": [
+          "Didgeridoo",
+          "Didjeridoo"
+        ],
+        "eo": [
+          "Didĝeridu"
+        ],
+        "ca": [
+          "Didgeridoo"
+        ],
+        "cs": [
+          "Didjeridu",
+          "Dydžeridů",
+          "Didžeridu",
+          "Didjeridoo"
+        ],
+        "hr": [
+          "Điđeridu",
+          "Diđeridu",
+          "Didgeridoo"
+        ],
+        "lt": [
+          "didgeridoo"
+        ],
+        "nb": [
+          "didgeridoo"
+        ],
+        "kn": [
+          "ದಿದ್ಜೆರಿದು"
+        ],
+        "ar": [
+          "ديد جيريدو"
+        ],
+        "hu": [
+          "didgeridoo",
+          "didjeridoo"
+        ],
+        "en": [
+          "didjeridu",
+          "didjeridoo",
+          "digeridoo",
+          "dijiridu"
+        ],
+        "nn": [
+          "didgeridoo"
+        ],
+        "uk": [
+          "didgeridoo"
+        ],
+        "mul": [
+          "didjeridu",
+          "didjeridoo",
+          "digeridoo",
+          "dijiridu"
+        ],
+        "en-gb": [
+          "didjeridu",
+          "didjeridoo",
+          "digeridoo",
+          "dijiridu"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q189388"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -309,9 +843,148 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Euphonium"
+        "en": "euphonium",
+        "zh-hans": "粗管上低音号",
+        "zh-hant": "粗管上低音號",
+        "zh-hk": "粗管上低音號",
+        "pl": "Eufonium",
+        "eu": "eufonio",
+        "fr": "euphonium",
+        "uz": "Eufonium",
+        "es": "eufonio",
+        "hu": "eufónium",
+        "ms": "Eufonium",
+        "it": "eufonio",
+        "li": "Euphonium",
+        "de": "Euphonium",
+        "id": "Eufonium",
+        "ja": "ユーフォニアム",
+        "scn": "Bummardinu",
+        "nl": "eufonium",
+        "sv": "eufonium",
+        "pt": "eufônio",
+        "eo": "Eŭfono",
+        "ru": "эуфониум",
+        "fy": "Euphonium",
+        "th": "ยูโฟเนียม",
+        "ca": "bombardí",
+        "la": "Euphonium",
+        "nn": "Eufonium",
+        "cs": "eufonium",
+        "da": "Euphonium",
+        "zh": "粗管上低音號",
+        "nb": "Eufonium",
+        "ga": "eofón",
+        "gsw": "Euphonium",
+        "zh-cn": "粗管上低音号",
+        "zh-tw": "粗管上低音號",
+        "gd": "Euphonium",
+        "sl": "evfonij",
+        "el": "ευφώνιο",
+        "az": "Eufonium",
+        "he": "אפוניון",
+        "gl": "Bombardino",
+        "fi": "eufonium",
+        "ko": "유포니움",
+        "ast": "bombardín",
+        "ka": "ბარიტონი",
+        "uk": "ефоніум",
+        "et": "eufoonium",
+        "cy": "Ewffoniwm",
+        "tg": "Баритон (сози нафасӣ)",
+        "ar": "إيوفونيوم",
+        "lb": "Euphonium",
+        "sr": "Eufonijum",
+        "be-tarask": "эўфаніюм",
+        "fa": "یوفونیوم",
+        "pt-br": "Bombardino",
+        "yue": "上低音號",
+        "lt": "Eufoniumas",
+        "te": "యుఫోనియం"
       },
-      "qid": null,
+      "qid": "Q495529",
+      "aliases": {
+        "eu": [
+          "bonbardino"
+        ],
+        "uz": [
+          "Еуфониум"
+        ],
+        "es": [
+          "Bombardinos",
+          "Eufonio",
+          "Tuba tenor"
+        ],
+        "ms": [
+          "Euphonium"
+        ],
+        "it": [
+          "bombardino",
+          "flicorno basso"
+        ],
+        "id": [
+          "Euphonium"
+        ],
+        "ja": [
+          "Euphonium",
+          "ユーフォニウム",
+          "ユーフォニューム"
+        ],
+        "nl": [
+          "euphonium",
+          "tenortuba"
+        ],
+        "sv": [
+          "euphonium"
+        ],
+        "pt": [
+          "Eufónio",
+          "Bombardino"
+        ],
+        "ru": [
+          "Тенорная туба",
+          "Эфониум",
+          "Баритон",
+          "Теноровая туба",
+          "эвфониум"
+        ],
+        "la": [
+          "Fliscornu barytonum"
+        ],
+        "da": [
+          "Eufonium"
+        ],
+        "nb": [
+          "Euphonium",
+          "Tenortuba"
+        ],
+        "sl": [
+          "baritonski krilni rog"
+        ],
+        "fr": [
+          "Sommerophone"
+        ],
+        "ast": [
+          "bombardinos"
+        ],
+        "uk": [
+          "еуфоніум",
+          "euphonium",
+          "евфоніум",
+          "тенорова туба"
+        ],
+        "pt-br": [
+          "Eufonio"
+        ],
+        "en": [
+          "euphonion",
+          "Sommerophone",
+          "baritone"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q495529"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -406,9 +1079,54 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Helicon"
+        "en": "helicon",
+        "hu": "helikon",
+        "cs": "Heligón",
+        "de": "Helikontuba",
+        "es": "helicón",
+        "et": "helikon",
+        "fr": "hélicon",
+        "gl": "Helicón",
+        "it": "Helicon",
+        "nl": "helicon",
+        "nn": "Helikon",
+        "oc": "Elicon",
+        "pl": "Helikon",
+        "ru": "геликон",
+        "sl": "helikon",
+        "sv": "helikon",
+        "nb": "helikon",
+        "be": "Гелікон, музычны інструмент",
+        "fi": "helikoni",
+        "ca": "helicó",
+        "pt": "Helicon",
+        "gsw": "Helikontuba",
+        "ja": "ヘリコン (楽器)",
+        "uk": "Гелікон",
+        "sk": "Heligón",
+        "tg": "Геликон",
+        "be-tarask": "гелікон",
+        "eu": "Helikoi",
+        "uz": "Gelikon",
+        "ar": "هليكون",
+        "fa": "هلیکون",
+        "he": "הליקון (כלי נגינה)"
       },
-      "qid": null,
+      "qid": "Q779650",
+      "aliases": {
+        "es": [
+          "Helicon"
+        ],
+        "uk": [
+          "helicon"
+        ],
+        "ar": [
+          "الهليكون"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q779650"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -438,9 +1156,23 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Kuhlohorn"
+        "en": "kuhlohorn",
+        "de": "Kuhlohorn",
+        "nl": "Kuhlohorn",
+        "sv": "kuhlohorn"
       },
-      "qid": null,
+      "qid": "Q1791240",
+      "aliases": {
+        "en": [
+          "Kuhlo flugelhorn"
+        ],
+        "de": [
+          "Kuhlo-Flügelhorn"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1791240"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -470,9 +1202,60 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Natural horn"
+        "en": "natural horn",
+        "pt": "trompa de caça",
+        "de": "Naturhorn",
+        "fr": "cor naturel",
+        "he": "קרן טבעית",
+        "es": "Trompa natural",
+        "oc": "Trompa naturau",
+        "it": "corni naturali",
+        "sv": "naturhorn",
+        "nl": "natuurhoorn",
+        "ca": "trompa",
+        "zh": "自然圓號",
+        "nn": "Naturhorn",
+        "ja": "ナチュラルホルン",
+        "fi": "luonnontorvi",
+        "cs": "Přírodní roh",
+        "uk": "натуральна валторна",
+        "eu": "Tronpa naturala",
+        "sl": "naravni rog",
+        "pl": "Róg naturalny",
+        "gl": "trompa natural",
+        "fa": "شیپور طبیعی"
       },
-      "qid": null,
+      "qid": "Q1757829",
+      "aliases": {
+        "es": [
+          "Trompa de caza",
+          "Corno natural"
+        ],
+        "sv": [
+          "naturtrumpet"
+        ],
+        "en": [
+          "end-blown labrosones with curved or folded tubes",
+          "end-blown horns"
+        ],
+        "it": [
+          "ottoni tubolari con imboccatura a un'estremità, a canna curva"
+        ],
+        "zh": [
+          "自然號",
+          "自然圆号"
+        ],
+        "cs": [
+          "Naturhorn",
+          "Přirozený roh"
+        ],
+        "uk": [
+          "natural horn"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1757829"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -502,9 +1285,49 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Posthorn"
+        "en": "post horn",
+        "de": "Posthorn",
+        "da": "Posthorn",
+        "es": "Corneta de posta",
+        "fi": "postitorvi",
+        "fr": "cor postal",
+        "he": "קרן דואר",
+        "it": "corno postale",
+        "ja": "郵便ラッパ",
+        "nl": "posthoorn",
+        "pl": "trąbka pocztowa",
+        "ro": "corn poștal",
+        "ru": "почтовый рожок",
+        "sv": "posthorn",
+        "tr": "Posta borusu",
+        "nb": "posthorn",
+        "zh": "邮号",
+        "fa": "شیپور پست",
+        "ca": "corn de posta",
+        "lt": "Pašto ragas",
+        "nn": "Posthorn",
+        "uz": "Pochta surnayi",
+        "uk": "поштовий ріжок",
+        "hu": "Postakürt",
+        "sl": "poštni rog",
+        "eu": "Posta-korneta"
       },
-      "qid": null,
+      "qid": "Q996531",
+      "aliases": {
+        "ca": [
+          "corneta de posta",
+          "corneta de postilló"
+        ],
+        "en": [
+          "postal horn"
+        ],
+        "uk": [
+          "post horn"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q996531"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -534,9 +1357,59 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Sackbutt"
+        "en": "sackbut",
+        "eo": "Renesanctrombono",
+        "nl": "baroktrombone",
+        "nn": "Sackbut",
+        "pt": "sacabuxa",
+        "de": "Barockposaune",
+        "oc": "Sacabota",
+        "sv": "barocktrombon",
+        "it": "sackbut",
+        "fr": "sacqueboute",
+        "es": "Sacabuche",
+        "ca": "Sacabuts",
+        "nb": "Sackbut",
+        "uk": "Сакбут",
+        "cy": "sacbwt",
+        "cs": "Barokní pozoun"
       },
-      "qid": null,
+      "qid": "Q808573",
+      "aliases": {
+        "fr": [
+          "Saqueboute"
+        ],
+        "de": [
+          "Sackbut",
+          "Renaissanceposaune",
+          "Sackbutt"
+        ],
+        "nn": [
+          "Barokktrombone"
+        ],
+        "eo": [
+          "Baroktrombono",
+          "Sakbuto"
+        ],
+        "en": [
+          "sagbut",
+          "shagbut",
+          "shakbush"
+        ],
+        "uk": [
+          "sackbut"
+        ],
+        "cs": [
+          "sackbut"
+        ],
+        "nl": [
+          "saqueboute",
+          "sacqueboute"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q808573"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -599,9 +1472,77 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Saxhorn"
+        "en": "saxhorn",
+        "it": "flicorni",
+        "fr": "saxhorn",
+        "ru": "саксгорн",
+        "de": "Bügelhorn",
+        "de-ch": "Bügelhorn",
+        "en-ca": "Saxhorn",
+        "en-gb": "saxhorn",
+        "eo": "Arkokorno",
+        "es": "saxhorno",
+        "io": "Saxhorno",
+        "ja": "サクソルン",
+        "la": "Fliscornua",
+        "nl": "saxhoorn",
+        "oc": "Saxhorn",
+        "pl": "sakshorn",
+        "pt": "saxotrompa",
+        "pt-br": "Saxotrompa",
+        "sv": "saxhorn",
+        "nb": "saxhorn",
+        "zh": "薩克斯號",
+        "ga": "sacschorn",
+        "ka": "საქსჰორნები",
+        "ca": "saxhorn",
+        "uk": "саксгорн",
+        "el": "σαξκόρνο",
+        "he": "סקסהורן",
+        "zh-hk": "色士號",
+        "zh-cn": "萨克斯号",
+        "zh-tw": "薩氏號",
+        "eu": "saxhorno",
+        "be-tarask": "саксгорн",
+        "fi": "saxhorn",
+        "ar": "بوق سكسي",
+        "sl": "saksrog",
+        "gl": "saxhorno"
       },
-      "qid": null,
+      "qid": "Q787557",
+      "aliases": {
+        "es": [
+          "saxcorno"
+        ],
+        "fr": [
+          "saxhorns"
+        ],
+        "ru": [
+          "саксгорны"
+        ],
+        "en": [
+          "saxwey"
+        ],
+        "uk": [
+          "саксгорни"
+        ],
+        "ca": [
+          "saxcorn"
+        ],
+        "nl": [
+          "saxhoorns"
+        ],
+        "fi": [
+          "sankatorvi",
+          "saxtorvi"
+        ],
+        "ar": [
+          "ساكسهورن"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q787557"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -631,9 +1572,126 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Shofar"
+        "en": "shofar",
+        "pl": "szofar",
+        "qu": "Kipa",
+        "he": "שופר",
+        "fr": "chophar",
+        "es": "Shofar",
+        "ta": "ஷோபார்",
+        "bar": "Schofar",
+        "oc": "Shofar",
+        "ms": "Shofar",
+        "hu": "sófár",
+        "it": "shofar",
+        "de": "Schofar",
+        "id": "Shofar",
+        "ja": "ショファー",
+        "ar": "شوفار",
+        "sv": "shofar",
+        "nl": "sjofar",
+        "pt": "shofar",
+        "yi": "שופר",
+        "ru": "шофар",
+        "tr": "şofar",
+        "ca": "xofar",
+        "fi": "šofar",
+        "uk": "шофар",
+        "nn": "Sjofár",
+        "sl": "šofar",
+        "cs": "Šofar",
+        "fa": "شوفار",
+        "bg": "Шофар",
+        "da": "Shofar",
+        "be": "шафар",
+        "hy": "Շոֆար",
+        "tk": "Şofar",
+        "hr": "Šofar",
+        "nb": "Sjofar",
+        "mk": "Шофар",
+        "eo": "Ŝofaro",
+        "br": "Chofar",
+        "pnb": "نرسنگا",
+        "zh": "唢发",
+        "zh-hant": "羊角號",
+        "ga": "shofar",
+        "arz": "شوفار",
+        "lt": "šofaras",
+        "pt-br": "shofar",
+        "az": "Şofar",
+        "eu": "Xofar"
       },
-      "qid": null,
+      "qid": "Q48298",
+      "aliases": {
+        "fr": [
+          "shoffar",
+          "schofar",
+          "shophar",
+          "shofar",
+          "chofar"
+        ],
+        "es": [
+          "Shofár"
+        ],
+        "it": [
+          "sofar"
+        ],
+        "de": [
+          "Schoifer",
+          "Shoyfar",
+          "Schofarhorn",
+          "Shofar",
+          "Shophar",
+          "Schoifor",
+          "Schaufor",
+          "Schophar"
+        ],
+        "ja": [
+          "ショファール",
+          "角笛"
+        ],
+        "nl": [
+          "tekia",
+          "ramshoorn",
+          "teroe'a",
+          "shofar",
+          "sjevarim"
+        ],
+        "ca": [
+          "Schofar",
+          "Shofar"
+        ],
+        "fi": [
+          "shofar"
+        ],
+        "nn": [
+          "Sjofar",
+          "Schofar",
+          "Šofar",
+          "Shofar"
+        ],
+        "cs": [
+          "Šófar"
+        ],
+        "nb": [
+          "Sjofár"
+        ],
+        "en": [
+          "ram's horn"
+        ],
+        "zh-hant": [
+          "肖法號角",
+          "蕭華號",
+          "猶太羊角號"
+        ],
+        "zh": [
+          "肖法號角",
+          "肖法号角"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q48298"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -647,9 +1705,97 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Sousaphone"
+        "en": "sousaphone",
+        "lb": "Sousaphon",
+        "pl": "Suzafon",
+        "he": "סוזאפון",
+        "fr": "soubassophone",
+        "es": "Sousafón",
+        "oc": "Sousafòn",
+        "hu": "szouszafon",
+        "it": "sousafono",
+        "gl": "Sousafón",
+        "de": "Sousaphon",
+        "ja": "スーザフォン",
+        "nl": "sousafoon",
+        "sv": "sousafon",
+        "pt": "Sousafone",
+        "eo": "Suzafono",
+        "ru": "Сузафон",
+        "sr-el": "suzafon",
+        "sr-ec": "сузафон",
+        "ca": "Sousafó",
+        "nds-nl": "reenkbas",
+        "fi": "sousafoni",
+        "uk": "Сузафон",
+        "cs": "suzafon",
+        "fa": "سوسافون",
+        "da": "Sousafon",
+        "sr": "сузафон",
+        "th": "ซูซาโฟน",
+        "nb": "sousafon",
+        "ga": "súsafón",
+        "gd": "Sousaphone",
+        "gsw": "Sousaphon",
+        "vi": "Kèn sousa",
+        "zh": "蘇沙號",
+        "tr": "Suzafon",
+        "mk": "Сузафон",
+        "ast": "Sousafón",
+        "et": "susafon",
+        "ar": "سوسافون",
+        "be-tarask": "сузафон",
+        "hy": "Սուզաֆոն",
+        "eu": "Sousafoi",
+        "ko": "수자폰",
+        "pnb": "سوسافون",
+        "sl": "suzafon",
+        "en-us": "sousaphone",
+        "yue": "蘇沙號",
+        "te": "సౌసాఫోన్"
       },
-      "qid": null,
+      "qid": "Q499387",
+      "aliases": {
+        "fr": [
+          "sousaphone"
+        ],
+        "es": [
+          "Sousaphone",
+          "Sousáfono",
+          "Sousafon",
+          "Sousafono"
+        ],
+        "it": [
+          "susafono"
+        ],
+        "de": [
+          "Susafon",
+          "Susaphon",
+          "Sousafon"
+        ],
+        "ja": [
+          "スーザホン",
+          "スーザフォーン"
+        ],
+        "pt": [
+          "Sousaphone"
+        ],
+        "nds-nl": [
+          "sousafoon"
+        ],
+        "cs": [
+          "Sousafon"
+        ],
+        "uk": [
+          "sousaphone"
+        ],
+        "yue": [
+          "蘇薩大號"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q499387"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -663,9 +1809,156 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Trombone"
+        "en": "trombone",
+        "fr": "trombone",
+        "de": "Posaune",
+        "gsw": "Posune",
+        "ar": "مترددة",
+        "bg": "тромбон",
+        "ca": "trombó",
+        "cs": "pozoun",
+        "da": "basun",
+        "el": "τρομπόνι",
+        "en-ca": "Trombone",
+        "en-gb": "trombone",
+        "eo": "trombono",
+        "es": "trombón",
+        "et": "tromboon",
+        "eu": "tronboi",
+        "fa": "ترومبون",
+        "fi": "pasuuna",
+        "fy": "tromboane",
+        "ga": "trombón",
+        "gd": "Trombon",
+        "gl": "trombón",
+        "he": "טרומבון",
+        "hr": "Trombon",
+        "hu": "harsona",
+        "id": "Trombon",
+        "io": "Trombono",
+        "it": "trombone",
+        "ja": "トロンボーン",
+        "kk": "Тромбон",
+        "ko": "트롬본",
+        "lb": "Trombonn",
+        "lt": "trombonas",
+        "mk": "тромбон",
+        "ml": "ട്രോംബോൺ",
+        "my": "ထရွမ်းဗုန်း",
+        "nds-nl": "skoeftrompet",
+        "nl": "trombone",
+        "nn": "trombone",
+        "oc": "Trombon",
+        "pl": "puzon",
+        "pt": "trombone",
+        "pt-br": "Trombone",
+        "qu": "Trumpun",
+        "ro": "trombon",
+        "ru": "тромбон",
+        "sh": "Trombon",
+        "sk": "pozauna",
+        "sl": "pozavna",
+        "sr": "тромбон",
+        "sv": "trombon",
+        "th": "ทรอมโบน",
+        "tl": "Trombon",
+        "tr": "Trombon",
+        "uk": "тромбон",
+        "vi": "trombone",
+        "zh": "長號",
+        "be": "трамбон",
+        "jv": "Trombon",
+        "stq": "Posaune",
+        "nb": "trombone",
+        "be-tarask": "трамбон",
+        "lv": "trombons",
+        "hy": "Տրոմբոն",
+        "chr": "ᎦᏅᏌᏁᏍᏗ ᏗᏤᎷᎩᏍᏗ",
+        "gv": "trombone",
+        "af": "tromboon",
+        "ka": "ტრომბონი",
+        "ast": "trombón",
+        "kbp": "Kɩgbɩtɩnaʋ",
+        "ms": "trombon",
+        "az": "trombon",
+        "zh-hant": "長號",
+        "bs": "Trombon",
+        "wuu": "长号",
+        "yue": "長號",
+        "ia": "Trombon",
+        "arz": "ترومبون",
+        "br": "trombon stirellek",
+        "zh-tw": "長號",
+        "ky": "тромбон",
+        "ms-arab": "ترومبون",
+        "zh-hans": "长号",
+        "co": "trombone",
+        "se": "báson",
+        "cy": "trombôn",
+        "ext": "trompón",
+        "la": "Tuba ductilis",
+        "ang": "Myċelbīeme",
+        "ta": "டிராம்போன்",
+        "mg": "Trômbônina",
+        "scn": "trummuni",
+        "smn": "paasuun",
+        "sms": "pasuun",
+        "te": "ట్రోంబోన్"
       },
-      "qid": null,
+      "qid": "Q8350",
+      "aliases": {
+        "nb": [
+          "trekkbasun",
+          "Trombone"
+        ],
+        "cs": [
+          "trombón",
+          "trombon"
+        ],
+        "nl": [
+          "schuiftrompet"
+        ],
+        "fi": [
+          "vetopasuuna"
+        ],
+        "es": [
+          "trombon"
+        ],
+        "ca": [
+          "trombó de vares"
+        ],
+        "en": [
+          "slide trombone"
+        ],
+        "zh-tw": [
+          "伸縮喇叭",
+          "伸縮長號"
+        ],
+        "zh": [
+          "长号"
+        ],
+        "hu": [
+          "pozan",
+          "puzón",
+          "pozaun"
+        ],
+        "ta": [
+          "பேரிசைக்கொம்பு",
+          "துரும்பூதி"
+        ],
+        "chr": [
+          "ᎦᎾᏙᏅᎩᏍᏗ"
+        ],
+        "sv": [
+          "dragbasun"
+        ],
+        "smn": [
+          "kiäsupaasuun"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q8350"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -678,9 +1971,41 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Trombone alto"
+            "en": "alto trombone",
+            "nl": "Alttrombone",
+            "ja": "アルトトロンボーン",
+            "it": "trombone contralto",
+            "fr": "trombone alto",
+            "fi": "alttopasuuna",
+            "sv": "altbasun",
+            "ca": "trombó alt",
+            "ru": "альтовый тромбон",
+            "de": "Altposaune",
+            "nb": "altbasun",
+            "uk": "альтовий тромбон",
+            "eu": "Tronboi altua",
+            "uz": "Alt trombon",
+            "fa": "ترومبون آلتو"
           },
-          "qid": null,
+          "qid": "Q1829398",
+          "aliases": {
+            "sv": [
+              "alttrombon"
+            ],
+            "en": [
+              "alt trombone",
+              "high trombone"
+            ],
+            "it": [
+              "alto trombone"
+            ],
+            "fr": [
+              "alto trombone"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1829398"
+          ],
           "source": [
             "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
           ],
@@ -726,9 +2051,13 @@
             "terms:Instrument"
           ],
           "name": {
-            "en": "Trombone tenor"
+            "en": "Trombone, tenor",
+            "sv": "Tenorbasun"
           },
-          "qid": null,
+          "qid": "Q123930856",
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q123930856"
+          ],
           "source": [
             "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
           ],
@@ -744,9 +2073,221 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Trumpet"
+        "en": "trumpet",
+        "fr": "trompette",
+        "it": "tromba",
+        "de": "Trompete",
+        "es": "trompeta",
+        "af": "Trompet",
+        "am": "ትራምፔት",
+        "an": "Trompeta",
+        "ar": "نفير",
+        "ast": "trompeta",
+        "bar": "Trompetn",
+        "be": "труба",
+        "bg": "тромпет",
+        "bo": "འཁྱིལ་ཆུང་།",
+        "br": "trompilh",
+        "bs": "Truba",
+        "csb": "trąbka",
+        "cs": "trubka",
+        "cy": "trwmped",
+        "da": "trompet",
+        "el": "τρομπέτα",
+        "eo": "trumpeto",
+        "et": "trompet",
+        "eu": "tronpeta",
+        "fa": "ترومپت",
+        "fi": "trumpetti",
+        "fy": "Trompet",
+        "ga": "trumpa",
+        "hak": "La̍p-pá",
+        "he": "חצוצרה",
+        "hif": "Trumpet",
+        "hr": "truba",
+        "hu": "trombita",
+        "hy": "Շեփոր",
+        "ia": "Trompetta",
+        "id": "trompet",
+        "io": "Trumpeto",
+        "is": "Trompet",
+        "ja": "トランペット",
+        "jv": "Trompèt",
+        "ka": "საყვირი",
+        "kk": "Труба",
+        "ko": "트럼펫",
+        "la": "Salpinx",
+        "lt": "trimitas",
+        "lv": "trompete",
+        "mk": "труба",
+        "ml": "ട്രംപറ്റ്",
+        "mn": "Бүрээ",
+        "ms": "Trompet",
+        "my": "ထရမ်းပက်",
+        "nah": "Tepozquiquiztli",
+        "nds-nl": "trompet",
+        "new": "ट्रम्पेट",
+        "nl": "trompet",
+        "nn": "trompet",
+        "oc": "trompeta",
+        "pdc": "Drummbett",
+        "pl": "trąbka",
+        "pnb": "توتنی",
+        "pt": "trompete",
+        "qu": "Q'ipa",
+        "ro": "trompetă",
+        "rue": "Трубка",
+        "ru": "труба",
+        "scn": "Trumma",
+        "sh": "truba",
+        "sk": "trúbka",
+        "sl": "trobenta",
+        "sr": "труба",
+        "sv": "trumpet",
+        "ta": "ஊதுகொம்பு",
+        "th": "ทรัมเป็ต",
+        "tl": "Trumpeta",
+        "tr": "Trompet",
+        "uk": "труба",
+        "ur": "ترم",
+        "vi": "trumpet",
+        "vls": "Trompette",
+        "vo": "Topet",
+        "war": "Trompeta",
+        "zh": "小號",
+        "zu": "Icilongo",
+        "be-tarask": "труба",
+        "sco": "trumpet",
+        "yi": "טרומייט",
+        "uz": "Truba",
+        "nb": "trompet",
+        "gsw": "Drumbeete",
+        "vro": "Trompõt",
+        "nan": "Kó͘-chhoe",
+        "yue": "小號",
+        "sw": "Tarumbeta",
+        "az": "truba",
+        "ckb": "ترامپێت",
+        "gd": "Trombaid",
+        "bxr": "Бүреэ",
+        "pa": "ਤੂਤਨੀ",
+        "stq": "Trumpätte",
+        "ba": "Торба",
+        "chr": "ᎦᏤᏡᎯᏍᏗ",
+        "sq": "Trompeta",
+        "ang": "býme",
+        "nds": "Trumpeet",
+        "lb": "Trompett",
+        "gn": "Guatapu",
+        "sgs": "Trūbs",
+        "lmo": "Tromba",
+        "kbp": "Ɛgandɩyɛ",
+        "ky": "Труба",
+        "wuu": "小号",
+        "ln": "Mondúle",
+        "zh-hant": "小號",
+        "tt": "торба",
+        "bn": "তূর্য",
+        "ca": "trompeta",
+        "gl": "trompeta",
+        "pcd": "Trompète",
+        "tg": "трумпет",
+        "zh-tw": "小號",
+        "crh": "boru",
+        "ht": "Klewon",
+        "sms": "trumpeʹtt",
+        "se": "trumpehta",
+        "smn": "trumpet",
+        "gv": "trumpet",
+        "zh-hans": "小号",
+        "arz": "ترومبيت",
+        "mt": "trumbetta",
+        "te": "ట్రంపెట్",
+        "frr": "trompeet",
+        "ext": "trompeta",
+        "udm": "труба",
+        "mg": "Trompetra",
+        "ann": "Otita",
+        "hi": "तुरही (वाद्य यंत्र)",
+        "pms": "Tromba",
+        "as": "ট্ৰাম্পেট",
+        "shn": "ႁွၼ်းတြေႃး",
+        "sd": "ٽرمپيٽ",
+        "crh-latn": "boru"
       },
-      "qid": null,
+      "qid": "Q8338",
+      "aliases": {
+        "de": [
+          "Drommete",
+          "Ventiltrompete",
+          "Dromette",
+          "Vierteltontrompete",
+          "Heroldstrompete",
+          "Tromba"
+        ],
+        "cs": [
+          "trumpeta"
+        ],
+        "la": [
+          "Trumpa",
+          "Salpinx valvata"
+        ],
+        "ga": [
+          "stoc",
+          "troimpéad"
+        ],
+        "ar": [
+          "ترومبيت",
+          "ترمبيت",
+          "النفير",
+          "أنفرة",
+          "انفرة",
+          "الأنفرة",
+          "الانفرة",
+          "بوق"
+        ],
+        "en": [
+          "natural trumpet",
+          "slide trumpet",
+          "valve trumpet",
+          "Bb trumpet",
+          "B♭ trumpet",
+          "B-flat trumpet"
+        ],
+        "el": [
+          "σάλπιγξ"
+        ],
+        "zh-tw": [
+          "小喇叭"
+        ],
+        "zh": [
+          "小喇叭",
+          "小号"
+        ],
+        "zh-hant": [
+          "小喇叭"
+        ],
+        "vi": [
+          "trông-pét",
+          "trông pét"
+        ],
+        "se": [
+          "trompehta"
+        ],
+        "yue": [
+          "小喇叭",
+          "喇叭"
+        ],
+        "chr": [
+          "ᎦᏤᏢᎩᏍᏗ"
+        ],
+        "tt": [
+          "труба"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q8338"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -905,9 +2446,210 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Tuba"
+        "en": "tuba",
+        "zh-hans": "大号",
+        "zh-hant": "大號",
+        "zh-hk": "大號",
+        "zh-cn": "大号",
+        "zh-sg": "大号",
+        "zh-tw": "低音號",
+        "bo": "འཁྱིལ་ཆེན།",
+        "pl": "tuba",
+        "eu": "Tuba",
+        "qu": "Tuwa",
+        "bs": "Tuba",
+        "es": "tuba",
+        "hu": "tuba",
+        "et": "Tuuba",
+        "el": "τούμπα",
+        "my": "ကျူဗာ",
+        "sv": "tuba",
+        "nl": "tuba",
+        "pt": "tuba",
+        "eo": "tubjo",
+        "ru": "туба",
+        "sr-el": "Tuba",
+        "sr-ec": "Туба",
+        "tr": "Tuba",
+        "fi": "tuuba",
+        "uk": "туба",
+        "nn": "tuba",
+        "hr": "Tuba",
+        "tl": "Pakakak",
+        "kk-arab": "تۋبا",
+        "kk-cn": "تۋبا",
+        "kk-tr": "Twba",
+        "kk-kz": "Туба",
+        "kk-cyrl": "Туба",
+        "kk-latn": "Twba",
+        "da": "tuba",
+        "fr": "tuba",
+        "he": "טובה",
+        "ko": "튜바",
+        "bar": "Tuba",
+        "li": "Tuba",
+        "it": "tuba",
+        "gl": "Tuba",
+        "id": "Tuba",
+        "de": "Tuba",
+        "ja": "チューバ",
+        "ml": "ട്യൂബ",
+        "vi": "tuba",
+        "sh": "Tuba",
+        "sk": "tuba",
+        "fy": "Tuba",
+        "th": "ทูบา",
+        "ro": "Tubă",
+        "nds-nl": "tuba",
+        "ca": "tuba",
+        "la": "Tuba",
+        "sl": "tuba",
+        "cs": "tuba",
+        "bg": "Туба",
+        "fa": "توبا",
+        "lt": "tūba",
+        "kk": "Туба",
+        "zh": "大号",
+        "sr": "туба",
+        "sco": "tuba",
+        "nb": "tuba",
+        "scn": "Bassu tuba",
+        "mk": "туба",
+        "ga": "tiúba",
+        "war": "Tuba",
+        "ar": "توبا",
+        "gd": "Tiùba",
+        "lv": "tuba",
+        "gsw": "Tuba",
+        "chr": "ᎤᏔᏅ ᎤᏃᏴᎩ",
+        "stq": "Tuba",
+        "hy": "տուբա",
+        "gv": "tioobey",
+        "lb": "Tuba",
+        "az": "Tuba",
+        "cy": "tiwba",
+        "kbp": "Tiibaa",
+        "ast": "Tuba",
+        "af": "Tuba",
+        "ms": "Tuba",
+        "wuu": "大号",
+        "yue": "大號",
+        "be-tarask": "туба",
+        "ia": "Tuba",
+        "uz": "Tuba",
+        "ky": "Туба",
+        "oc": "Tuba",
+        "sms": "tuuba",
+        "smn": "tuubâ",
+        "azb": "توبا",
+        "se": "tuuba",
+        "be": "Туба",
+        "te": "ట్యూబా"
       },
-      "qid": null,
+      "qid": "Q131168",
+      "aliases": {
+        "zh": [
+          "低音号",
+          "大號",
+          "低音大喇叭",
+          "土巴号"
+        ],
+        "nl": [
+          "blaas-bas"
+        ],
+        "nn": [
+          "Tubaist"
+        ],
+        "tl": [
+          "Tuba"
+        ],
+        "it": [
+          "Flicorno basso",
+          "Basso tuba",
+          "Bassi tuba",
+          "Bassotuba",
+          "Flicorno contrabbasso"
+        ],
+        "de": [
+          "Basstuba",
+          "Bombardon",
+          "Kontrabasstuba",
+          "Subkontrabasstuba"
+        ],
+        "ja": [
+          "バス・テューバ",
+          "テノールチューバ",
+          "テノールテューバ",
+          "バスチューバ",
+          "コントラバス・チューバ",
+          "テノール・テューバ",
+          "バス・チューバ",
+          "コントラバスチューバ",
+          "コントラバス・テューバ",
+          "テューバ",
+          "テナー・チューバ",
+          "コントラバステューバ",
+          "バステューバ",
+          "テナーチューバ",
+          "テナー・テューバ",
+          "ウィンナ・チューバ",
+          "ボンバルドン"
+        ],
+        "ml": [
+          "Tuba"
+        ],
+        "sh": [
+          "Туба"
+        ],
+        "fy": [
+          "Bes bas",
+          "Es-bas",
+          "Bastuba",
+          "Es bas"
+        ],
+        "nds-nl": [
+          "bariton",
+          "eufonium"
+        ],
+        "ca": [
+          "tubos",
+          "Sausofón"
+        ],
+        "scn": [
+          "Bassu (ottuni)"
+        ],
+        "en": [
+          "cuerno bajo",
+          "tuba baja",
+          "tuba en Si bemol♭",
+          "tuba en si♭",
+          "bombarda",
+          "tuba en do",
+          "tuba CC",
+          "tuba contrabajo",
+          "tuba en si bemol doble",
+          "tuba doble do",
+          "Tuba in FA",
+          "Tuba in MIb",
+          "Tuba en Español o Bajo"
+        ],
+        "zh-tw": [
+          "大號",
+          "土巴號"
+        ],
+        "uk": [
+          "tuba"
+        ],
+        "sl": [
+          "bombardon",
+          "kontrabasovska tuba",
+          "subkontrabasovska tuba",
+          "basovska tuba"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q131168"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -954,9 +2696,24 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Vienna horn"
+        "en": "Vienna horn",
+        "de": "Wiener Horn",
+        "zh": "维也纳圆号",
+        "sl": "dunajski rog",
+        "bs": "Bečki rog"
       },
-      "qid": null,
+      "qid": "Q2568945",
+      "aliases": {
+        "de": [
+          "Wienerhorn"
+        ],
+        "zh": [
+          "維也納式法國號"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q2568945"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -970,9 +2727,178 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Vuvuzela"
+        "en": "vuvuzela",
+        "lb": "Vuvuzela",
+        "szl": "Vuvuzela",
+        "zh": "呜呜祖拉",
+        "jv": "Vuvuzela",
+        "pl": "wuwuzela",
+        "eu": "Vuvuzela",
+        "es": "vuvuzela",
+        "af": "Vuvuzela",
+        "ms": "Vuvuzela",
+        "hu": "vuvuzela",
+        "sw": "Vuvuzela",
+        "et": "Vuvuzela",
+        "bn": "ভুভুজেলা",
+        "sq": "Vuvuzela",
+        "ar": "فوفوزيلا",
+        "nl": "vuvuzela",
+        "sv": "vuvuzela",
+        "pt": "vuvuzela",
+        "eo": "vuvuzelo",
+        "is": "Vuvuzela",
+        "ru": "вувузела",
+        "sr": "Вувузела",
+        "tr": "Vuvuzela",
+        "mk": "Вувузела",
+        "fi": "Vuvuzela",
+        "uk": "Вувузела",
+        "nn": "vuvuzela",
+        "ne": "भुभुजेला",
+        "hr": "Vuvuzela",
+        "az": "Vuvuzela",
+        "lmo": "Vuvuzela",
+        "da": "Vuvuzela",
+        "fr": "vuvuzela",
+        "he": "וובוזלה",
+        "arz": "فوفوزيلا",
+        "ko": "부부젤라",
+        "lv": "Vuvuzela",
+        "it": "vuvuzela",
+        "gl": "Vuvuzela",
+        "de": "Vuvuzela",
+        "id": "Vuvuzela",
+        "ml": "വുവുസേല",
+        "ja": "ブブゼラ",
+        "vi": "Vuvuzela",
+        "yue": "嗚嗚聲喇",
+        "sk": "Vuvuzela",
+        "ro": "vuvuzela",
+        "th": "วูวูเซลา",
+        "ca": "vuvuzela",
+        "co": "Vuvuzela",
+        "cy": "Vuvuzela",
+        "sl": "vuvuzela",
+        "cs": "vuvuzela",
+        "fa": "ووووزلا",
+        "bg": "Вувузела",
+        "nds": "Vuvuzela",
+        "lt": "Vuvuzela",
+        "pt-br": "Vuvuzela",
+        "en-ca": "Vuvuzela",
+        "en-gb": "vuvuzela",
+        "oc": "Vuvuzela",
+        "nb": "vuvuzela",
+        "el": "βουβουζέλα",
+        "wuu": "呜呜祖拉",
+        "tw": "vuvuzela",
+        "mul": "vuvuzela"
       },
-      "qid": null,
+      "qid": "Q83266",
+      "aliases": {
+        "zh": [
+          "Vuvuzela",
+          "烏烏茲拉",
+          "嗡嗡祖拉",
+          "巫巫茲拉",
+          "魔鬼喇叭"
+        ],
+        "pl": [
+          "Vuvuzela",
+          "Lepatata",
+          "Vuvuzele",
+          "wuwuzele"
+        ],
+        "es": [
+          "vuvuzuela",
+          "bubucela",
+          "bubuzela",
+          "vuvucela"
+        ],
+        "et": [
+          "Lepatata"
+        ],
+        "nl": [
+          "vuzuvela",
+          "lepatata"
+        ],
+        "sv": [
+          "lepata",
+          "vuvozela",
+          "stadiontuta"
+        ],
+        "pt": [
+          "xipalapala"
+        ],
+        "ru": [
+          "Вувузелы",
+          "Лепатата"
+        ],
+        "he": [
+          "וו וו זלה",
+          "ווווזלה",
+          "בובוזלה"
+        ],
+        "arz": [
+          "ڤوڤوزيلا"
+        ],
+        "ko": [
+          "레파타타"
+        ],
+        "lv": [
+          "Vuvūzela",
+          "Vūvuzela",
+          "Vūvūzela"
+        ],
+        "it": [
+          "Lepatata",
+          "Vuvuzelas",
+          "trombetta da stadio"
+        ],
+        "gl": [
+          "Vuvucela"
+        ],
+        "de": [
+          "Lepatata",
+          "Wuwuzela"
+        ],
+        "ml": [
+          "Vuvuzela",
+          "വുവുസല"
+        ],
+        "ja": [
+          "レパタタ",
+          "ヴヴゼラ"
+        ],
+        "vi": [
+          "Kèn Vuvuzela"
+        ],
+        "yue": [
+          "嗚嗚"
+        ],
+        "th": [
+          "วูวูเซล่า"
+        ],
+        "cs": [
+          "Lepatata"
+        ],
+        "fr": [
+          "lepatata",
+          "vouvouzela"
+        ],
+        "en": [
+          "stadium horn",
+          "lepatata Mambu"
+        ],
+        "tw": [
+          "stadium horn",
+          "lepatata Mambu"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q83266"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
@@ -986,9 +2912,98 @@
         "terms:Instrument"
       ],
       "name": {
-        "en": "Wagner tuba"
+        "en": "Wagner tuba",
+        "pt": "Trompa wagneriana",
+        "pl": "Tuba wagnerowska",
+        "ru": "Вагнеровская туба",
+        "fr": "Tuba wagnérien",
+        "es": "Tuba Wagner",
+        "hu": "Wagner-tuba",
+        "de": "Wagnertuba",
+        "ja": "ワグナーチューバ",
+        "nn": "Wagnertuba",
+        "cs": "Wagnerova tuba",
+        "fa": "توبای واگنر",
+        "hr": "Wagnerove tube",
+        "nl": "Wagnertuba",
+        "sv": "wagnertuba",
+        "it": "tuba wagneriana",
+        "nb": "Wagnertuba",
+        "ko": "바그너 튜바",
+        "zh": "华格纳低音号",
+        "he": "טובה וגנריאנית",
+        "ca": "tuba Wagner",
+        "uk": "Вагнерівська туба",
+        "zh-hant": "瓦格納大號",
+        "zh-hans": "瓦格纳大号",
+        "fi": "wagnertuuba",
+        "uz": "Vagner tubasi",
+        "eu": "Wagner tuba"
       },
-      "qid": null,
+      "qid": "Q902984",
+      "aliases": {
+        "ru": [
+          "Байрейтская туба",
+          "Валторновая туба"
+        ],
+        "fr": [
+          "Tuben",
+          "Tuba wagnerien",
+          "Saxotromba"
+        ],
+        "es": [
+          "Tuba de Wagner",
+          "Tuba wagneriana"
+        ],
+        "de": [
+          "Wagner-Tuba",
+          "Waldhorntuba",
+          "Wagnertube",
+          "Tenortuba",
+          "Wagner-Tube",
+          "Tenortube"
+        ],
+        "ja": [
+          "ヴァーグナー・テューバ",
+          "ワーグナーテューバ",
+          "ワーグナー・チューバ",
+          "ワーグナー・テューバ",
+          "ワグナーテューバ",
+          "ヴァーグナーテューバ",
+          "ワグナー・チューバ",
+          "ワグナー・テューバ",
+          "ワーグナーチューバ"
+        ],
+        "cs": [
+          "Tubový roh"
+        ],
+        "fa": [
+          "توبای بایرویت"
+        ],
+        "it": [
+          "corno wagneriano"
+        ],
+        "nb": [
+          "Wagner-tuba"
+        ],
+        "nl": [
+          "bayreuth-tuba",
+          "Waldhorntuba"
+        ],
+        "en": [
+          "Wagner horn",
+          "Bayreuth tuba"
+        ],
+        "fi": [
+          "Wagner-tuuba"
+        ],
+        "zh": [
+          "瓦格纳大号"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q902984"
+      ],
       "source": [
         "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
       ],
