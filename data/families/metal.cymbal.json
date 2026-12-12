@@ -1,0 +1,319 @@
+{
+  "id": "metal.cymbal",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Cymbal"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "metal.cymbal",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "metal.cymbal.bo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.bo",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.ceng-ceng",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ceng ceng"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.ceng-ceng",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.chabara",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Chabara"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.chabara",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.chinese",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Chinese"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.chinese",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.ching",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ching"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.ching",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.clash",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Clash"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.clash",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.crash",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Crash"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.crash",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.finger",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Finger"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.finger",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.hand",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Hand"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.hand",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.kesi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kesi"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.kesi",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.manjeera",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Manjeera"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.manjeera",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.reverse",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Reverse"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.reverse",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.ride",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ride"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.ride",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.sizzle",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sizzle"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.sizzle",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.splash",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Splash"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.splash",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.suspended",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Suspended"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.suspended",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.tebyoshi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tebyoshi"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.tebyoshi",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.tibetan",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tibetan"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.tibetan",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.cymbal.tingsha",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tingsha"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.cymbal.tingsha",
+      "subinstruments": []
+    }
+  ]
+}

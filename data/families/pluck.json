@@ -1,0 +1,2271 @@
+{
+  "id": "pluck",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Pluck"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "pluck",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "pluck.archlute",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Archlute"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.archlute",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.autoharp",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Autoharp"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.autoharp",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.baglama",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Baglama"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.baglama",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bajo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bajo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bajo",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.balalaika",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Balalaika"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.balalaika",
+      "subinstruments": [
+        {
+          "id": "pluck.balalaika.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.balalaika.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika bass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.balalaika.contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika contrabass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.balalaika.piccolo",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika piccolo"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.piccolo",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.balalaika.prima",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika prima"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.prima",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.balalaika.secunda",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Balalaika secunda"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.balalaika.secunda",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.bandola",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bandola"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bandola",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bandura",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bandura"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bandura",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bandurria",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bandurria"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bandurria",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.banjo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Banjo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.banjo",
+      "subinstruments": [
+        {
+          "id": "pluck.banjo.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Banjo tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.banjo.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.banjolele",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Banjolele"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.banjolele",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.barbat",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Barbat"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.barbat",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bass",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bass"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bass",
+      "subinstruments": [
+        {
+          "id": "pluck.bass.acoustic",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass acoustic"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.acoustic",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.bolon",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass bolon"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.bolon",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.electric",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass electric"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.electric",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.fretless",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass fretless"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.fretless",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.guitarron",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass guitarron"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.guitarron",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.synth",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass synth"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.synth",
+          "subinstruments": [
+            {
+              "id": "pluck.bass.synth.lead",
+              "type": [
+                "skos:Concept",
+                "terms:Instrument"
+              ],
+              "name": {
+                "en": "Bass synth lead"
+              },
+              "qid": null,
+              "source": [
+                "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+              ],
+              "musicXmlSoundId": "pluck.bass.synth.lead",
+              "subinstruments": []
+            }
+          ]
+        },
+        {
+          "id": "pluck.bass.washtub",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass washtub"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.washtub",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.bass.whamola",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bass whamola"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bass.whamola",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.begena",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Begena"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.begena",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.biwa",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Biwa"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.biwa",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bordonua",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bordonua"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bordonua",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.bouzouki",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bouzouki"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.bouzouki",
+      "subinstruments": [
+        {
+          "id": "pluck.bouzouki.irish",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bouzouki irish"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.bouzouki.irish",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.cavaquinho",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cavaquinho"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.cavaquinho",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.celtic-harp",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Celtic harp"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.celtic-harp",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.charango",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Charango"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.charango",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.chitarra-battente",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Chitarra battente"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.chitarra-battente",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.cithara",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cithara"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.cithara",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.cittern",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cittern"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.cittern",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.cuatro",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cuatro"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.cuatro",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dan-bau",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dan bau"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dan-bau",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dan-nguyet",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dan nguyet"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dan-nguyet",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dan-tranh",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dan tranh"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dan-tranh",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dan-ty-ba",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dan ty ba"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dan-ty-ba",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.diddley-bow",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Diddley bow"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.diddley-bow",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.domra",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Domra"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.domra",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.domu",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Domu"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.domu",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dulcimer",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dulcimer"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dulcimer",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.dutar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dutar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.dutar",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.duxianqin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Duxianqin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.duxianqin",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.ektara",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ektara"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.ektara",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.geomungo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Geomungo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.geomungo",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.gottuvadhyam",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Gottuvadhyam"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.gottuvadhyam",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.guitar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Guitar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.guitar",
+      "subinstruments": [
+        {
+          "id": "pluck.guitar.acoustic",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar acoustic"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.acoustic",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.electric",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar electric"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.electric",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.nylon-string",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar nylon string"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.nylon-string",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.pedal-steel",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar pedal steel"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.pedal-steel",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.portuguese",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar portuguese"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.portuguese",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.requinto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar requinto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.requinto",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.resonator",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar resonator"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.resonator",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.guitar.steel-string",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitar steel string"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitar.steel-string",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.guitjo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Guitjo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.guitjo",
+      "subinstruments": [
+        {
+          "id": "pluck.guitjo.double-neck",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guitjo double neck"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guitjo.double-neck",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.guqin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Guqin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.guqin",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.guzheng",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Guzheng"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.guzheng",
+      "subinstruments": [
+        {
+          "id": "pluck.guzheng.choazhou",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Guzheng choazhou"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.guzheng.choazhou",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.harp",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Harp"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.harp",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.harp-guitar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Harp guitar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.harp-guitar",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.huapanguera",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Huapanguera"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.huapanguera",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.jarana-huasteca",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Jarana huasteca"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.jarana-huasteca",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.jarana-jarocha",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Jarana jarocha"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.jarana-jarocha",
+      "subinstruments": [
+        {
+          "id": "pluck.jarana-jarocha.mosquito",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Jarana jarocha mosquito"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.jarana-jarocha.mosquito",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.jarana-jarocha.primera",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Jarana jarocha primera"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.jarana-jarocha.primera",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.jarana-jarocha.segunda",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Jarana jarocha segunda"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.jarana-jarocha.segunda",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.jarana-jarocha.tercera",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Jarana jarocha tercera"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.jarana-jarocha.tercera",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.kabosy",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kabosy"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kabosy",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kantele",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kantele"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kantele",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kanun",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kanun"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kanun",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kayagum",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kayagum"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kayagum",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kobza",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kobza"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kobza",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.komuz",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Komuz"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.komuz",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kora",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kora"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kora",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.koto",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Koto"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.koto",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.kutiyapi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kutiyapi"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.kutiyapi",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.langeleik",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Langeleik"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.langeleik",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.laud",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Laud"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.laud",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.lute",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Lute"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.lute",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.lyre",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Lyre"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.lyre",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.mandobass",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandobass"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandobass",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.mandocello",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandocello"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandocello",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.mandola",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandola"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandola",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.mandolin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandolin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandolin",
+      "subinstruments": [
+        {
+          "id": "pluck.mandolin.octave",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Mandolin octave"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.mandolin.octave",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.mandora",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandora"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandora",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.mandore",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mandore"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.mandore",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.marovany",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Marovany"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.marovany",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.musical-bow",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Musical bow"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.musical-bow",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.ngoni",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ngoni"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.ngoni",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.oud",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Oud"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.oud",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.pipa",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Pipa"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.pipa",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.psaltery",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Psaltery"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.psaltery",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.ruan",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ruan"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.ruan",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.sallaneh",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sallaneh"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.sallaneh",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.sanshin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sanshin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.sanshin",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.santoor",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Santoor"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.santoor",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.sanxian",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sanxian"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.sanxian",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.sarod",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sarod"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.sarod",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.saung",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Saung"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.saung",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.saz",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Saz"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.saz",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.se",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Se"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.se",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.setar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Setar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.setar",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.shamisen",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Shamisen"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.shamisen",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.sitar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sitar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.sitar",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.synth",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Synth"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.synth",
+      "subinstruments": [
+        {
+          "id": "pluck.synth.charang",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Synth charang"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.synth.charang",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.synth.chiff",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Synth chiff"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.synth.chiff",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.synth.stick",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Synth stick"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.synth.stick",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.tambura",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tambura"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.tambura",
+      "subinstruments": [
+        {
+          "id": "pluck.tambura.bulgarian",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tambura bulgarian"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.tambura.bulgarian",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.tambura.female",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tambura female"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.tambura.female",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.tambura.male",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tambura male"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.tambura.male",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.tar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.tar",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.theorbo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Theorbo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.theorbo",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.timple",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Timple"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.timple",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.tiple",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tiple"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.tiple",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.tres",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tres"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.tres",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.ukulele",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ukulele"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.ukulele",
+      "subinstruments": [
+        {
+          "id": "pluck.ukulele.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Ukulele tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.ukulele.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.valiha",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Valiha"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.valiha",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.veena",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Veena"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.veena",
+      "subinstruments": [
+        {
+          "id": "pluck.veena.mohan",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Veena mohan"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.veena.mohan",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.veena.rudra",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Veena rudra"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.veena.rudra",
+          "subinstruments": []
+        },
+        {
+          "id": "pluck.veena.vichitra",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Veena vichitra"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.veena.vichitra",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.vihuela",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Vihuela"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.vihuela",
+      "subinstruments": [
+        {
+          "id": "pluck.vihuela.mexican",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Vihuela mexican"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.vihuela.mexican",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "pluck.xalam",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Xalam"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.xalam",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.yueqin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Yueqin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.yueqin",
+      "subinstruments": []
+    },
+    {
+      "id": "pluck.zither",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Zither"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "pluck.zither",
+      "subinstruments": [
+        {
+          "id": "pluck.zither.overtone",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Zither overtone"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "pluck.zither.overtone",
+          "subinstruments": []
+        }
+      ]
+    }
+  ]
+}

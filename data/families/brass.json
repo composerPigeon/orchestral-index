@@ -1,0 +1,999 @@
+{
+  "id": "brass",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Brass"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "brass",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "brass.alphorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Alphorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.alphorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.alto-horn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Alto horn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.alto-horn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.baritone-horn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Baritone horn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.baritone-horn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.bugle",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bugle"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.bugle",
+      "subinstruments": [
+        {
+          "id": "brass.bugle.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.bugle.baritone",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle baritone"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.baritone",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.bugle.contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle contrabass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.bugle.euphonium-bugle",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle euphonium bugle"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.euphonium-bugle",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.bugle.mellophone-bugle",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle mellophone bugle"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.mellophone-bugle",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.bugle.soprano",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Bugle soprano"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.bugle.soprano",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.cimbasso",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cimbasso"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.cimbasso",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.conch-shell",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Conch shell"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.conch-shell",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.cornet",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cornet"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.cornet",
+      "subinstruments": [
+        {
+          "id": "brass.cornet.soprano",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Cornet soprano"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.cornet.soprano",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.cornett",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cornett"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.cornett",
+      "subinstruments": [
+        {
+          "id": "brass.cornett.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Cornett tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.cornett.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.cornettino",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Cornettino"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.cornettino",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.didgeridoo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Didgeridoo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.didgeridoo",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.euphonium",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Euphonium"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.euphonium",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.fiscorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Fiscorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.fiscorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.flugelhorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Flugelhorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.flugelhorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.french-horn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "French horn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.french-horn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.group",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Group"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.group",
+      "subinstruments": [
+        {
+          "id": "brass.group.synth",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Group synth"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.group.synth",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.helicon",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Helicon"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.helicon",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.horagai",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Horagai"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.horagai",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.kuhlohorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kuhlohorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.kuhlohorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.mellophone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mellophone"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.mellophone",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.natural-horn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Natural horn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.natural-horn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.ophicleide",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ophicleide"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.ophicleide",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.posthorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Posthorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.posthorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.rag-dung",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Rag dung"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.rag-dung",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.sackbutt",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sackbutt"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.sackbutt",
+      "subinstruments": [
+        {
+          "id": "brass.sackbutt.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Sackbutt alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.sackbutt.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.sackbutt.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Sackbutt bass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.sackbutt.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.sackbutt.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Sackbutt tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.sackbutt.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.saxhorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Saxhorn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.saxhorn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.serpent",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Serpent"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.serpent",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.shofar",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Shofar"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.shofar",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.sousaphone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sousaphone"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.sousaphone",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.trombone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Trombone"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.trombone",
+      "subinstruments": [
+        {
+          "id": "brass.trombone.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trombone alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trombone.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trombone.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trombone bass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trombone.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trombone.contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trombone contrabass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trombone.contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trombone.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trombone tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trombone.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.trumpet",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Trumpet"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.trumpet",
+      "subinstruments": [
+        {
+          "id": "brass.trumpet.baroque",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet baroque"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.baroque",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet bass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.bflat",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet bflat"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.bflat",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.c",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet c"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.c",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.d",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet d"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.d",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.piccolo",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet piccolo"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.piccolo",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.pocket",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet pocket"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.pocket",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.slide",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet slide"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.slide",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.trumpet.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Trumpet tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.trumpet.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.tuba",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tuba"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.tuba",
+      "subinstruments": [
+        {
+          "id": "brass.tuba.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tuba bass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.tuba.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "brass.tuba.subcontrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tuba subcontrabass"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "brass.tuba.subcontrabass",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "brass.vienna-horn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Vienna horn"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.vienna-horn",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.vuvuzela",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Vuvuzela"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.vuvuzela",
+      "subinstruments": []
+    },
+    {
+      "id": "brass.wagner-tuba",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Wagner tuba"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "brass.wagner-tuba",
+      "subinstruments": []
+    }
+  ]
+}

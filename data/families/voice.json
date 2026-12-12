@@ -1,0 +1,368 @@
+{
+  "id": "voice",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Voice"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "voice",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "voice.aa",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Aa"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.aa",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.alto",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Alto"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.alto",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.aw",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Aw"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.aw",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.baritone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Baritone"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.baritone",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.bass",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bass"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.bass",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.child",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Child"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.child",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.countertenor",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Countertenor"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.countertenor",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.doo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Doo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.doo",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.ee",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Ee"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.ee",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.female",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Female"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.female",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.kazoo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kazoo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.kazoo",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.male",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Male"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.male",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.mezzo-soprano",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mezzo soprano"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.mezzo-soprano",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.mm",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Mm"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.mm",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.oo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Oo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.oo",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.percussion",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Percussion"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.percussion",
+      "subinstruments": [
+        {
+          "id": "voice.percussion.beatbox",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Percussion beatbox"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "voice.percussion.beatbox",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "voice.soprano",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Soprano"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.soprano",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.synth",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Synth"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.synth",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.talk-box",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Talk box"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.talk-box",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.tenor",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tenor"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.tenor",
+      "subinstruments": []
+    },
+    {
+      "id": "voice.vocals",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Vocals"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "voice.vocals",
+      "subinstruments": []
+    }
+  ]
+}

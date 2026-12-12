@@ -1,0 +1,569 @@
+{
+  "id": "metal",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Metal"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "metal",
+  "subfamilies": [
+    {
+      "id": "metal.bells",
+      "file": "metal.bells.json"
+    },
+    {
+      "id": "metal.cymbal",
+      "file": "metal.cymbal.json"
+    }
+  ],
+  "instrument": [
+    {
+      "id": "metal.adodo",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Adodo"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.adodo",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.anvil",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Anvil"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.anvil",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.babendil",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Babendil"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.babendil",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.berimbau",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Berimbau"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.berimbau",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.brake-drums",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Brake drums"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.brake-drums",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.crotales",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Crotales"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.crotales",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.flexatone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Flexatone"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.flexatone",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.gong",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Gong"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.gong",
+      "subinstruments": [
+        {
+          "id": "metal.gong.ageng",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong ageng"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.ageng",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.agung",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong agung"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.agung",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.chanchiki",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong chanchiki"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.chanchiki",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.chinese",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong chinese"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.chinese",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.gandingan",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong gandingan"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.gandingan",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.kempul",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong kempul"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.kempul",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.kempyang",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong kempyang"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.kempyang",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.ketuk",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong ketuk"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.ketuk",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.kkwenggwari",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong kkwenggwari"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.kkwenggwari",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.luo",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong luo"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.luo",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.singing",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong singing"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.singing",
+          "subinstruments": []
+        },
+        {
+          "id": "metal.gong.thai",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Gong thai"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "metal.gong.thai",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "metal.guira",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Guira"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.guira",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.hang",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Hang"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.hang",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.hi-hat",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Hi hat"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.hi-hat",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.jaw-harp",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Jaw harp"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.jaw-harp",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.kengong",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Kengong"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.kengong",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.murchang",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Murchang"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.murchang",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.musical-saw",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Musical saw"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.musical-saw",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.singing-bowl",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Singing bowl"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.singing-bowl",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.spoons",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Spoons"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.spoons",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.steel-drums",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Steel drums"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.steel-drums",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.tamtam",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Tamtam"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.tamtam",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.thundersheet",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Thundersheet"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.thundersheet",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.triangle",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Triangle"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.triangle",
+      "subinstruments": []
+    },
+    {
+      "id": "metal.washboard",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Washboard"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "metal.washboard",
+      "subinstruments": []
+    }
+  ]
+}

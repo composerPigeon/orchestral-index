@@ -1,0 +1,402 @@
+{
+  "id": "synth",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Synth"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "synth",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "synth.effects",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Effects"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.effects",
+      "subinstruments": [
+        {
+          "id": "synth.effects.atmosphere",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects atmosphere"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.atmosphere",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.brightness",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects brightness"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.brightness",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.crystal",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects crystal"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.crystal",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.echoes",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects echoes"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.echoes",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.goblins",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects goblins"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.goblins",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.rain",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects rain"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.rain",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.sci-fi",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects sci fi"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.sci-fi",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.effects.soundtrack",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Effects soundtrack"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.effects.soundtrack",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "synth.group",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Group"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.group",
+      "subinstruments": [
+        {
+          "id": "synth.group.fifths",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Group fifths"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.group.fifths",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.group.orchestra",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Group orchestra"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.group.orchestra",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "synth.pad",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Pad"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.pad",
+      "subinstruments": [
+        {
+          "id": "synth.pad.bowed",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad bowed"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.bowed",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.choir",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad choir"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.choir",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.halo",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad halo"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.halo",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.metallic",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad metallic"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.metallic",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.polysynth",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad polysynth"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.polysynth",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.sweep",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad sweep"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.sweep",
+          "subinstruments": []
+        },
+        {
+          "id": "synth.pad.warm",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Pad warm"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "synth.pad.warm",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "synth.theremin",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Theremin"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.theremin",
+      "subinstruments": []
+    },
+    {
+      "id": "synth.tone.sawtooth",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sawtooth"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.tone.sawtooth",
+      "subinstruments": []
+    },
+    {
+      "id": "synth.tone.sine",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Sine"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.tone.sine",
+      "subinstruments": []
+    },
+    {
+      "id": "synth.tone.square",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Square"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "synth.tone.square",
+      "subinstruments": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "wind",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Wind"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "wind",
+  "subfamilies": [
+    {
+      "id": "wind.flutes",
+      "file": "wind.flutes.json"
+    },
+    {
+      "id": "wind.pipes",
+      "file": "wind.pipes.json"
+    },
+    {
+      "id": "wind.reed",
+      "file": "wind.reed.json"
+    }
+  ],
+  "instrument": [
+    {
+      "id": "wind.group",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Group"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.group",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.jug",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Jug"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.jug",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.pungi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Pungi"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.pungi",
+      "subinstruments": []
+    }
+  ]
+}

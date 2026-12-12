@@ -1,341 +1,56 @@
-[
-  {
-    "id": "oi:woodwinds",
-    "type": [
-      "skos:Concept",
-      "terms:InstrumentFamily"
-    ],
-    "name": {
-      "en": "Woodwinds",
-      "cs": "Dřevěné dechové nástroje"
+{
+  "families": [
+    {
+      "id": "brass",
+      "file": "families/brass.json"
     },
-    "musicXmlSoundPrefix": "wind",
-    "subfamilies": [
-      {
-        "id": "oi:reed-woodwinds",
-        "type": [
-          "skos:Concept",
-          "terms:InstrumentFamily"
-        ],
-        "name": {
-          "en": "Reed woodwinds",
-          "cs": "Plátkové dechové nástroje"
-        },
-        "musicXmlSoundPrefix": "wind.reed",
-        "subfamilies": [],
-        "instrument": [
-          {
-            "id": "oi:clarinet",
-            "type": [
-              "skos:Concept",
-              "terms:Instrument"
-            ],
-            "name": {
-              "en": "Clarinet",
-              "cs": "Klarinet",
-              "de": "Klarinette",
-              "fr": "Clarinette",
-              "it": "Clarinetto"
-            },
-            "source": [
-              "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-            ],
-            "shortName": {
-              "en": "Cl."
-            },
-            "musicXmlSoundId": "wind.reed.clarinet",
-            "instrumentType": [
-              {
-                "id": "oi:clarinet-in-a",
-                "type": [
-                  "skos:Concept",
-                  "terms:InstrumentType"
-                ],
-                "name": {
-                  "en": "Clarinet in A",
-                  "cs": "Klarinet in A"
-                },
-                "source": [
-                  "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-                ],
-                "shortName": {
-                  "en": "Cl. in A"
-                },
-                "musicXmlSoundId": "wind.reed.clarinet.a",
-                "transposition": {
-                  "diatonic": -2,
-                  "chromatic": -3
-                }
-              },
-              {
-                "id": "oi:clarinet-in-b-flat",
-                "type": [
-                  "skos:Concept",
-                  "terms:InstrumentType"
-                ],
-                "name": {
-                  "en": "B♭ clarinet",
-                  "cs": "Klarinet in B",
-                  "de": "B-Klarinette",
-                  "fr": "Clarinette en si bémol",
-                  "it": "Clarinetto in si bemolle"
-                },
-                "source": [
-                  "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/",
-                  "https://www.w3.org/2021/06/musicxml40/tutorial/midi-compatible-part/"
-                ],
-                "aliases": {
-                  "en": [
-                    "B-flat clarinet",
-                    "Clarinet in B-flat"
-                  ]
-                },
-                "shortName": {
-                  "en": "Cl. in B♭"
-                },
-                "musicXmlSoundId": "wind.reed.clarinet.bflat",
-                "transposition": {
-                  "diatonic": -1,
-                  "chromatic": -2
-                }
-              },
-              {
-                "id": "oi:clarinet-in-e-flat",
-                "type": [
-                  "skos:Concept",
-                  "terms:InstrumentType"
-                ],
-                "name": {
-                  "en": "E♭ clarinet"
-                },
-                "aliases": {
-                  "en": [
-                    "E-flat clarinet",
-                    "Clarinet in E-flat"
-                  ]
-                },
-                "shortName": {
-                  "en": "Cl. in E♭"
-                },
-                "musicXmlSoundId": "wind.reed.clarinet.eflat",
-                "transposition": {
-                  "diatonic": 2,
-                  "chromatic": 3
-                },
-                "source": [
-                  "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/",
-                  "https://www.vsl.co.at/academy/woodwinds/clarinet"
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "oi:flutes",
-        "type": [
-          "skos:Concept",
-          "terms:InstrumentFamily"
-        ],
-        "name": {
-          "en": "Flutes"
-        },
-        "musicXmlSoundPrefix": "wind.flutes",
-        "subfamilies": [],
-        "instrument": [
-          {
-            "id": "oi:flute",
-            "type": [
-              "skos:Concept",
-              "terms:Instrument"
-            ],
-            "name": {
-              "en": "Flute",
-              "cs": "Flétna",
-              "de": "Flöte",
-              "fr": "Flûte",
-              "it": "Flauto"
-            },
-            "source": [
-              "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-            ],
-            "shortName": {
-              "en": "Fl."
-            },
-            "musicXmlSoundId": "wind.flutes.flute",
-            "transposition": {
-              "diatonic": 0,
-              "chromatic": 0
-            },
-            "instrumentType": [
-              {
-                "id": "oi:piccolo",
-                "type": [
-                  "skos:Concept",
-                  "terms:InstrumentType"
-                ],
-                "name": {
-                  "en": "Piccolo",
-                  "cs": "Pikola",
-                  "de": "Piccolo",
-                  "fr": "Piccolo",
-                  "it": "Ottavino"
-                },
-                "source": [
-                  "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-                ],
-                "shortName": {
-                  "en": "Picc."
-                },
-                "musicXmlSoundId": "wind.flutes.flute.piccolo",
-                "transposition": {
-                  "diatonic": 0,
-                  "chromatic": 0,
-                  "octaveChange": 1
-                }
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "instrument": []
-  },
-  {
-    "id": "oi:drum",
-    "name": {
-      "en": "Drums"
+    {
+      "id": "drum",
+      "file": "families/drum.json"
     },
-    "type": [
-      "skos:Concept",
-      "terms:InstrumentFamily"
-    ],
-    "musicXmlSoundPrefix": "drum",
-    "subfamilies": [],
-    "instrument": [
-      {
-        "id": "oi:snare-drum",
-        "type": [
-          "skos:Concept",
-          "terms:Instrument"
-        ],
-        "name": {
-          "en": "Snare drum",
-          "cs": "Malý buben",
-          "de": "Kleine Trommel",
-          "fr": "Caisse claire",
-          "it": "Tamburo rullante"
-        },
-        "source": [
-          "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-        ],
-        "shortName": {
-          "en": "S.D."
-        },
-        "musicXmlSoundId": "drum.snare-drum",
-        "instrumentType": []
-      }
-    ]
-  },
-  {
-    "id": "oi:brass",
-    "name": {
-      "en": "Brass"
+    {
+      "id": "effect",
+      "file": "families/effect.json"
     },
-    "type": [
-      "skos:Concept",
-      "terms:InstrumentFamily"
-    ],
-    "musicXmlSoundPrefix": "brass",
-    "subfamilies": [],
-    "instrument": [
-      {
-        "id": "oi:trumpet",
-        "type": [
-          "skos:Concept",
-          "terms:Instrument"
-        ],
-        "name": {
-          "en": "Trumpet",
-          "cs": "Trubka",
-          "de": "Trompete",
-          "fr": "Trompette",
-          "it": "Tromba"
-        },
-        "source": [
-          "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-        ],
-        "shortName": {
-          "en": "Tpt."
-        },
-        "musicXmlSoundId": "brass.trumpet",
-        "instrumentType": [
-          {
-            "id": "oi:trumpet-in-b-flat",
-            "type": [
-              "skos:Concept",
-              "terms:InstrumentType"
-            ],
-            "name": {
-              "en": "B♭ trumpet",
-              "cs": "Trubka in B"
-            },
-            "source": [
-              "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-            ],
-            "aliases": {
-              "en": [
-                "B-flat trumpet",
-                "Trumpet in B-flat"
-              ]
-            },
-            "shortName": {
-              "en": "Tpt. in B♭"
-            },
-            "musicXmlSoundId": "brass.trumpet.bflat",
-            "transposition": {
-              "diatonic": -1,
-              "chromatic": -2
-            }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "oi:voice",
-    "name": {
-      "en": "Voices"
+    {
+      "id": "keyboard",
+      "file": "families/keyboard.json"
     },
-    "type": [
-      "skos:Concept",
-      "terms:InstrumentFamily"
-    ],
-    "musicXmlSoundPrefix": "voice",
-    "subfamilies": [],
-    "instrument": [
-      {
-        "id": "oi:soprano-voice",
-        "type": [
-          "skos:Concept",
-          "terms:Instrument"
-        ],
-        "name": {
-          "en": "Soprano",
-          "cs": "Soprán",
-          "de": "Sopran",
-          "fr": "Soprano",
-          "it": "Soprano"
-        },
-        "source": [
-          "https://www.w3.org/2021/06/musicxml40/listings/sounds.xml/"
-        ],
-        "shortName": {
-          "en": "S."
-        },
-        "musicXmlSoundId": "voice.soprano",
-        "instrumentType": []
-      }
-    ]
-  }
-]
+    {
+      "id": "metal",
+      "file": "families/metal.json"
+    },
+    {
+      "id": "pitched-percussion",
+      "file": "families/pitched-percussion.json"
+    },
+    {
+      "id": "pluck",
+      "file": "families/pluck.json"
+    },
+    {
+      "id": "rattle",
+      "file": "families/rattle.json"
+    },
+    {
+      "id": "strings",
+      "file": "families/strings.json"
+    },
+    {
+      "id": "synth",
+      "file": "families/synth.json"
+    },
+    {
+      "id": "voice",
+      "file": "families/voice.json"
+    },
+    {
+      "id": "wind",
+      "file": "families/wind.json"
+    },
+    {
+      "id": "wood",
+      "file": "families/wood.json"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "wind.pipes",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "Pipes"
+  },
+  "qid": null,
+  "musicXmlSoundPrefix": "wind.pipes",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "wind.pipes.bagpipes",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Bagpipes"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.pipes.bagpipes",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.pipes.gaida",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Gaida"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.pipes.gaida",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.pipes.highland",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Highland"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.pipes.highland",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.pipes.uilleann",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Uilleann"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.pipes.uilleann",
+      "subinstruments": []
+    }
+  ]
+}

@@ -1,0 +1,3885 @@
+{
+  "id": "wind.flutes",
+  "type": [
+    "skos:Concept",
+    "terms:InstrumentFamily"
+  ],
+  "name": {
+    "en": "flute",
+    "fr": "flûte",
+    "it": "flauto",
+    "af": "Fluit",
+    "an": "Flauta",
+    "ar": "فلوت",
+    "as": "বাঁহী",
+    "be": "флейта",
+    "bg": "флейта",
+    "bo": "གླིང་བུ།",
+    "br": "Fleüt",
+    "bs": "Flauta",
+    "ca": "flauta",
+    "cs": "flétna",
+    "cy": "ffliwt",
+    "da": "fløjte",
+    "de": "Flöte",
+    "el": "φλάουτο",
+    "eo": "fluto",
+    "es": "flauta",
+    "et": "flööt",
+    "eu": "txirula",
+    "fa": "فلوت",
+    "fi": "huilu",
+    "fy": "Fluit",
+    "gl": "frauta",
+    "haw": "‘Ohe kani",
+    "he": "חליל צד",
+    "hi": "बांसुरी",
+    "hif": "Bansuri",
+    "hr": "flauta",
+    "hu": "fuvola",
+    "hy": "Ֆլեյտա",
+    "ia": "Flauta",
+    "io": "Fluto",
+    "is": "Flauta",
+    "ja": "笛",
+    "ka": "ფლეიტა",
+    "kk": "Флейта",
+    "kn": "ಕೊಳಲು",
+    "ko": "플루트",
+    "la": "tibia",
+    "lij": "Flòuto",
+    "lt": "fleita",
+    "lv": "flauta",
+    "mk": "флејта",
+    "ml": "ഓടക്കുഴൽ",
+    "ms": "seruling",
+    "nah": "Tlapitzalli",
+    "new": "बाँसुरी",
+    "nl": "fluit",
+    "nn": "fløyte",
+    "oc": "Flaüta",
+    "pl": "flet",
+    "pnb": "ونجلی",
+    "pt": "flauta",
+    "qu": "Sirinka",
+    "ro": "flaut",
+    "ru": "флейта",
+    "rue": "Флавта",
+    "sh": "Flauta",
+    "si": "සංගීත භාණ්ඩ - බටනලාව",
+    "sk": "flauta",
+    "sl": "flavta",
+    "sr": "флаута",
+    "sv": "flöjt",
+    "sw": "Filimbi",
+    "ta": "புல்லாங்குழல்",
+    "te": "వేణువు",
+    "tg": "най",
+    "th": "ฟลูต",
+    "tl": "plawta",
+    "tr": "flüt",
+    "uk": "флейта",
+    "ur": "بانسری",
+    "vi": "sáo",
+    "war": "Plautá",
+    "zh": "笛",
+    "or": "ବଂଶୀ",
+    "sq": "Flauti",
+    "az": "fleyta",
+    "sr-ec": "флаута",
+    "sr-el": "flauta",
+    "nb": "fløyte",
+    "eml": "Sibiōl",
+    "id": "suling",
+    "uz": "Fleyta",
+    "sah": "Флейта",
+    "yue": "笛",
+    "be-tarask": "флейта",
+    "ga": "fliúit",
+    "yi": "פלייט",
+    "vep": "Soitoine",
+    "lmo": "Flaüt",
+    "gsw": "Flöte",
+    "ckb": "فلووت",
+    "sn": "Chinyenze",
+    "my": "ပလွေ",
+    "bxr": "Бэшхүүр",
+    "mn": "Бишгүүр",
+    "pa": "ਫ਼ਲੂਟ",
+    "fo": "Floyta",
+    "ast": "flauta",
+    "ba": "Флейта",
+    "bn": "বাঁশি",
+    "sd": "بانسري",
+    "jv": "suling",
+    "ne": "मुरली",
+    "gd": "duiseal",
+    "lb": "Flütt",
+    "nds": "Fleit",
+    "ky": "Флейта",
+    "gor": "Tulali",
+    "kbp": "Hɩlaɣ",
+    "wuu": "笛",
+    "frr": "Floit",
+    "bho": "बँसुरी",
+    "bcl": "flute",
+    "gn": "Mimby",
+    "nan": "Phín-á",
+    "tt": "флейта",
+    "arz": "فلوت",
+    "zh-hant": "笛",
+    "zh-tw": "笛子",
+    "zh-hk": "笛",
+    "kw": "Tollgorn",
+    "wa": "Flûte",
+    "lzh": "笛",
+    "pt-br": "flauta",
+    "sat": "ᱛᱤᱨᱤᱭᱟᱹᱣ",
+    "mg": "Sodina",
+    "mt": "flawt",
+    "diq": "Lulıci",
+    "crh": "fleyta",
+    "shi": "Talɛwwadt",
+    "crh-latn": "fleyta",
+    "en-ca": "Flute",
+    "en-gb": "flute",
+    "ban": "Suling",
+    "mcn": "pitɛ᷅wtà",
+    "azb": "فلوت",
+    "ko-kp": "플류트",
+    "dag": "kalambua",
+    "szl": "Flŏta",
+    "ig": "ọja",
+    "bbc": "Sarune",
+    "ext": "frauta",
+    "os": "флейтæ",
+    "mzn": "فولوت",
+    "udm": "узьыгумы",
+    "pms": "Fluta",
+    "ku": "Çîxulk",
+    "shn": "ပီႇ",
+    "mad": "Sarolèng",
+    "ks": "ناے",
+    "tum": "citoliro"
+  },
+  "qid": "Q11405",
+  "aliases": {
+    "my": [
+      "ပြွေ"
+    ],
+    "ar": [
+      "الفلوت",
+      "ناي",
+      "مزمار"
+    ],
+    "it": [
+      "flauti",
+      "aerofoni labiali"
+    ],
+    "en": [
+      "edge-blown aerophones",
+      "transverse flute"
+    ],
+    "id": [
+      "seruling",
+      "seruling melintang",
+      "seruling konser",
+      "aerofon canggih"
+    ],
+    "gd": [
+      "Feadag"
+    ],
+    "mcn": [
+      "slə́gɛ̀mbà , dífnà"
+    ],
+    "eu": [
+      "flauta"
+    ],
+    "dag": [
+      "yua",
+      "wia"
+    ],
+    "fi": [
+      "huilusoitin"
+    ],
+    "ig": [
+      "ọpi"
+    ],
+    "tl": [
+      "flute"
+    ],
+    "tt": [
+      "мизмар"
+    ],
+    "mzn": [
+      "فلوت",
+      "فلود",
+      "نی"
+    ],
+    "udm": [
+      "флейта"
+    ],
+    "hu": [
+      "ajaksípos hangszer"
+    ],
+    "ks": [
+      "نٲے"
+    ]
+  },
+  "exactMatch": [
+    "https://www.wikidata.org/entity/Q11405"
+  ],
+  "musicXmlSoundPrefix": "wind.flutes",
+  "subfamilies": [],
+  "instrument": [
+    {
+      "id": "wind.flutes.bansuri",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "bansuri",
+        "pl": "Bansuri",
+        "es": "Bansuri",
+        "bn": "ভারতীয় বাঁশি",
+        "br": "Bansouri",
+        "sv": "bansuri",
+        "nl": "bansuri",
+        "ru": "Бансури",
+        "tr": "Bansuri",
+        "fi": "bansuri",
+        "gu": "વાંસળી",
+        "ne": "बाँसुरी",
+        "fr": "bansurî",
+        "he": "בנסורי",
+        "it": "Flauto indiano",
+        "de": "Bansuri",
+        "sa": "वेणुवाद्यम्",
+        "kn": "ಬ್ಞಾಸುರಿ",
+        "mr": "बासरी",
+        "te": "బాన్సురి",
+        "pt": "Bansuri",
+        "lt": "Bansurė",
+        "pa": "ਵੰਝਲੀ",
+        "zh": "印度竹笛",
+        "ca": "bansuri",
+        "eo": "Bansuri",
+        "ja": "バーンスリー",
+        "bho": "बँसुरी",
+        "uk": "Бансурі",
+        "hu": "banszuri",
+        "uz": "Bansuri",
+        "ta": "பன்சூரி",
+        "id": "Bansi",
+        "fa": "بانسوری",
+        "eu": "bansuri",
+        "az": "Bansuri",
+        "ml": "ബാൻസുരി"
+      },
+      "qid": "Q960389",
+      "aliases": {
+        "bn": [
+          "বাঁশি"
+        ],
+        "ru": [
+          "Бансри"
+        ],
+        "fi": [
+          "bansoori"
+        ],
+        "fr": [
+          "vamsa",
+          "bansouri",
+          "kulal",
+          "banshrî",
+          "mullaikulal",
+          "bansuri",
+          "murali",
+          "venu"
+        ],
+        "it": [
+          "Bansuri",
+          "Flauto di bambù"
+        ],
+        "te": [
+          "బాఁసురీ"
+        ],
+        "zh": [
+          "班蘇里笛"
+        ],
+        "en": [
+          "venu",
+          "nadi",
+          "tunava",
+          "murali",
+          "vamshi",
+          "bansi",
+          "bansuri flute"
+        ],
+        "de": [
+          "bansi",
+          "bansri",
+          "basuri",
+          "bas",
+          "basi",
+          "basli",
+          "basuli"
+        ],
+        "fa": [
+          "فلوت بانسوری"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q960389"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.bansuri",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.blown-bottle",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Blown bottle",
+        "de": "Geblasene Flasche",
+        "cy": "Potel chwyth",
+        "zh": "吹瓶",
+        "fr": "Bouteille (instrument de musique)"
+      },
+      "qid": "Q4928615",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q4928615"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.blown-bottle",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.calliope",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "calliope",
+        "ru": "Каллиопа (инструмент)",
+        "nl": "stoomorgel",
+        "de": "Dampforgel",
+        "sv": "ångorgel",
+        "es": "Calíope (instrumento)",
+        "nb": "Dampfløyteorgel",
+        "pt": "calíope",
+        "ja": "カリオペ",
+        "fr": "calliope",
+        "he": "קיטור",
+        "zh-hant": "蒸汽笛風琴",
+        "zh-hans": "蒸汽笛风琴",
+        "it": "Calliope",
+        "zh": "蒸汽笛风琴",
+        "nn": "Dampfløyteorgel",
+        "uk": "Калліопа (інструмент)",
+        "fa": "کالیوپ (موسیقی)",
+        "fi": "höyryurut"
+      },
+      "qid": "Q1158854",
+      "aliases": {
+        "ru": [
+          "Паровой орган"
+        ],
+        "nl": [
+          "kalliope",
+          "stoomkalliope",
+          "stoompiano"
+        ],
+        "sv": [
+          "Calliope"
+        ],
+        "es": [
+          "Caliope (instrumento)"
+        ],
+        "en": [
+          "steam organ",
+          "steam piano"
+        ],
+        "fi": [
+          "calliope"
+        ],
+        "fr": [
+          "orgue à vapeur",
+          "piano à vapeur"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1158854"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.calliope",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.danso",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "danso",
+        "ko": "단소",
+        "es": "danso",
+        "nl": "so",
+        "ru": "тансо",
+        "ml": "ഡാൻസോ",
+        "zh": "韓國短簫",
+        "de": "Danso",
+        "de-ch": "Danso",
+        "en-ca": "danso",
+        "en-gb": "danso",
+        "fr": "danso",
+        "nb": "danso",
+        "ca": "danso",
+        "ja": "短簫",
+        "fi": "danso",
+        "sv": "danso",
+        "fa": "دانسو"
+      },
+      "qid": "Q846109",
+      "aliases": {
+        "fr": [
+          "tanso"
+        ],
+        "en": [
+          "tanso"
+        ],
+        "fi": [
+          "tanso"
+        ],
+        "ja": [
+          "タンソ"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q846109"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.danso",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.di-zi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "dizi",
+        "zh-hans": "笛子",
+        "zh-hant": "笛子",
+        "zh-hk": "笛子",
+        "ko": "당적",
+        "ru": "ди",
+        "fr": "dizi",
+        "es": "Dizi",
+        "hak": "Tha̍k-é",
+        "ca": "dizi",
+        "uk": "Ді",
+        "it": "Dizi",
+        "id": "Dizi",
+        "de": "Dizi",
+        "sv": "dizi",
+        "nl": "Dizi",
+        "nb": "Dizi",
+        "zh": "笛子",
+        "cdo": "Siĕu",
+        "ja": "笛子",
+        "ar": "دي تسي",
+        "he": "דיזי (כלי נגינה)",
+        "cs": "ti-c’",
+        "uz": "Di fleytasi",
+        "tr": "Dizi (müzik aleti)",
+        "fi": "tizi",
+        "pl": "dizi",
+        "ms": "Dizi (alat muzik)",
+        "fa": "دی‌زی",
+        "eu": "Dizi",
+        "az": "Dizi",
+        "as": "ডিজি (বাদ্যযন্ত্ৰ)"
+      },
+      "qid": "Q1146067",
+      "aliases": {
+        "zh": [
+          "梆笛",
+          "曲笛",
+          "竹笛"
+        ],
+        "ru": [
+          "дицзы",
+          "дизи"
+        ],
+        "sv": [
+          "Di"
+        ],
+        "nb": [
+          "Hengdi"
+        ],
+        "cs": [
+          "ti"
+        ],
+        "en": [
+          "tsi-tzü",
+          "di",
+          "di zi",
+          "ti-tse",
+          "ti tzu"
+        ],
+        "fi": [
+          "di",
+          "di-zi",
+          "dizi",
+          "ti",
+          "ti-tse",
+          "ti-tzu",
+          "ti'tzu",
+          "tize"
+        ],
+        "ja": [
+          "竹笛",
+          "曲笛",
+          "梆笛"
+        ],
+        "fa": [
+          "ساز دی‌زی",
+          "ساز دی زی",
+          "دی زی"
+        ],
+        "eu": [
+          "di"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1146067"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.di-zi",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.dvojnice",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Dvojnice"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.dvojnice",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.fife",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "fife",
+        "fr": "fifre",
+        "hy": "Թութակ (երաժշտական գործիք)",
+        "io": "Fifro",
+        "br": "Pif",
+        "pt": "pífaro",
+        "de": "Schwegel",
+        "it": "fiffaro",
+        "es": "pífano",
+        "da": "Marchfløjte",
+        "ga": "fíf",
+        "sv": "fältpipor",
+        "ca": "pifre",
+        "tr": "Fifre",
+        "ja": "ファイフ",
+        "pt-br": "pífano",
+        "ru": "фифы",
+        "sr": "флаута",
+        "he": "משרוקית רוחבית",
+        "ar": "صفارة",
+        "nn": "Marsjfløyte",
+        "uk": "fife",
+        "fi": "fife",
+        "sl": "žvegla",
+        "zh-hant": "管笛",
+        "zh": "管笛",
+        "wa": "Sife",
+        "fa": "فایف",
+        "cy": "ffeiff",
+        "ko": "파이프 플루트"
+      },
+      "qid": "Q2255516",
+      "aliases": {
+        "fr": [
+          "Fifre (Musique)",
+          "Schwegel",
+          "Fifre (musique)"
+        ],
+        "pt": [
+          "Pifaro",
+          "Pífaro"
+        ],
+        "de": [
+          "Schwegelpfeife"
+        ],
+        "es": [
+          "pifano"
+        ],
+        "uk": [
+          "pífano"
+        ],
+        "it": [
+          "piffero"
+        ],
+        "sv": [
+          "fältpipa",
+          "reveljpipa"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q2255516"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.fife",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.flageolet",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "flageolet",
+        "pt": "chirimía",
+        "eo": "flaĝoleto",
+        "fr": "flageolet",
+        "ru": "флажолет",
+        "es": "flageolet",
+        "uk": "флажолет",
+        "it": "flagioletto",
+        "de": "Flageolett",
+        "ja": "フラジオレット",
+        "bg": "флажолет",
+        "io": "flajoleto",
+        "sv": "flageolettflöjt",
+        "da": "flageolet",
+        "nl": "flageolet",
+        "nb": "flageolett",
+        "hy": "ֆլաժոլետ",
+        "ga": "fideog",
+        "hu": "flageolett",
+        "id": "flageolet",
+        "ca": "flageolet",
+        "cs": "flažolet",
+        "zh": "哨笛",
+        "ro": "flajeolet",
+        "ckb": "فلاگیۆلێت",
+        "mt": "flejguta",
+        "uz": "flajolet",
+        "fi": "flageolettti",
+        "ar": "صافرة (آلة موسيقية)",
+        "sl": "flažolet",
+        "vi": "flageolet",
+        "fa": "فلاژوله",
+        "be": "флажалет"
+      },
+      "qid": "Q1001877",
+      "aliases": {
+        "it": [
+          "flageolet",
+          "fagioletto",
+          "fischiotto"
+        ],
+        "sv": [
+          "flageolett"
+        ],
+        "be": [
+          "флажалет (музычны інструмент)"
+        ],
+        "uz": [
+          "flajolet (musiqa asbobi)"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1001877"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.flageolet",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.flute",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Western concert flute",
+        "lb": "Querflütt",
+        "zh-hans": "长笛",
+        "zh-hant": "長笛",
+        "zh-hk": "長笛",
+        "zh-cn": "长笛",
+        "zh-sg": "长笛",
+        "zh-tw": "長笛",
+        "gsw": "Querflöte",
+        "eu": "zeharkako txirula",
+        "pl": "flet poprzeczny",
+        "qu": "Pitu",
+        "es": "flauta de concierto",
+        "hu": "fuvola",
+        "it": "flauto da concerto",
+        "gl": "frauta travesa",
+        "de": "Querflöte",
+        "ja": "フルート",
+        "scn": "fràutu traversu",
+        "nl": "dwarsfluit",
+        "sv": "tvärflöjt",
+        "pt": "flauta transversal",
+        "is": "Þverflauta",
+        "eo": "Eŭropa transversa fluto",
+        "sk": "priečna flauta",
+        "ru": "поперечная флейта",
+        "fy": "Dwersfluit",
+        "ca": "flauta travessera",
+        "fi": "poikkihuilu",
+        "uk": "флейта",
+        "sl": "prečna flavta",
+        "nn": "tverrfløyte",
+        "cs": "příčná flétna",
+        "da": "tværfløjte",
+        "hy": "Համերգային ֆլեյտա",
+        "zh": "長笛",
+        "nb": "tverrfløyte",
+        "he": "חליל קונצרט מערבי",
+        "br": "Fleüt-treuz",
+        "tr": "Yan flüt",
+        "stq": "Twäärsfloite",
+        "bn": "বাঁশি শিক্ষা",
+        "ar": "فلوت عرضي",
+        "wuu": "长笛",
+        "ko": "콘서트 플루트",
+        "id": "Seruling konser Barat",
+        "fr": "flûte traversière moderne",
+        "az": "Müasir fleyta"
+      },
+      "qid": "Q209554",
+      "aliases": {
+        "zh": [
+          "长笛"
+        ],
+        "eu": [
+          "zeharkako flauta"
+        ],
+        "pl": [
+          "Główka fletu"
+        ],
+        "es": [
+          "Flauta transversal",
+          "Flauta traversa",
+          "Flauta traversera",
+          "Flauta trasversa"
+        ],
+        "de": [
+          "Große Flöte",
+          "Konzertflöte",
+          "Flöte"
+        ],
+        "scn": [
+          "Flautu traversu"
+        ],
+        "sv": [
+          "Traversflöjt"
+        ],
+        "eo": [
+          "Transversfluto"
+        ],
+        "ca": [
+          "Flautes travesseres",
+          "flauta transversal",
+          "flauta d'Alemanya"
+        ],
+        "uk": [
+          "поперечна флейта"
+        ],
+        "nn": [
+          "Tverrfløyta"
+        ],
+        "it": [
+          "flauto da orchestra"
+        ],
+        "en": [
+          "concert flute",
+          "orchestral flute",
+          "Boehm flute",
+          "C flute",
+          "flute"
+        ],
+        "ar": [
+          "ناي أفقي"
+        ],
+        "fi": [
+          "huilu"
+        ],
+        "ko": [
+          "플루트"
+        ],
+        "ru": [
+          "траверс-флейта"
+        ],
+        "fr": [
+          "flûte traversière en ut",
+          "flûte de Boehm"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q209554"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.flute",
+      "subinstruments": [
+        {
+          "id": "wind.flutes.flute.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "alto flute",
+            "it": "flauto contralto",
+            "ca": "flauta contralt",
+            "da": "altfløjte",
+            "fr": "flûte en sol",
+            "hy": "ալտֆլեյտա",
+            "nl": "altfluit",
+            "nn": "altfløyte",
+            "pt": "flauta alto",
+            "ru": "альтовая флейта",
+            "sv": "altflöjt",
+            "tr": "alto flüt",
+            "zh": "中音長笛",
+            "nb": "altfløyte",
+            "ko": "알토 플루트",
+            "es": "flauta alto",
+            "ro": "flaut alto",
+            "is": "altflauta",
+            "ja": "アルトフルート",
+            "fa": "فلوت آلتو",
+            "uk": "альтова флейта",
+            "zh-tw": "中音長笛",
+            "zh-hk": "中音長笛",
+            "fi": "alttohuilu",
+            "he": "חליל אלט",
+            "uz": "alto fleyta",
+            "cs": "altová příčná flétna",
+            "et": "altflööt",
+            "pl": "flet altowy",
+            "az": "Alto fleyta"
+          },
+          "qid": "Q544352",
+          "aliases": {
+            "en": [
+              "bass flute (alto flute)",
+              "bass flute"
+            ],
+            "fr": [
+              "flûte alto"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q544352"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "bass flute",
+            "da": "basfløjte",
+            "fr": "flûte basse",
+            "hy": "բասֆլեյտա",
+            "it": "flauto basso",
+            "nl": "basfluit",
+            "pl": "flet basowy",
+            "pt": "flauta baixo",
+            "sv": "basflöjt",
+            "zh": "低音長笛",
+            "nb": "bassfløyte",
+            "fa": "فلوت باس",
+            "ja": "バスフルート",
+            "de": "Bassflöte",
+            "zh-tw": "低音長笛",
+            "zh-hk": "低音長笛",
+            "fi": "bassohuilu",
+            "hu": "basszusfuvola",
+            "az": "Böyük fleyta"
+          },
+          "qid": "Q266675",
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q266675"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.contra-alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "contra-alto flute",
+            "hy": "Կոնտրալտո ֆլեյտա"
+          },
+          "qid": "Q5165592",
+          "aliases": {
+            "en": [
+              "contralto flute",
+              "contr'alto flute"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q5165592"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.contra-alto",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "contrabass flute",
+            "it": "flauto contrabbasso",
+            "nl": "Contrabasfluit",
+            "hy": "Կոնտրաբաս ֆլեյտա",
+            "li": "contrabasino",
+            "ru": "флейта-контрабас",
+            "zh": "倍低音笛",
+            "ja": "コントラバスフルート",
+            "fi": "kontrabassohuilu",
+            "sv": "kontrabasflöjt",
+            "fr": "flûte contrebasse",
+            "fa": "فلوت کنترباس",
+            "az": "Kontrabas fleyta"
+          },
+          "qid": "Q587246",
+          "aliases": {
+            "fa": [
+              "فلوت کنتراباس"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q587246"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.double-contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "double contrabass flute",
+            "hy": "Կրկնակի կոնտրաբաս ֆլեյտա"
+          },
+          "qid": "Q5299990",
+          "aliases": {
+            "en": [
+              "subcontrabass flute",
+              "octocontrabass flute"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q5299990"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.double-contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.irish",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Irish flute",
+            "fr": "Irish flute",
+            "hr": "Irska flauta",
+            "fi": "puuhuilu",
+            "ca": "flauta travessera irlandesa",
+            "de": "Irish flute",
+            "pl": "Flet irlandzki",
+            "nl": "Irish flute",
+            "hy": "Իռլանդական ֆլեյտա",
+            "az": "İrland fleytası",
+            "cs": "irská příčná flétna",
+            "gl": "Frauta irlandesa",
+            "he": "חליל אירי",
+            "ru": "Ирландская флейта",
+            "it": "Irish flute",
+            "ja": "アイリッシュフルート",
+            "zh": "愛爾蘭長笛",
+            "uk": "Ірландська флейта",
+            "ga": "feadóg mhór",
+            "fa": "فلوت ایرلندی"
+          },
+          "qid": "Q1672931",
+          "aliases": {
+            "de": [
+              "Timber Flute",
+              "Irische Flöte"
+            ],
+            "ga": [
+              "fliúit adhmaid"
+            ],
+            "zh": [
+              "愛爾蘭笛"
+            ],
+            "nl": [
+              "Ierse fluit"
+            ],
+            "fi": [
+              "irlantilainen huilu"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1672931"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.irish",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.piccolo",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "piccolo",
+            "zh": "短笛",
+            "eu": "Piccolo",
+            "pl": "Flet piccolo",
+            "qu": "Pitucha",
+            "gd": "Fliùiteag",
+            "ko": "피콜로",
+            "fr": "piccolo",
+            "es": "flautín",
+            "hu": "piccolo",
+            "it": "ottavino",
+            "gl": "Piccolo",
+            "et": "Pikoloflööt",
+            "de": "Piccoloflöte",
+            "ja": "ピッコロ",
+            "el": "Πίκολο",
+            "sh": "Pikolo",
+            "sv": "piccolaflöjt",
+            "nl": "piccolo",
+            "pt": "flautim",
+            "eo": "Fluteto",
+            "sk": "Pikola",
+            "ru": "флейта-пикколо",
+            "hy": "Պիկոլո",
+            "tr": "piccolo",
+            "fy": "Pikkolofluit",
+            "th": "ปิคโคโล",
+            "ca": "flautí",
+            "fi": "piccolo",
+            "uk": "Флейта-піколо",
+            "nn": "pikkolofløyte",
+            "cs": "pikola",
+            "fa": "فلوت پیکولو",
+            "hr": "Pikolo",
+            "da": "Piccolofløjte",
+            "ar": "سرناي",
+            "oc": "Piccolo",
+            "nb": "pikkolofløyte",
+            "ga": "fliúiteog",
+            "sl": "mala flavta",
+            "gsw": "Piccoloflöte",
+            "tl": "small flute musical instrument",
+            "vi": "Piccolo flute",
+            "he": "פיקולו",
+            "kbp": "Piikolo",
+            "ast": "flautín",
+            "ro": "Piculină",
+            "ms": "Pikolo",
+            "bs": "Pikolo",
+            "zh-tw": "短笛",
+            "zh-hk": "短笛",
+            "sr": "пиколо",
+            "be-tarask": "пікала",
+            "uz": "Fleyta-pikkolo",
+            "id": "Pikolo",
+            "bg": "Пиколо",
+            "mi": "pōrutu Pākehā",
+            "be": "флейта-пікала",
+            "yue": "短笛",
+            "cy": "Picolo",
+            "az": "Pikkolo fleyta",
+            "mk": "Пиколо",
+            "te": "పికోలో"
+          },
+          "qid": "Q83509",
+          "aliases": {
+            "pl": [
+              "Piccolo"
+            ],
+            "es": [
+              "flauta picolo",
+              "flauta piccolo",
+              "flauta pícolo",
+              "picolos",
+              "pícolo",
+              "octavín",
+              "piccolo"
+            ],
+            "it": [
+              "flauto piccolo",
+              "piccolino",
+              "ottavini",
+              "flauto ottavino",
+              "flautino"
+            ],
+            "gl": [
+              "Frautín"
+            ],
+            "de": [
+              "Pikkoloflöte",
+              "Piccolo",
+              "Kleine Flöte"
+            ],
+            "sv": [
+              "piccolo flöjt",
+              "piccoloflöjt",
+              "piccola"
+            ],
+            "nl": [
+              "Sopranino"
+            ],
+            "pt": [
+              "Piccolo"
+            ],
+            "eo": [
+              "Pikolo"
+            ],
+            "ru": [
+              "Малая флейта",
+              "Флейта пикколо"
+            ],
+            "hy": [
+              "Փոքր ֆլեյտա"
+            ],
+            "th": [
+              "พิกโกโล",
+              "พิคโคโล"
+            ],
+            "ca": [
+              "Flautins"
+            ],
+            "fi": [
+              "piccolohuilu",
+              "pikkolo",
+              "pikkolohuilu"
+            ],
+            "uk": [
+              "Піколо",
+              "piccolo"
+            ],
+            "hr": [
+              "Piccolo flauta"
+            ],
+            "nb": [
+              "Piccolofløyte"
+            ],
+            "sl": [
+              "pikolo"
+            ],
+            "fr": [
+              "petite flûte"
+            ],
+            "hu": [
+              "pikoló"
+            ],
+            "ar": [
+              "بيكولو"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q83509"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.piccolo",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.flute.subcontrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "subcontrabass flute",
+            "it": "flauto subcontrabbasso",
+            "fr": "Flûte subcontrebasse"
+          },
+          "qid": "Q3746429",
+          "aliases": {
+            "it": [
+              "flauto doppio contrabbasso",
+              "flauto doppio contralto"
+            ],
+            "en": [
+              "double contra-alto flute",
+              "subcontra-alto flute",
+              "octocontralto flute",
+              "subcontralto flute",
+              "double contralto flute",
+              "octocontrabass flute",
+              "double contr'alto flute",
+              "octocontra-alto flute",
+              "octocontr'alto flute",
+              "subcontr'alto flute"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q3746429"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.flute.subcontrabass",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "wind.flutes.fujara",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "fujara",
+        "eo": "Fujaro",
+        "sk": "Fujara",
+        "fr": "Fujara",
+        "de": "Fujara",
+        "be-tarask": "Фуяра",
+        "be": "Фуяра",
+        "cs": "fujara",
+        "nl": "Fujara",
+        "pl": "Fujara słowacka",
+        "ru": "фуяра",
+        "es": "fujara",
+        "hr": "Fujara",
+        "sh": "Fujara",
+        "pt": "fujara",
+        "ca": "Fujara",
+        "oc": "Fujara",
+        "it": "fujara",
+        "ja": "フヤラ",
+        "uk": "Фуяра",
+        "bg": "Фуяра",
+        "da": "fujara",
+        "ka": "ფუიარა",
+        "hy": "Ֆույարա",
+        "zh": "斯洛伐克牧人笛",
+        "tr": "Fujara",
+        "el": "Φουγιάρα",
+        "en-ca": "Fujara",
+        "en-gb": "Fujara",
+        "pt-br": "Fujara",
+        "myv": "Фуяра",
+        "hu": "fujara",
+        "vi": "Fujara",
+        "fi": "Fujara",
+        "sv": "fujara",
+        "mk": "Фујара",
+        "fa": "فوجارا",
+        "rsk": "Фуяра"
+      },
+      "qid": "Q11787",
+      "aliases": {
+        "eo": [
+          "lignofajfilo"
+        ],
+        "en": [
+          "Slovak pipe"
+        ],
+        "pl": [
+          "fujara"
+        ],
+        "ja": [
+          "フジャラ"
+        ],
+        "de": [
+          "Fugara"
+        ],
+        "zh": [
+          "伏亚拉",
+          "伏佳拉",
+          "富吉拉笛"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q11787"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.fujara",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.gemshorn",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "gemshorn",
+        "de": "Gemshorn",
+        "es": "gemscorno",
+        "it": "corno di camoscio",
+        "nl": "gemshoorn",
+        "fr": "gemshorn",
+        "eo": "ĉamkorno",
+        "hu": "Gemshorn",
+        "zh": "角塤",
+        "fi": "gemshorn",
+        "sv": "gemshorn",
+        "ja": "ジェムズホーン"
+      },
+      "qid": "Q339359",
+      "aliases": {
+        "it": [
+          "gemshorn"
+        ],
+        "zh": [
+          "角埙"
+        ],
+        "en": [
+          "flûte en corne",
+          "ĉamkorno",
+          "gemscorno",
+          "corno di camoscio"
+        ],
+        "fi": [
+          "gemshorni"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q339359"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.gemshorn",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.hocchiku",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "hotchiku",
+        "fi": "hochiku",
+        "zh": "法竹",
+        "fr": "Hotchiku",
+        "ja": "法竹",
+        "fa": "هاتچیکو"
+      },
+      "qid": "Q5911047",
+      "aliases": {
+        "en": [
+          "hocchiku",
+          "hochiku"
+        ],
+        "fa": [
+          "هاچیکو"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q5911047"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.hocchiku",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.hun",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "hun",
+        "ko": "훈",
+        "ja": "フン",
+        "ca": "Hun",
+        "nb": "Hun (fløyte)",
+        "fi": "hun",
+        "sv": "hun",
+        "az": "Hun (musiqi aləti)"
+      },
+      "qid": "Q5941969",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q5941969"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.hun",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.kaval",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "kaval",
+        "de": "Kaval",
+        "bg": "кавал",
+        "cv": "Кавал",
+        "fr": "kaval",
+        "fy": "Kaval",
+        "he": "קאוואל",
+        "hr": "Kaval",
+        "ja": "カバル",
+        "li": "Kaval",
+        "lt": "Kavalas",
+        "mk": "Кавал",
+        "nl": "kaval",
+        "pl": "Kaval",
+        "ro": "caval",
+        "ru": "кавал",
+        "sq": "Fyelli",
+        "sr": "Кавал",
+        "tr": "Kaval",
+        "ko": "카발",
+        "tt": "Избахтино",
+        "nb": "Kaval",
+        "crh-latn": "Qaval",
+        "it": "Kaval",
+        "zh": "巴爾幹木笛",
+        "sh": "Kaval",
+        "crh": "Qaval",
+        "uk": "кавал",
+        "hy": "Բլուլ",
+        "id": "Kaval",
+        "ky": "Кавал",
+        "fi": "kaval",
+        "sv": "kaval",
+        "el": "καβάλ",
+        "zh-hant": "巴爾幹木笛",
+        "fa": "کاوال",
+        "ba": "Кавал"
+      },
+      "qid": "Q178374",
+      "aliases": {
+        "it": [
+          "Fyelli"
+        ],
+        "ja": [
+          "カヴァル"
+        ],
+        "zh": [
+          "卡瓦爾"
+        ],
+        "en": [
+          "Balkan duduk",
+          "duduk",
+          "kavalče",
+          "Kaval playing"
+        ],
+        "ru": [
+          "флояра"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q178374"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.kaval",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.kawala",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "kawala",
+        "ar": "كولة",
+        "uz": "Kawala",
+        "arz": "كولة"
+      },
+      "qid": "Q6379590",
+      "aliases": {
+        "en": [
+          "salamiya",
+          "salamiyya"
+        ],
+        "ar": [
+          "سلمية",
+          "آلة الكوالا"
+        ],
+        "arz": [
+          "عقلة"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q6379590"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.kawala",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.khlui",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "khlui",
+        "th": "ขลุ่ย",
+        "zh": "泰國笛",
+        "de": "Khlui",
+        "ja": "クルイ",
+        "fr": "Khlui",
+        "fi": "khlui",
+        "sv": "khlui",
+        "eu": "khlui"
+      },
+      "qid": "Q6401851",
+      "aliases": {
+        "zh": [
+          "泰國竹笛",
+          "克雷"
+        ],
+        "fi": [
+          "khlui ū"
+        ],
+        "th": [
+          "ขลุ่ยไทย"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q6401851"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.khlui",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.knotweed",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Knotweed"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.knotweed",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.koncovka",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Koncovka"
+      },
+      "qid": null,
+      "subinstruments": [
+        {
+          "id": "wind.flutes.koncovka.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.koncovka.alto",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "wind.flutes.koudi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "koudi",
+        "fr": "Koudi",
+        "sk": "Koudi",
+        "zh": "口笛",
+        "nl": "Koudi",
+        "ru": "Коуди (музыкальный инструмент)",
+        "fa": "کودی"
+      },
+      "qid": "Q930949",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q930949"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.koudi",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.ney",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "ney",
+        "fr": "ney",
+        "ar": "ناي",
+        "az": "ney",
+        "ca": "ney",
+        "da": "Langfløjte",
+        "de": "Nay",
+        "es": "ney",
+        "fa": "نی",
+        "he": "נאי",
+        "it": "Ney",
+        "ja": "ナーイ",
+        "lt": "Nėjus",
+        "nl": "ney",
+        "pl": "Ney",
+        "pt": "ney",
+        "ru": "ней",
+        "sv": "ney",
+        "tr": "ney",
+        "ug": "نەي",
+        "uk": "Най",
+        "uz": "Nay",
+        "zh": "内镇",
+        "ml": "നെയ്",
+        "nb": "ney",
+        "arz": "ناى",
+        "ur": "نی",
+        "sr": "Nej (muzički instrument)",
+        "id": "Ney",
+        "ko": "나이",
+        "el": "νέι",
+        "eo": "Nej-fluto",
+        "fi": "nāy",
+        "mzn": "نی",
+        "tg": "Най (сози мусиқӣ)",
+        "tt": "Нәй (музыка коралы)",
+        "ba": "Нәй (музыка ҡоралы)",
+        "glk": "نی",
+        "pt-br": "Ney",
+        "hu": "ney"
+      },
+      "qid": "Q743836",
+      "aliases": {
+        "fa": [
+          "نی هفت‌بند",
+          "نی (ساز)",
+          "ساز نی"
+        ],
+        "ar": [
+          "الناي"
+        ],
+        "ca": [
+          "qassaba"
+        ],
+        "fi": [
+          "nay",
+          "ney",
+          "mey"
+        ],
+        "zh": [
+          "纳伊"
+        ],
+        "mzn": [
+          "لله‌وا",
+          "لله"
+        ],
+        "ru": [
+          "най",
+          "нэй"
+        ],
+        "pt-br": [
+          "Nāy"
+        ],
+        "pt": [
+          "Nai",
+          "Nāy"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q743836"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.ney",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.nohkan",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "nohkan",
+        "zh-hans": "能管",
+        "zh-hant": "能管",
+        "zh-hk": "能管",
+        "ja": "能管",
+        "fr": "nōkan",
+        "fi": "nōkan",
+        "zh": "能管",
+        "ca": "nôkan",
+        "nl": "nokan",
+        "sv": "nōkan",
+        "fa": "نوکان",
+        "az": "Nohkan"
+      },
+      "qid": "Q1058772",
+      "aliases": {
+        "fr": [
+          "nohkan",
+          "nôkan",
+          "nokan"
+        ],
+        "en": [
+          "nokan",
+          "nōkan",
+          "nôkan",
+          "nō-flute",
+          "nō-kan"
+        ],
+        "fi": [
+          "nokan",
+          "nohkan"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1058772"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.nohkan",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.nose",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "nose flute",
+        "de": "Nasenflöte",
+        "ja": "鼻笛",
+        "he": "חליל אף",
+        "fi": "Nenähuilu",
+        "sv": "näsflöjt",
+        "nl": "neusfluit",
+        "nb": "Nesefløyte",
+        "ms": "Seruling hidung",
+        "zh": "鼻笛",
+        "hu": "Orrfuvola",
+        "ko": "노우즈 플루트",
+        "fr": "flûte nasale",
+        "tw": "nose flute"
+      },
+      "qid": "Q444037",
+      "aliases": {
+        "he": [
+          "חליל האף"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q444037"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.nose",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.ocarina",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "ocarina",
+        "zh-hans": "陶笛",
+        "zh-hant": "陶笛",
+        "zh-hk": "陶笛",
+        "zh-cn": "陶笛",
+        "zh-sg": "陶笛",
+        "zh-tw": "陶笛",
+        "pl": "okaryna",
+        "ko": "오카리나",
+        "he": "אוקרינה",
+        "fr": "ocarina",
+        "es": "Ocarina",
+        "hu": "okarina",
+        "it": "ocarina",
+        "gl": "Ocarina",
+        "et": "Okariin",
+        "de": "Okarina",
+        "id": "Okarina",
+        "ja": "オカリナ",
+        "br": "Okarina",
+        "vi": "Ocarina",
+        "ar": "أكرينة",
+        "nl": "ocarina",
+        "sv": "okarina",
+        "pt": "ocarina",
+        "is": "Okkarína",
+        "eo": "okarino",
+        "sk": "Okarína",
+        "ru": "окарина",
+        "fy": "Okarina",
+        "tr": "okarina",
+        "ro": "ocarină",
+        "ca": "ocarina",
+        "fi": "okariina",
+        "uk": "зозуля",
+        "la": "Ocarina",
+        "cs": "okarína",
+        "bg": "Окарина",
+        "io": "Okarino",
+        "sco": "Ocarina",
+        "az": "Okarina",
+        "hr": "Okarina",
+        "lt": "Okarina",
+        "da": "ocarina",
+        "zh": "陶笛",
+        "nb": "okarina",
+        "fa": "اکارینا",
+        "de-ch": "Okarina",
+        "en-ca": "Ocarina",
+        "en-gb": "ocarina",
+        "lb": "Okarina",
+        "pt-br": "Ocarina",
+        "el": "Οκαρίνα",
+        "sr": "Окарина",
+        "eu": "okarina",
+        "mk": "Окарина",
+        "be": "акарына",
+        "kk": "Тастауық",
+        "be-tarask": "акарына",
+        "yue": "陶笛",
+        "tt": "таш сыбызгы",
+        "tk": "Okarina"
+      },
+      "qid": "Q187780",
+      "aliases": {
+        "zh": [
+          "洋埙",
+          "奧卡利那",
+          "瓦壎",
+          "奧卡利納笛",
+          "奧卡利那笛",
+          "歐卡利那笛",
+          "歐卡利那",
+          "土笛",
+          "奧卡利納",
+          "Ocarina",
+          "奥卡利那笛",
+          "洋壎",
+          "瓦埙"
+        ],
+        "he": [
+          "אוכרינה"
+        ],
+        "fr": [
+          "Okarina",
+          "Okarine"
+        ],
+        "es": [
+          "Ocarina precolombina"
+        ],
+        "it": [
+          "arghilofono"
+        ],
+        "de": [
+          "Gefäßflöte",
+          "Ocarina"
+        ],
+        "ja": [
+          "オカリーナ"
+        ],
+        "br": [
+          "Ocarina"
+        ],
+        "ar": [
+          "اكرينة",
+          "آلة أوكرينا",
+          "أوكارينا"
+        ],
+        "sv": [
+          "ocarina",
+          "okarinor",
+          "ockarina",
+          "occarina"
+        ],
+        "ca": [
+          "Ocarines"
+        ],
+        "fi": [
+          "okariino"
+        ],
+        "cs": [
+          "Okarina"
+        ],
+        "sco": [
+          "Aucarina"
+        ],
+        "nb": [
+          "ocarina",
+          "ockarina",
+          "okaryna",
+          "chopa choor",
+          "occarina",
+          "ocaryna"
+        ],
+        "fa": [
+          "اوکارینا"
+        ],
+        "uk": [
+          "окарина"
+        ],
+        "hu": [
+          "körtemuzsika"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q187780"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.ocarina",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.overtone",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Overtone flute"
+      },
+      "qid": null,
+      "subinstruments": [
+        {
+          "id": "wind.flutes.overtone.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Tenor"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.overtone.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "wind.flutes.palendag",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "palendag",
+        "tl": "palendag",
+        "fr": "Palendag",
+        "zh": "帕倫達竹笛"
+      },
+      "qid": "Q7127113",
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q7127113"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.palendag",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.panpipes",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "pan flute",
+        "pl": "Fletnia Pana",
+        "ko": "팬파이프",
+        "fr": "flûte de Pan",
+        "he": "חליל פאן",
+        "hu": "pánsíp",
+        "it": "flauto di Pan",
+        "et": "Paaniflööt",
+        "de": "Panflöte",
+        "ja": "パンパイプ",
+        "el": "Σύριγγα",
+        "sh": "Panova frula",
+        "sv": "panflöjt",
+        "nl": "panfluit",
+        "pt": "Flauta de pã",
+        "eo": "Fluto de Pan",
+        "ru": "флейта Пана",
+        "fy": "Panfluit",
+        "tr": "Panflüt",
+        "ro": "nai",
+        "ca": "flauta de Pan",
+        "fi": "panhuilu",
+        "uk": "Флейта Пана",
+        "cs": "Panova flétna",
+        "fa": "زامپونیا",
+        "hr": "Panova frula",
+        "lt": "Pano fleita",
+        "da": "panfløjte",
+        "es": "Antara",
+        "zh": "排簫",
+        "de-ch": "Panflöte",
+        "en-ca": "Pan flute",
+        "en-gb": "pan flute",
+        "nb": "panfløyte",
+        "pt-br": "Flauta de pã",
+        "az": "Musiqar",
+        "ga": "coinlín ceoil",
+        "be": "Флейта Пана",
+        "eu": "Panen flauta",
+        "sr": "Панова фрула",
+        "nn": "Panfløyte",
+        "sl": "Trstenke",
+        "la": "fistula Panis",
+        "ar": "مصفار",
+        "br": "Fleüt Pan",
+        "bg": "панфлейта",
+        "id": "Pan flute",
+        "be-tarask": "флейта Пана",
+        "gl": "Frauta de Pan",
+        "cv": "Палнай",
+        "cy": "pibau Pan"
+      },
+      "qid": "Q218802",
+      "aliases": {
+        "zh": [
+          "潘笛",
+          "排笛",
+          "páixiāo",
+          "pāndí",
+          "páidí",
+          "律呂",
+          "律吕",
+          "lǜlǚ"
+        ],
+        "ko": [
+          "팬플루트",
+          "판의 피리",
+          "팬플룻"
+        ],
+        "fr": [
+          "Flute de pan"
+        ],
+        "he": [
+          "חליל קנים"
+        ],
+        "it": [
+          "siringa",
+          "zampoña"
+        ],
+        "et": [
+          "Paanivile"
+        ],
+        "ja": [
+          "パンの笛",
+          "葦笛",
+          "パンフルート"
+        ],
+        "nl": [
+          "Syrinx",
+          "Pansfluit"
+        ],
+        "pt": [
+          "Zamponha",
+          "Flauta de pan",
+          "Flauta-de-pã",
+          "Syrinx",
+          "Zampoña",
+          "Zamproña"
+        ],
+        "eo": [
+          "Pajnoŝalmo"
+        ],
+        "ru": [
+          "Пан-флейта",
+          "Панфлейта",
+          "Многоствольная флейта",
+          "сиринга",
+          "сиринкс"
+        ],
+        "tr": [
+          "Panflütisyen"
+        ],
+        "ca": [
+          "Bufacanyes",
+          "Flauta de pa",
+          "Zamponya",
+          "Flabiol de canons"
+        ],
+        "cs": [
+          "Panova píšťala"
+        ],
+        "fa": [
+          "پن فلوت"
+        ],
+        "en": [
+          "Panflute",
+          "Pan-pipe",
+          "Panpipe",
+          "Pan pipe",
+          "Pan's pipe",
+          "sets of end-blown flutes",
+          "panpipes",
+          "syrinx",
+          "paixiao",
+          "p'ai-hsiao",
+          "pai-hsiao",
+          "pandi",
+          "pan-ti",
+          "paidi",
+          "pai-ti",
+          "lülu",
+          "lulu",
+          "lü-lü",
+          "lu-lu",
+          "reeds of Pan"
+        ],
+        "la": [
+          "syrinx"
+        ],
+        "de": [
+          "Längsflötenspiele"
+        ],
+        "ar": [
+          "سيرينكس",
+          "بان بايب",
+          "بان فلوت"
+        ],
+        "be-tarask": [
+          "Панава флейта"
+        ],
+        "fi": [
+          "pan-huilu"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q218802"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.panpipes",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.quena",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "quena",
+        "pl": "Quena",
+        "qu": "Qina",
+        "ko": "께나",
+        "fr": "Quena",
+        "es": "quena",
+        "oc": "Quena",
+        "it": "quena",
+        "gl": "Quena",
+        "ay": "Qina",
+        "id": "Quena",
+        "de": "Quena",
+        "ja": "ケーナ",
+        "nl": "Quena",
+        "sv": "quena",
+        "pt": "quena",
+        "ru": "Кена",
+        "tr": "Quena",
+        "ca": "quena",
+        "uk": "Кена",
+        "lt": "Kena",
+        "hy": "Կենա",
+        "mwl": "Quena",
+        "ba": "Кена",
+        "zh": "笄那笛",
+        "zh-hant": "笄那笛",
+        "uz": "Kena",
+        "th": "เกนา",
+        "fi": "quena",
+        "sl": "quena",
+        "hr": "Quena",
+        "mul": "quena",
+        "az": "Kena"
+      },
+      "qid": "Q841005",
+      "aliases": {
+        "qu": [
+          "Qena"
+        ],
+        "ko": [
+          "케나",
+          "깨나"
+        ],
+        "fr": [
+          "Paceño",
+          "Quenilla",
+          "Lichiwayu",
+          "Chokela",
+          "Quenacho",
+          "Kena",
+          "Khena"
+        ],
+        "es": [
+          "Quenas"
+        ],
+        "it": [
+          "kena"
+        ],
+        "de": [
+          "Andenflöte"
+        ],
+        "tr": [
+          "And flütü"
+        ],
+        "ca": [
+          "Qina",
+          "Qinakuna"
+        ],
+        "lt": [
+          "Quena"
+        ],
+        "en": [
+          "qina"
+        ],
+        "zh": [
+          "計那笛",
+          "笄那朱笛",
+          "計那朱笛",
+          "克納笛"
+        ],
+        "zh-hant": [
+          "計那笛"
+        ],
+        "fi": [
+          "cuena",
+          "kena",
+          "kena-kena",
+          "quena-quena",
+          "quenacho"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q841005"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.quena",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.recorder",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "recorder",
+        "lb": "Blockflütt",
+        "zh-hk": "木笛",
+        "zh-cn": "竖笛",
+        "zh-tw": "直笛",
+        "gsw": "Blockflöte",
+        "pl": "Flet prosty",
+        "qu": "Misk'i sirinka",
+        "he": "חלילית",
+        "ko": "리코더",
+        "fr": "flûte à bec",
+        "es": "flauta dulce",
+        "hu": "furulya",
+        "it": "flauto dolce",
+        "gl": "Frauta doce",
+        "et": "plokkflööt",
+        "id": "rekorder",
+        "de": "Blockflöte",
+        "ja": "リコーダー",
+        "yue": "牧童笛",
+        "sv": "blockflöjt",
+        "nl": "blokfluit",
+        "pt": "flauta de bisel",
+        "is": "Blokkflauta",
+        "eo": "bekfluto",
+        "sk": "zobcová flauta",
+        "ru": "блокфлейта",
+        "tr": "blokflüt",
+        "fy": "Blokfluit",
+        "ro": "flaut dulce",
+        "th": "รีคอร์เดอร์",
+        "ca": "flauta dolça",
+        "fi": "nokkahuilu",
+        "uk": "Блокфлейта",
+        "la": "Tibia recta",
+        "sl": "kljunasta flavta",
+        "nn": "blokkfløyte",
+        "cs": "zobcová flétna",
+        "fa": "ریکوردر",
+        "bg": "Блокфлейта",
+        "da": "blokfløjte",
+        "nb": "blokkfløyte",
+        "mk": "блокфлејта",
+        "si": "රෙකෝන්ඩය",
+        "ar": "ريكوردر",
+        "uz": "Blokfleyta",
+        "nap": "flauto",
+        "frr": "Blokfloit",
+        "ckb": "ڕیکۆردەر",
+        "ast": "Flauta duce",
+        "ms": "Rekorder",
+        "pt-br": "flauta doce",
+        "hy": "բլոկֆլեյտա",
+        "sr": "кљунаста флаута",
+        "ga": "fliúit Shasanach",
+        "be": "блокфлейта",
+        "zh": "直笛",
+        "mi": "rehu Pākehā",
+        "be-tarask": "блёкфлейта",
+        "eu": "Moko-txirula",
+        "gv": "feddan millish",
+        "el": "φλάουτο με ράμφος",
+        "hr": "blokflauta",
+        "shn": "ပီႇလူင်",
+        "az": "Blok fleyta",
+        "te": "రికార్డర్ (సంగీత వాయిద్యం)"
+      },
+      "qid": "Q187851",
+      "aliases": {
+        "pl": [
+          "Flet podłużny"
+        ],
+        "fr": [
+          "flûte à six trous",
+          "flute à bec",
+          "Flûte à bec"
+        ],
+        "es": [
+          "Flauta de pico"
+        ],
+        "it": [
+          "recorder",
+          "flautino",
+          "flauto diritto",
+          "flauto a becco"
+        ],
+        "gl": [
+          "Frauta de bico"
+        ],
+        "et": [
+          "Plokkflöödid"
+        ],
+        "id": [
+          "suling",
+          "seruling"
+        ],
+        "de": [
+          "Holzblockflöte",
+          "Flauto dolce"
+        ],
+        "ja": [
+          "ブロックフレーテ"
+        ],
+        "yue": [
+          "直笛",
+          "木笛"
+        ],
+        "sv": [
+          "Snabelflöjt",
+          "Flautedolce",
+          "Recorder",
+          "Garklein"
+        ],
+        "nl": [
+          "Bekfluit"
+        ],
+        "pt": [
+          "Flauta de bisel",
+          "flauta doce"
+        ],
+        "ru": [
+          "Блок-флейта",
+          "Продольная флейта"
+        ],
+        "ro": [
+          "Blockflöte",
+          "Flaut drept",
+          "Blockflote"
+        ],
+        "th": [
+          "ขลุ่ยรีคอร์เดอร์"
+        ],
+        "ca": [
+          "flauta de bec"
+        ],
+        "uk": [
+          "Блок-флейта",
+          "block flute",
+          "Blockflöte"
+        ],
+        "fa": [
+          "فلوت ریکوردر"
+        ],
+        "en": [
+          "beak flute",
+          "block flute",
+          "English flute",
+          "flutaphone",
+          "basset recorder",
+          "Blockflöte",
+          "common flute",
+          "flauto dolce",
+          "subcontrabass recorder"
+        ],
+        "pt-br": [
+          "flauta de bisel"
+        ],
+        "eu": [
+          "Txirula ezti",
+          "Flauta ezti"
+        ],
+        "sl": [
+          "blokflavta",
+          "blok flavta"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q187851"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.recorder",
+      "subinstruments": [
+        {
+          "id": "wind.flutes.recorder.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "alto recorder",
+            "de": "Altblockflöte",
+            "en-gb": "treble recorder",
+            "fa": "ریکوردر آلتو",
+            "nl": "altblokfluit",
+            "fi": "alttonokkahuilu",
+            "sv": "altblockflöjt",
+            "nb": "altblokkfløyte",
+            "uk": "Альтова блокфлейта"
+          },
+          "qid": "Q15791824",
+          "aliases": {
+            "en": [
+              "treble recorder",
+              "alt block flute"
+            ],
+            "en-gb": [
+              "alto recorder"
+            ],
+            "fa": [
+              "تربل",
+              "فلوت کنسرت",
+              "فلوت معمول"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q15791824"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "bass recorder",
+            "nl": "basblokfluit",
+            "de": "Bassblockflöte",
+            "fi": "bassonokkahuilu",
+            "sv": "basblockflöjt",
+            "uk": "Басова блокфлейта"
+          },
+          "qid": "Q3353648",
+          "aliases": {
+            "de": [
+              "Baßflöte",
+              "Baßblockflöte"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q3353648"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.bass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.contrabass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "contrabass recorder",
+            "de": "Kontrabassblockflöte",
+            "nl": "contrabasblokfluit",
+            "fi": "kontrabassonokkahuilu",
+            "sv": "kontrabasflockflöjt"
+          },
+          "qid": "Q15824198",
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q15824198"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.contrabass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.descant",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "soprano recorder",
+            "nl": "sopraanblokfluit",
+            "de": "Sopranblockflöte",
+            "en-gb": "descant recorder",
+            "fi": "sopraanonokkahuilu",
+            "cs": "sopránová flétna",
+            "sv": "sopranblockflöjt",
+            "uk": "Флейта сопрано"
+          },
+          "qid": "Q1823258",
+          "aliases": {
+            "en": [
+              "descant recorder"
+            ],
+            "en-gb": [
+              "soprano recorder"
+            ],
+            "de": [
+              "Sopranflöte"
+            ],
+            "fi": [
+              "nokkahuilu",
+              "diskanttinokkahuilu"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1823258"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.descant",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.garklein",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "garklein recorder",
+            "de": "Garkleinblockflöte",
+            "nl": "kleine sopranino",
+            "ja": "クライネソプラニーノ",
+            "fi": "garkleinflötlein",
+            "sv": "garkleinflötlein"
+          },
+          "qid": "Q1494285",
+          "aliases": {
+            "de": [
+              "Garklein",
+              "Garkleinflöte",
+              "Garklein Floetlein"
+            ],
+            "nl": [
+              "garklein"
+            ],
+            "fi": [
+              "garklein"
+            ],
+            "en": [
+              "garklein",
+              "sopranissimo recorder"
+            ],
+            "sv": [
+              "garklein"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1494285"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.garklein",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.great-bass",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "great bass recorder",
+            "de": "Großbassblockflöte",
+            "nl": "grootbasblokfluit"
+          },
+          "qid": "Q1548038",
+          "aliases": {
+            "de": [
+              "Großbass"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1548038"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.great-bass",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.sopranino",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "sopranino recorder",
+            "de": "Sopraninoblockflöte",
+            "nl": "sopraninoblokfluit",
+            "fi": "sopraniinonokkahuilu",
+            "sv": "sopraninoblockflöjt",
+            "uk": "Сопраніно блокфлейта",
+            "fr": "flûte à bec sopranino",
+            "zh": "最高音竖笛",
+            "es": "flauta de pico sopranino"
+          },
+          "qid": "Q2625622",
+          "aliases": {
+            "de": [
+              "Sopraninoflöte"
+            ],
+            "en": [
+              "flautino"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q2625622"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.sopranino",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.soprano",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "soprano recorder",
+            "nl": "sopraanblokfluit",
+            "de": "Sopranblockflöte",
+            "en-gb": "descant recorder",
+            "fi": "sopraanonokkahuilu",
+            "cs": "sopránová flétna",
+            "sv": "sopranblockflöjt",
+            "uk": "Флейта сопрано"
+          },
+          "qid": "Q1823258",
+          "aliases": {
+            "en": [
+              "descant recorder"
+            ],
+            "en-gb": [
+              "soprano recorder"
+            ],
+            "de": [
+              "Sopranflöte"
+            ],
+            "fi": [
+              "nokkahuilu",
+              "diskanttinokkahuilu"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q1823258"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.soprano",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.recorder.tenor",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "tenor recorder",
+            "nl": "Tenorblokfluit",
+            "de": "Tenorblockflöte",
+            "fa": "ریکوردر تنور",
+            "fi": "tenorinokkahuilu",
+            "sv": "tenorblockflöjt",
+            "uk": "Тенорова блокфлейта"
+          },
+          "qid": "Q2037451",
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q2037451"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.recorder.tenor",
+          "subinstruments": []
+        }
+      ]
+    },
+    {
+      "id": "wind.flutes.ryuteki",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "ryūteki",
+        "zh-hans": "龙笛",
+        "zh-hant": "龍笛",
+        "zh-hk": "龍笛",
+        "de": "Ryūteki",
+        "ja": "龍笛",
+        "fr": "ryūteki",
+        "it": "ryūteki",
+        "nl": "ryūteki",
+        "zh": "龍笛",
+        "es": "ryuteki",
+        "fi": "ryūteki",
+        "sv": "ryūteki"
+      },
+      "qid": "Q1760249",
+      "aliases": {
+        "de": [
+          "Ryuteki"
+        ],
+        "ja": [
+          "竜笛"
+        ],
+        "fr": [
+          "ryûteki",
+          "ryuteki"
+        ],
+        "en": [
+          "ryuteki"
+        ],
+        "fi": [
+          "ryuteki"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1760249"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.ryuteki",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.shakuhachi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "shakuhachi",
+        "hu": "sakuhacsi",
+        "ca": "shakuhachi",
+        "de": "Shakuhachi",
+        "es": "shakuhachi",
+        "fa": "شاکوهاچی",
+        "fi": "shakuhachi",
+        "fr": "shakuhachi",
+        "he": "שאקוהאצ'י",
+        "it": "Shakuhachi",
+        "ja": "尺八",
+        "lt": "Šiakuhačis",
+        "nl": "shakuhachi",
+        "nn": "shakuhachi",
+        "pl": "shakuhachi",
+        "pt": "shakuhachi",
+        "ro": "Shakuhachi",
+        "ru": "Сякухати",
+        "sv": "shakuhachi",
+        "uk": "Сякухаті",
+        "zh": "尺八",
+        "vi": "sáo shakuhachi",
+        "nb": "shakuhachi",
+        "cs": "Šakuhači",
+        "eo": "ŝakuhaĉo",
+        "lfn": "xacuhatxi",
+        "tr": "Shakuhachi",
+        "lv": "šakukači",
+        "ka": "შაკუჰაჩი",
+        "ko": "샤쿠하치",
+        "id": "Shakuhachi",
+        "gl": "shakuhachi",
+        "az": "Şakuhaçi",
+        "eu": "Shakuhachi",
+        "mul": "shakuhachi",
+        "en-gb": "shakuhachi"
+      },
+      "qid": "Q524526",
+      "aliases": {
+        "en": [
+          "syakuhati"
+        ],
+        "eu": [
+          "Syaku Hachi"
+        ],
+        "mul": [
+          "syakuhati"
+        ],
+        "en-gb": [
+          "syakuhati"
+        ],
+        "az": [
+          "Syakuhati"
+        ],
+        "ru": [
+          "Сякухачи"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q524526"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.shakuhachi",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.shepherds-pipe",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "Shepherds pipe"
+      },
+      "qid": null,
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.shepherds-pipe",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.shinobue",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "shinobue",
+        "pt": "shinobue",
+        "zh-hans": "筱笛",
+        "zh-hant": "篠笛",
+        "zh-hk": "篠笛",
+        "ja": "篠笛",
+        "fr": "Shinobue",
+        "nl": "Shinobue",
+        "zh": "篠笛",
+        "nn": "Shinobue",
+        "fi": "shinobue",
+        "sv": "shinobue",
+        "it": "Shinobue",
+        "de": "Shinobue",
+        "ko": "시노부에",
+        "az": "Şinobu"
+      },
+      "qid": "Q3100072",
+      "aliases": {
+        "zh": [
+          "筱笛"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q3100072"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.shinobue",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.shvi",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "shvi",
+        "bg": "Шви",
+        "ru": "шви",
+        "fr": "shevi",
+        "et": "švi",
+        "hy": "շվի",
+        "es": "shvi",
+        "fa": "شوی (ساز)",
+        "uz": "Shvi",
+        "fi": "švi",
+        "sv": "švi",
+        "mzn": "سیکاتک",
+        "eu": "xvi"
+      },
+      "qid": "Q1986655",
+      "aliases": {
+        "fr": [
+          "shvi"
+        ],
+        "fi": [
+          "shvi",
+          "svi"
+        ],
+        "sv": [
+          "shvi",
+          "svi"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1986655"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.shvi",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.suling",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "suling",
+        "jv": "suling",
+        "fr": "Suling",
+        "es": "Suling",
+        "ja": "スリン",
+        "ru": "Сулинг",
+        "fi": "Suling",
+        "nl": "Suling",
+        "su": "suling",
+        "id": "suling",
+        "de": "Suling",
+        "fa": "سولینگ",
+        "pt-br": "suling",
+        "sl": "suling",
+        "eu": "Suling",
+        "ar": "سولنغ"
+      },
+      "qid": "Q2997443",
+      "aliases": {
+        "id": [
+          "Suling Lembang"
+        ],
+        "jv": [
+          "wangsi"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q2997443"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.suling",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.tarka",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "tarka",
+        "de": "Tarka",
+        "ca": "Tarka",
+        "es": "Tarka",
+        "sv": "tarka",
+        "uk": "Тарка",
+        "fr": "Tarka",
+        "nl": "Tarka",
+        "zh": "他尔迦笛",
+        "zh-hant": "嘽固笛",
+        "ru": "Тарка (музыкальный инструмент)",
+        "ay": "Tarqa",
+        "fi": "tarka",
+        "az": "Tarka"
+      },
+      "qid": "Q1123270",
+      "aliases": {
+        "en": [
+          "anata",
+          "tarca",
+          "tharka",
+          "tharqa"
+        ],
+        "zh": [
+          "啴固笛"
+        ],
+        "zh-hant": [
+          "他爾迦笛"
+        ],
+        "fi": [
+          "tharqa",
+          "tarca",
+          "tharka",
+          "anata"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1123270"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.tarka",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.tumpong",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "tumpong",
+        "de": "tumpong",
+        "fr": "tumpong",
+        "it": "tumpong",
+        "nl": "tumpong"
+      },
+      "qid": "Q7852690",
+      "aliases": {
+        "en": [
+          "inci"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q7852690"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.tumpong",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.venu",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "venu",
+        "es": "Venu",
+        "hu": "Venu",
+        "ja": "ヴェヌー",
+        "kn": "ವೇಣು",
+        "ha": "Venu"
+      },
+      "qid": "Q10753171",
+      "aliases": {
+        "es": [
+          "Flauta carnatica",
+          "Flauta carnática",
+          "Benu"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q10753171"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.venu",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.whistle",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "whistle",
+        "vec": "Fiŝċiòt",
+        "jv": "Sempritan",
+        "eu": "txilibitu",
+        "pl": "Gwizdek",
+        "fr": "sifflet",
+        "ko": "호루라기",
+        "es": "silbato",
+        "hu": "síp",
+        "it": "fischietto",
+        "gl": "chifre",
+        "id": "Peluit",
+        "ja": "ホイッスル",
+        "br": "C'hwitell",
+        "sv": "visselpipa",
+        "ar": "الصّافرة",
+        "pt": "apito",
+        "eo": "fajfilo",
+        "ru": "свисток",
+        "ast": "Xiblatu",
+        "sr-el": "Zviždaljka",
+        "sr-ec": "Звиждаљка",
+        "cv": "Шăхлич",
+        "sn": "Pito",
+        "ca": "xiulet",
+        "fi": "pilli",
+        "uk": "свисток",
+        "gan-hans": "叫铦子",
+        "gan-hant": "叫銛子",
+        "cs": "píšťalka",
+        "fa": "سوت",
+        "hr": "Zviždaljka",
+        "az": "Hakim fiti",
+        "tl": "Silbato",
+        "gan": "叫銛子",
+        "sr": "Звиждаљка",
+        "he": "משרוקית",
+        "zh-hk": "哨子",
+        "zh": "哨子",
+        "zh-cn": "哨子",
+        "zh-tw": "哨子",
+        "sh": "Zviždaljka",
+        "yue": "雞",
+        "th": "นกหวีด",
+        "ro": "Fluier de semnal",
+        "vls": "Schuuflêtte",
+        "te": "విజిల్",
+        "da": "fløjte",
+        "sw": "Filimbi",
+        "pt-br": "apito",
+        "wuu": "叫扁",
+        "bg": "Свирка",
+        "tr": "Düdük",
+        "de": "Pfeife",
+        "ms": "wisel",
+        "kn": "ಸೀಟಿ",
+        "lv": "svilpe",
+        "be-tarask": "сьвісток",
+        "an": "Chuflet",
+        "ms-arab": "ويسيل",
+        "tg": "Свисток",
+        "nb": "fløyte",
+        "ga": "feadóg",
+        "cy": "chwiban",
+        "sl": "piščalka",
+        "bs": "zviždaljka",
+        "nl": "fluitje",
+        "lt": "švilpukas",
+        "tt": "сызгырткыч",
+        "mg": "Kiririoka",
+        "nan": "pi-á",
+        "eml": "Fisćét",
+        "ka": "სასტვენი",
+        "mk": "свирка",
+        "tum": "kaluvi"
+      },
+      "qid": "Q204917",
+      "aliases": {
+        "fr": [
+          "Apito"
+        ],
+        "ko": [
+          "휘슬",
+          "호각"
+        ],
+        "es": [
+          "pitido",
+          "pito"
+        ],
+        "id": [
+          "Peluit wasit"
+        ],
+        "sv": [
+          "Visselpipor"
+        ],
+        "eo": [
+          "Trilfajfilo"
+        ],
+        "ru": [
+          "Свистки"
+        ],
+        "sr": [
+          "Пиштаљка"
+        ],
+        "fi": [
+          "vihellyspilli"
+        ],
+        "tl": [
+          "Pito",
+          "Pampitada",
+          "Sipulin",
+          "Pampasyok",
+          "Panipol",
+          "Sipol",
+          "Pamasyok",
+          "Manilbato",
+          "Sumilbato",
+          "Manipol",
+          "Pansilbato",
+          "Pasyok",
+          "Whistle",
+          "Pitada",
+          "Sipulan",
+          "Pangsipol"
+        ],
+        "ro": [
+          "fluier de arbitru"
+        ],
+        "pt-br": [
+          "pio"
+        ],
+        "uk": [
+          "свищик"
+        ],
+        "lt": [
+          "dūda",
+          "dūdelė",
+          "švilpynė"
+        ],
+        "mk": [
+          "свирче"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q204917"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.whistle",
+      "subinstruments": [
+        {
+          "id": "wind.flutes.whistle.alto",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Whistle alto"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.whistle.alto",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.whistle.low-irish",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "low whistle",
+            "nl": "Low whistle",
+            "fr": "Low whistle",
+            "ga": "feadóg íseal",
+            "cs": "irská píšťala",
+            "it": "low whistle",
+            "ja": "ロー・ホイッスル",
+            "he": "חלילית אירית בעלת צליל נמוך",
+            "gl": "low whistle",
+            "es": "Low Whistle",
+            "fa": "صوت بم",
+            "eu": "Low whistle"
+          },
+          "qid": "Q2723974",
+          "aliases": {
+            "gl": [
+              "Feadóg íseal"
+            ],
+            "fa": [
+              "فلوت بم",
+              "لو ویسل"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q2723974"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.whistle.low-irish",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.whistle.shiva",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "Whistle shiva"
+          },
+          "qid": null,
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.whistle.shiva",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.whistle.slide",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "slide whistle",
+            "de": "Kolbenflöte",
+            "bg": "Цуг Флейта",
+            "eo": "piŝtofluto",
+            "es": "flauta de émbolo",
+            "ja": "スライドホイッスル",
+            "fr": "flûte à coulisse",
+            "it": "flauto a coulisse",
+            "zh": "滑哨",
+            "ca": "flauta de pistó",
+            "pt": "flauta de êmbolo",
+            "fi": "liukuhuilu",
+            "sv": "swanee whistle",
+            "ar": "صافرة انزلاق"
+          },
+          "qid": "Q656696",
+          "aliases": {
+            "eo": [
+              "lotusfluto"
+            ],
+            "it": [
+              "slide whistle",
+              "jazzo-flute"
+            ],
+            "zh": [
+              "哨笛"
+            ],
+            "es": [
+              "flauta de embolo"
+            ],
+            "en": [
+              "jazz flute",
+              "swannee whistle",
+              "lotos flute",
+              "piston flute",
+              "bird warble",
+              "lotus flute",
+              "song whistle"
+            ],
+            "fi": [
+              "swannee whistle",
+              "swanee whistle"
+            ],
+            "de": [
+              "Stempelflöte",
+              "Lotosflöte"
+            ],
+            "fr": [
+              "sifflet à coulisse"
+            ],
+            "pt": [
+              "slide whistle"
+            ],
+            "th": [
+              "Slide Whistle"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q656696"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.whistle.slide",
+          "subinstruments": []
+        },
+        {
+          "id": "wind.flutes.whistle.tin",
+          "type": [
+            "skos:Concept",
+            "terms:Instrument"
+          ],
+          "name": {
+            "en": "tin whistle",
+            "pl": "tin whistle",
+            "ca": "whistle",
+            "da": "blikfløjte",
+            "de": "Tin Whistle",
+            "eo": "stanfajfilo",
+            "es": "flauta irlandesa",
+            "eu": "Tin whistle",
+            "fi": "tinapilli",
+            "fo": "Blikkfloyta",
+            "fr": "tin whistle",
+            "fy": "Tin-whistle",
+            "ga": "feadóg stáin",
+            "gl": "Tin whistle",
+            "he": "חלילית אירית",
+            "hr": "Tin Whistle",
+            "it": "tin whistle",
+            "ja": "ティン・ホイッスル",
+            "ko": "틴 휘슬",
+            "nds-nl": "blikfluite",
+            "nl": "tinwhistle",
+            "pt": "tin whistle",
+            "ru": "вистл",
+            "sv": "tin whistle",
+            "cs": "irská píšťalka",
+            "nb": "blikkfløyte",
+            "hy": "Վիսթլ",
+            "zh-hant": "錫哨",
+            "zh-cn": "锡哨",
+            "zh": "錫笛",
+            "gd": "fìdeag-staoin",
+            "ar": "صفارة القصدير",
+            "frr": "Tin Whistle",
+            "uk": "вістл",
+            "zh-hans": "锡哨",
+            "hu": "ír furulya",
+            "nn": "Blikkfløyte",
+            "sl": "irska piščal",
+            "id": "Peluit timah",
+            "gv": "Feddan stainnagh",
+            "sk": "írska flauta",
+            "cy": "chwisl dun",
+            "et": "Tinavile",
+            "tr": "Teneke düdük"
+          },
+          "qid": "Q615403",
+          "aliases": {
+            "da": [
+              "tinfløjte"
+            ],
+            "en": [
+              "penny whistle",
+              "English flageolet",
+              "Scottish penny whistle",
+              "tin flageolet",
+              "Irish whistle",
+              "feadóg stáin",
+              "feadóg",
+              "Clarke London Flageolet",
+              "feadog stain",
+              "feadog",
+              "siren"
+            ],
+            "zh": [
+              "愛爾蘭哨笛",
+              "錫口笛",
+              "錫哨笛",
+              "锡哨"
+            ],
+            "ca": [
+              "flauta irlandesa"
+            ],
+            "hu": [
+              "tin whistle",
+              "irish whistle",
+              "ír síp"
+            ],
+            "ar": [
+              "صَفّارة"
+            ],
+            "fr": [
+              "sirène"
+            ],
+            "id": [
+              "peluit sen"
+            ],
+            "fi": [
+              "tin whistle"
+            ],
+            "sv": [
+              "plåtvissla",
+              "bleckflöjt"
+            ],
+            "ko": [
+              "페니 휘슬"
+            ]
+          },
+          "exactMatch": [
+            "https://www.wikidata.org/entity/Q615403"
+          ],
+          "source": [
+            "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+          ],
+          "musicXmlSoundId": "wind.flutes.whistle.tin",
+          "subinstruments": [
+            {
+              "id": "wind.flutes.whistle.tin.bflat",
+              "type": [
+                "skos:Concept",
+                "terms:Instrument"
+              ],
+              "name": {
+                "en": "Whistle tin bflat"
+              },
+              "qid": null,
+              "source": [
+                "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+              ],
+              "musicXmlSoundId": "wind.flutes.whistle.tin.bflat",
+              "subinstruments": []
+            },
+            {
+              "id": "wind.flutes.whistle.tin.c",
+              "type": [
+                "skos:Concept",
+                "terms:Instrument"
+              ],
+              "name": {
+                "en": "Whistle tin c"
+              },
+              "qid": null,
+              "source": [
+                "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+              ],
+              "musicXmlSoundId": "wind.flutes.whistle.tin.c",
+              "subinstruments": []
+            },
+            {
+              "id": "wind.flutes.whistle.tin.d",
+              "type": [
+                "skos:Concept",
+                "terms:Instrument"
+              ],
+              "name": {
+                "en": "Whistle tin d"
+              },
+              "qid": null,
+              "source": [
+                "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+              ],
+              "musicXmlSoundId": "wind.flutes.whistle.tin.d",
+              "subinstruments": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wind.flutes.xiao",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "xiao",
+        "de": "Xiao",
+        "fr": "Xiao",
+        "id": "Xiao",
+        "ja": "簫",
+        "jv": "Xiao",
+        "pt": "xiao",
+        "sv": "xiao",
+        "vi": "Xiao",
+        "zh": "箫",
+        "nl": "Xiao",
+        "eo": "ŝjiao",
+        "nb": "xiao",
+        "uk": "Сяо",
+        "it": "xiao",
+        "es": "xiao",
+        "ar": "شياو",
+        "ru": "сяо",
+        "hy": "Սյաո",
+        "cs": "siao",
+        "lzh": "簫",
+        "zh-hans": "箫",
+        "tr": "Xiao (flüt)",
+        "fi": "hsiao",
+        "ig": "Xiao (flaut)",
+        "mnc": "ᡶᡳᠴᠠᡴᡡ",
+        "zh-hant": "簫"
+      },
+      "qid": "Q1394795",
+      "aliases": {
+        "en": [
+          "dongxiao",
+          "shuzhudi",
+          "hsiao"
+        ],
+        "es": [
+          "dongxiao",
+          "shuzhudi"
+        ],
+        "ru": [
+          "дунсяо",
+          "цзычжу сяо"
+        ],
+        "zh": [
+          "簫"
+        ],
+        "ja": [
+          "簫の笛",
+          "簘"
+        ],
+        "fi": [
+          "xiao",
+          "dongziao"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q1394795"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.xiao",
+      "subinstruments": []
+    },
+    {
+      "id": "wind.flutes.xun",
+      "type": [
+        "skos:Concept",
+        "terms:Instrument"
+      ],
+      "name": {
+        "en": "xun",
+        "zh-hans": "埙",
+        "zh-hant": "塤",
+        "zh-hk": "塤",
+        "de": "Xun",
+        "ja": "塤",
+        "fr": "xun",
+        "tr": "hun",
+        "hu": "hszün",
+        "zh": "壎",
+        "nl": "xun",
+        "nb": "xun",
+        "ar": "شيون",
+        "yue": "埙",
+        "ca": "xun",
+        "lzh": "壎",
+        "ko": "훈",
+        "nn": "xun-fløyte",
+        "es": "xun",
+        "it": "xun",
+        "pt": "xun",
+        "fi": "hsün",
+        "sv": "xun",
+        "gl": "xun",
+        "mk": "шјун",
+        "pl": "tsuchibue",
+        "mnc": "ᠪᠣᡳᡶᡠᡴᠠ",
+        "ru": "сюн"
+      },
+      "qid": "Q839767",
+      "aliases": {
+        "ja": [
+          "埙"
+        ],
+        "tr": [
+          "xun"
+        ],
+        "nb": [
+          "tsuchibue"
+        ],
+        "ca": [
+          "xūn"
+        ],
+        "zh": [
+          "xūn",
+          "埙"
+        ],
+        "en": [
+          "clay ocarina",
+          "earthen ocarina",
+          "huene",
+          "Chinese ocarina",
+          "ocarina"
+        ],
+        "fr": [
+          "huen",
+          "huene"
+        ],
+        "fi": [
+          "hsun",
+          "xun"
+        ],
+        "gl": [
+          "xun (instrumento)"
+        ],
+        "ko": [
+          "훈 (악기)"
+        ],
+        "mk": [
+          "шјун (инструмент)"
+        ]
+      },
+      "exactMatch": [
+        "https://www.wikidata.org/entity/Q839767"
+      ],
+      "source": [
+        "https://raw.githubusercontent.com/w3c/musicxml/v4.0/schema/sounds.xml"
+      ],
+      "musicXmlSoundId": "wind.flutes.xun",
+      "subinstruments": []
+    }
+  ]
+}
